@@ -1,0 +1,4 @@
+Reference,Qty,Value,Footprint,Datasheet,LCSC
+U1,1,LM2596S-5,Package_TO_SOT_SMD:TO-263-5_TabPin3,http://www.ti.com/lit/ds/symlink/lm2596.pdf,C194349
+U2,1,AMS1117-3.3,Package_TO_SOT_SMD:SOT-223-3_TabPin2,http://www.advanced-monolithic.com/pdf/ds1117.pdf,C6186
+U3,1,DRV8833PW,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,http://www.ti.com/lit/ds/symlink/drv8833.pdf,C50506
