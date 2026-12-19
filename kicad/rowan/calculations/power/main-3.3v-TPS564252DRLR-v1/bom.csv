@@ -1,0 +1,13 @@
+﻿Part,Manufacturer,Part Number,Quantity,Price ($),Footprint (mm²),Description
+Rpg,Vishay-Dale,CRCW040210K0FKED,1,0.01,3,Resistance: 10 kΩ  Tolerance: 1.0%  Power: 63 mW  
+Renb,Susumu Co Ltd,RG1608P-303-B-T5,1,0.06,4.68,Resistance: 30 kΩ  Tolerance: 0.1%  Power: 100 mW  
+Rent,Vishay-Dale,CRCW0402113KFKED,1,0.01,3,Resistance: 113 kΩ  Tolerance: 1.0%  Power: 63 mW  
+Rfbb,Vishay-Dale,CRCW040210K0FKED,1,0.01,3,Resistance: 10 kΩ  Tolerance: 1.0%  Power: 63 mW  
+Cout,MuRata,GRM21BR61A226ME44L,2,0.09,6.75,Cap: 22 µF  Total Derated Cap: 29 µF  VDC: 10 V  ESR: 3 mΩ  Package: 0805  
+U1,Texas Instruments,TPS564252DRLR,1,0.161,6.76,
+Cinx,Kemet,C0603C104M3VACTU,1,0.01,4.68,Cap: 100 nF  Total Derated Cap: 56 nF  VDC: 25 V  ESR: 1 mΩ  Package: 0603  
+Coutx,TDK,CGA3E2X7R1H104K080AA,1,0.01,4.68,Cap: 100 nF  Total Derated Cap: 99 nF  VDC: 50 V  ESR: 29.6 mΩ  Package: 0603  
+Cin,Taiyo Yuden,MSAST21GBB5226MTNC12,1,0.21957,6.75,Cap: 22 µF  Total Derated Cap: 4 µF  VDC: 25 V  ESR: 3.55 mΩ  Package: 0805  
+L1,TDK,VLP8040T-3R3N,1,0.22,113.42,L: 3.3 µH  DCR: 20 mΩ  IDC: 5.2 A  
+Cff,Kemet,C0402C100J3GACTU,1,0.01,3,Cap: 10 pF  Total Derated Cap: 10 pF  VDC: 25 V  ESR: 0 Ω  Package: 0402  
+Rfbt,Vishay-Dale,CRCW040245K3FKED,1,0.01,3,Resistance: 45.3 kΩ  Tolerance: 1.0%  Power: 63 mW  

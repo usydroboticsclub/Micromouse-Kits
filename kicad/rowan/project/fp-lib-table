@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "micromouse") (type "KiCad") (uri "${KIPRJMOD}/bakery/micromouse.pretty") (options "") (descr ""))
+  (lib (name "footprints") (type "Table") (uri "${KIPRJMOD}/../downloads/kitspace.kicad_footprints/footprints.table") (options "") (descr ""))
+)

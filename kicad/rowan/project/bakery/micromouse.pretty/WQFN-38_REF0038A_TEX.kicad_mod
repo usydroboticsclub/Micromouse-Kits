@@ -1,0 +1,458 @@
+(footprint "WQFN-38_REF0038A_TEX"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "TPS25730ADREFR ")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "046508c5-ea8d-43f3-a772-de96f1cb461e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WQFN-38_REF0038A_TEX"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b4e55ff-641b-4bc7-8ec0-9af0cd0d21d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "786eb0c5-5ecd-4b1f-93e1-ec0cbbbcae54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f2b88a56-f75c-4e64-88e6-257f670f76b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(clearance 0.1)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 2.6 -1.149999) (xy 3.25 -1.149999) (xy 3.25 -0.049999) (xy 2.6 -0.049999) (xy 2.6 -1.149999)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "4a64f4fa-ed84-42e0-80f5-a7ae2fe1bd99")
+	)
+	(fp_poly
+		(pts
+			(xy 2.6 0.050001) (xy 3.25 0.050001) (xy 3.25 1.150001) (xy 2.6 1.150001) (xy 2.6 0.050001)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "5c9e3c22-a235-473a-a0f9-7f93d04e90ec")
+	)
+	(fp_rect
+		(start -3.5 -2.5)
+		(end 3.5 2.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3edeeb3b-7a70-4196-a065-d4d636cb8c68")
+	)
+	(fp_line
+		(start -3.048 -2.0447)
+		(end -3.048 2.0447)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f704301c-19f1-4fc2-9ffb-83e136570c11")
+	)
+	(fp_line
+		(start -3.048 -0.7747)
+		(end -1.778 -2.0447)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "eafd4d29-98a1-452a-a668-e3cc1616307e")
+	)
+	(fp_line
+		(start -3.048 2.0447)
+		(end 3.048 2.0447)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d2d71076-fdfc-4857-9fbf-9e682de92e89")
+	)
+	(fp_line
+		(start 3.048 -2.0447)
+		(end -3.048 -2.0447)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9de9779e-6f24-4950-9797-a6817c53cd43")
+	)
+	(fp_line
+		(start 3.048 2.0447)
+		(end 3.048 -2.0447)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af6aa7d2-f689-4a66-ad0f-958edb9bf9b2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "21c55566-c5d9-4838-a7ab-7a5b722cd1d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.925 -0.999999 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f92c09ec-237c-4f43-9eb2-f9df2ad1d6f8")
+	)
+	(pad "2" smd rect
+		(at -2.925 -0.599999 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe29235c-baee-4952-a18d-60fe33ceb235")
+	)
+	(pad "3" smd rect
+		(at -2.925 -0.2 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6060f4dd-8c3e-4b28-8cbb-4560ac377428")
+	)
+	(pad "4" smd rect
+		(at -2.925 0.199999 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3d1e72c0-493a-4523-9339-90acd9787954")
+	)
+	(pad "5" smd rect
+		(at -2.925 0.599999 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "73c4f21f-8f32-43a2-baa2-3f2c71187a48")
+	)
+	(pad "6" smd rect
+		(at -2.925 0.999999 90)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3914ae83-8dd1-4279-98d6-7cad72164bb2")
+	)
+	(pad "7" smd rect
+		(at -2.4 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ea7a0fca-3e5a-4d61-9356-e352070babfe")
+	)
+	(pad "8" smd rect
+		(at -2 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2215878b-2ec5-4632-9f5e-f49d04fa2d8f")
+	)
+	(pad "9" smd rect
+		(at -1.6 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a7c926f6-84fd-441e-9199-5b98aa55ca6a")
+	)
+	(pad "10" smd rect
+		(at -1.2 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0591a932-9743-4fec-9c9f-72a3cfabfcc8")
+	)
+	(pad "11" smd rect
+		(at -0.800001 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c2702334-fedf-4515-a23d-22db3155cb9c")
+	)
+	(pad "12" smd rect
+		(at -0.399999 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "83793fd0-a8ba-4bed-a720-ecda550037d3")
+	)
+	(pad "13" smd rect
+		(at 0 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "47a12c4a-e5ae-433e-beb4-636af9223583")
+	)
+	(pad "14" smd rect
+		(at 0.399999 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "af098cbc-fc1f-4175-8084-372123086f3d")
+	)
+	(pad "15" smd rect
+		(at 0.800001 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "23377681-53a2-4711-b20a-a2c435e7356f")
+	)
+	(pad "16" smd rect
+		(at 1.2 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0519eb0c-7f25-4b30-ac93-cbd24aea8c82")
+	)
+	(pad "17" smd rect
+		(at 1.6 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "16a88c7b-0931-4f38-9b98-2210520eae1c")
+	)
+	(pad "18" smd rect
+		(at 2 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "06533c63-f0c9-4f87-8951-302464be845d")
+	)
+	(pad "19" smd rect
+		(at 2.4 1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "70795e65-5c62-4cd8-9451-4840dc7156fe")
+	)
+	(pad "20" smd rect
+		(at 2.925 1.1 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "421f62ba-4049-4064-9a71-03c5614d693d")
+	)
+	(pad "21" smd rect
+		(at 2.925 0.65 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2acc3ac4-c14c-4e09-a6b3-0f192bdf8183")
+	)
+	(pad "22" smd custom
+		(at 2.925 0.2 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.149801 -0.3248) (xy 0.149999 0.325) (xy -1.050001 0.325) (xy -1.050001 -0.325) (xy 0.149999 -0.325)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "205944a1-5a78-4042-ade7-0217169dc7ed")
+	)
+	(pad "23" smd rect
+		(at 2.925 -0.2 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f8007e11-5393-4542-8c20-7a093a25f7e0")
+	)
+	(pad "24" smd rect
+		(at 2.925 -0.65 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "6c51b724-d9b4-47a6-980b-9dc7b6099bef")
+	)
+	(pad "25" smd custom
+		(at 2.925 -1.1 90)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy 0.149801 -0.3248) (xy 0.149999 0.325) (xy -1.050001 0.325) (xy -1.050001 -0.325) (xy 0.149999 -0.325)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "3338c370-e01d-4ce3-a5fa-7e2e49f22e04")
+	)
+	(pad "26" smd rect
+		(at 2.4 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "28e71f86-e4c9-4bcd-b195-05ae277294ab")
+	)
+	(pad "27" smd rect
+		(at 2 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "243d0833-13bc-4996-8a84-99442b6b6481")
+	)
+	(pad "28" smd rect
+		(at 1.6 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1478ec76-4fac-47e1-bdae-d7179f2b3292")
+	)
+	(pad "29" smd rect
+		(at 1.2 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b5ecbc56-6b99-4850-842b-cae584615087")
+	)
+	(pad "30" smd rect
+		(at 0.8 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "84092ec5-a484-440c-8f47-7edfd6273f51")
+	)
+	(pad "31" smd rect
+		(at 0.4 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a13be87b-7262-4c4d-af44-256aba78cfbf")
+	)
+	(pad "32" smd rect
+		(at 0 -1.925)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ac19d354-2408-49da-9bc3-a8fcf0a5eb0f")
+	)
+	(pad "33" smd custom
+		(at -0.4 -1.925)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.15 -0.325) (xy 0.55 -0.325) (xy 0.55 0.325) (xy -0.15 0.325) (xy -0.15 -0.325)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "54f966ea-2591-4966-b0ea-f427b295a1f6")
+	)
+	(pad "34" smd rect
+		(at -0.8 -1.925)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d856e7bd-0964-4ac4-ab1f-f7cca74b579c")
+	)
+	(pad "35" smd custom
+		(at -1.2 -1.925)
+		(size 0.1 0.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.15 -0.325) (xy 0.55 -0.325) (xy 0.55 0.325) (xy -0.15 0.325) (xy -0.15 -0.325)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b620c8cc-abe2-48d7-8523-b274bed1cc8a")
+	)
+	(pad "36" smd rect
+		(at -1.6 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e60f3a35-f0f7-4993-be15-87b8b9ac238d")
+	)
+	(pad "37" smd rect
+		(at -2 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bed76ff2-bc46-4666-9397-23c7f42badb5")
+	)
+	(pad "38" smd rect
+		(at -2.4 -1.925)
+		(size 0.2 0.550012)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1d59d363-ca6e-430d-94ca-2d02f8ac1a6d")
+	)
+	(pad "39" smd rect
+		(at -0.9646 0)
+		(size 2.72001 2.650007)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "10f96929-03a6-4832-b142-1d52b421a48c")
+	)
+	(pad "40" smd rect
+		(at 1.5596 0)
+		(size 1.529994 2.650007)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "cf7e7444-ca27-4d9c-9ace-40e85bd31dd8")
+	)
+	(embedded_fonts no)
+	(model "/data/uni/usrc/proj/cloak/pcb/footprints/TPS25730ADREFR/REF0038A.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

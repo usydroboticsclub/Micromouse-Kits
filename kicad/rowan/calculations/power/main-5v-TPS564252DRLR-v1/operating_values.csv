@@ -1,0 +1,37 @@
+﻿Name,Value,Category,Description
+Vout,5 V,System Information,Operational Output Voltage
+IC Tolerance,6 mV,IC,IC Feedback Tolerance
+Cin IRMS,1.5 A,Capacitor,Input capacitor RMS ripple current
+Cin Pd,7.96 mW,Capacitor,Input capacitor power dissipation
+Cout IRMS,288.31 mA,Capacitor,Output capacitor RMS ripple current
+Cout Pd,124.68 µW,Capacitor,Output capacitor power dissipation
+Coutx IRMS,1.4 mA,Capacitor,Output capacitor_x RMS ripple current
+Coutx Pd,58.01 nW,Capacitor,Output capacitor_x power loss
+L Ipp,1 A,Inductor,Peak-to-peak inductor ripple current
+L Pd,163.51 mW,Inductor,Inductor power dissipation
+Ipp percentage,33.45%,Inductor,Inductor ripple current percentage (with respect to average inductor current)
+Duty Cycle,42.90%,System Information,Duty cycle
+Efficiency,95.1%,System Information,Steady state efficiency
+Frequency,619.03 kHz,System Information,Switching frequency
+IC Tj,75.09 °C,IC,IC junction temperature
+IC Pd,609.37 mW,IC,IC power dissipation
+Pout,15 W,System Information,Total output power
+Iin Avg,1.32 A,IC,Average input current
+IC Ipk,3.5 A,IC,Peak switch current in IC
+Mode,CCM,System Information,Conduction Mode
+Vout p-p,9.93 mV,System Information,Peak-to-peak output ripple voltage
+Vin p-p,308.91 mV,System Information,Peak-to-peak input voltage
+ICThetaJA Effective,74 °C/W,IC,IC junction-to-ambient thermal resistance with TI EVM
+FootPrint,232 mm²,System Information,Total Foot Print Area of BOM components
+Vout Actual,5 V,System Information,Vout Actual calculated based on selected voltage divider resistors
+Vout Tolerance,2.80%,System Information,Vout Tolerance based on IC Tolerance (no load) and voltage divider resistors if applicable
+Vin,12 V,System Information,Vin operating point
+Iout,3 A,System Information,Iout operating point
+Cin Pd,7.96 mW,Power,Input capacitor power dissipation
+Cout Pd,124.68 µW,Power,Output capacitor power dissipation
+Coutx Pd,58.01 nW,Power,Output capacitor_x power loss
+L Pd,163.51 mW,Power,Inductor power dissipation
+IC Pd,609.37 mW,Power,IC power dissipation
+Total BOM,$0.92,System Information,Total BOM Cost
+Total Pd,781.01 mW,Power,Total Power Dissipation
+BOM Count,13 ,System Information,Total Design BOM count
