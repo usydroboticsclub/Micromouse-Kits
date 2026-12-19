@@ -1,0 +1,31 @@
+# this is a git whitelist that only includes the files you specify
+*
+
+# project files
+
+!.gitignore
+
+# kicad project files
+
+!/kicad/
+!/kicad/**/
+!*.kicad_sch
+!*.kicad_pcb
+!*.kicad_pro
+!*.kicad_mod
+!*.kicad_sym
+
+# bom stuff
+
+!*.gbr
+!*.gbrjob
+!*.drl
+!*.csv
+
+# exclude local files
+*.kicad_prl
+~*.lck
+
+# docs
+!*.md
+!*.pdf
