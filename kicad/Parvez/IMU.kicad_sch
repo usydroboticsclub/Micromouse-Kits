@@ -1264,7 +1264,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a2e770d-a658-4c96-b8aa-0926888beb8a")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 208.28 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1328,7 +1328,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc/f0d4a8ae-9355-4918-ab52-8d758f62d24c"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -1619,7 +1619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Carrier_Boards:MPU6050_Core_018"
+		(property "Footprint" "Carrier_Boards:GY-521_MPU6050"
 			(at 151.13 90.17 0)
 			(hide yes)
 			(show_name no)

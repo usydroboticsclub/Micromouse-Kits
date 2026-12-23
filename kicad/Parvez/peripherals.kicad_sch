@@ -1841,7 +1841,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2bfa580a-4063-4c0d-ae11-20d7cec59e6d")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 92.202 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1915,7 +1915,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc/8f1c77e8-d91c-433c-a274-cd28dda8ee14"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1932,7 +1932,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "42bd810d-c3a2-4d6c-b4d5-b500fae4a274")
-		(property "Reference" "J5"
+		(property "Reference" "J4"
 			(at 92.202 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2006,7 +2006,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc/8f1c77e8-d91c-433c-a274-cd28dda8ee14"
-					(reference "J5")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -2352,7 +2352,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Carrier_Boards:TB6612FNG_Carrier_713"
+		(property "Footprint" "Carrier_Boards:Pololu_713_TB6612FNG"
 			(at 179.07 95.25 0)
 			(hide yes)
 			(show_name no)
