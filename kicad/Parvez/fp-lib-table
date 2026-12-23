@@ -1,3 +1,6 @@
 (fp_lib_table
 	(version 7)
+	(lib (name "Carrier_Boards")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Carrier_Boards.pretty")(options "")(descr "IMU and motor driver carriers"))
+	(lib (name "Devboards")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Devboards.pretty")(options "")(descr "ESP32 development board"))
+	(lib (name "Switches")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Switches.pretty")(options "")(descr "Starter kit slide switch"))
 )

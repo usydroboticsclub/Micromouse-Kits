@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "ESP32-DEVKITM-1:MODULE_ESP32-DEVKITM-1"
+		(property "Footprint" "Devboards:MODULE_ESP32-DEVKITM-1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
