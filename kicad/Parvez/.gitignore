@@ -1,0 +1,12 @@
+# KiCad editor state, lock files, and automatic backups
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+/.history/
+/Starter_Kit-backups/
+
+# Local JLCPCB plugin state
+/jlcpcb/project.db
+/jlcpcb/project.db-*
