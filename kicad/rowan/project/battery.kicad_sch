@@ -2957,7 +2957,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*"
+			(property "ki_fp_filters" "*R_1206"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4789,7 +4789,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal"
+			(property "ki_fp_filters" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -9191,6 +9191,17 @@
 				)
 			)
 		)
+		(property "Label" "PWR-SW"
+			(at 54.61 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "370df455-cf29-49c2-a452-dd1f184a21d0")
 		)
@@ -9637,6 +9648,17 @@
 			)
 		)
 		(property "Part" "KT-0805Y"
+			(at 54.61 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "PWR-OUT"
 			(at 54.61 161.29 0)
 			(hide yes)
 			(show_name no)

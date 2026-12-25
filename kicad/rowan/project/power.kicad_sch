@@ -12878,7 +12878,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12937,7 +12937,7 @@
 				)
 			)
 		)
-		(property "Label" "PG-5V"
+		(property "Label" "PG-MTR"
 			(at 213.36 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -12966,7 +12966,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16477,7 +16477,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16536,7 +16536,7 @@
 				)
 			)
 		)
-		(property "Label" "PG-5V"
+		(property "Label" "PG-3V3"
 			(at 214.63 106.68 90)
 			(hide yes)
 			(show_name no)

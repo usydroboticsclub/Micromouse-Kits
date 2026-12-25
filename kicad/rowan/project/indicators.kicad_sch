@@ -136,7 +136,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "VQFN?46?1EP?5x6mm?P0.4mm?EP2.8x3.8mm*"
+			(property "ki_fp_filters" "PCM_4ms_Package_QFP:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3803,6 +3803,17 @@
 				)
 			)
 		)
+		(property "Label" "G2"
+			(at 86.36 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c123e8b7-7763-4a25-9df7-18f891493ccc")
 		)
@@ -3985,6 +3996,17 @@
 		)
 		(property "Part" "KT-0805Y"
 			(at 86.36 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "Y3"
+			(at 86.36 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4531,6 +4553,17 @@
 				)
 			)
 		)
+		(property "Label" "R1"
+			(at 86.36 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "219ff98f-0091-4d7d-b7b4-5dab9d41b1b0")
 		)
@@ -4832,6 +4865,17 @@
 				)
 			)
 		)
+		(property "Label" "R2"
+			(at 86.36 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9a85b523-d368-462d-ac52-db15dc13a184")
 		)
@@ -5014,6 +5058,17 @@
 		)
 		(property "Part" "KT-0805W"
 			(at 86.36 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "W0"
+			(at 86.36 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5565,6 +5620,17 @@
 				)
 			)
 		)
+		(property "Label" "R3"
+			(at 86.36 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97e2a456-9372-4fae-98d9-f82b63d5a51e")
 		)
@@ -5747,6 +5813,17 @@
 		)
 		(property "Part" "KT-0805Y"
 			(at 86.36 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "Y1"
+			(at 86.36 92.71 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6057,6 +6134,17 @@
 				)
 			)
 		)
+		(property "Label" "R0"
+			(at 86.36 110.49 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5d11eaec-c699-4199-843a-1e83b6753851")
 		)
@@ -6239,6 +6327,17 @@
 		)
 		(property "Part" "KT-0805Y"
 			(at 86.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "Y2"
+			(at 86.36 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6450,6 +6549,17 @@
 				)
 			)
 		)
+		(property "Label" "G0"
+			(at 86.36 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "25108f83-f095-451e-9cf4-49775ac1281c")
 		)
@@ -6632,6 +6742,17 @@
 		)
 		(property "Part" "KT-0805W"
 			(at 86.36 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "W2"
+			(at 86.36 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6843,6 +6964,17 @@
 				)
 			)
 		)
+		(property "Label" "G1"
+			(at 86.36 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "32523e83-746b-49a1-8083-22db9249f71c")
 		)
@@ -7034,6 +7166,17 @@
 				)
 			)
 		)
+		(property "Label" "W1"
+			(at 86.36 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6dbc0ca7-b846-4a33-a99e-fa096330c922")
 		)
@@ -7216,6 +7359,17 @@
 		)
 		(property "Part" "KT-0805W"
 			(at 86.36 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "W3"
+			(at 86.36 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7427,6 +7581,17 @@
 				)
 			)
 		)
+		(property "Label" "G3"
+			(at 86.36 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b691e1fd-d1cc-4412-bfae-7628fb50efe1")
 		)
@@ -7609,6 +7774,17 @@
 		)
 		(property "Part" "KT-0805Y"
 			(at 86.36 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "Y0"
+			(at 86.36 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

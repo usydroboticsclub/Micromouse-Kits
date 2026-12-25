@@ -5369,6 +5369,17 @@
 				)
 			)
 		)
+		(property "Label" "UART-0"
+			(at 125.73 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "64bba8c2-bede-40c6-a746-1488f1527729")
 		)
