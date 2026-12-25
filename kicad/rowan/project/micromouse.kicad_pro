@@ -11,20 +11,20 @@
         "board_outline_line_width": 0.05,
         "copper_line_width": 0.2,
         "copper_text_italic": false,
-        "copper_text_size_h": 1.5,
-        "copper_text_size_v": 1.5,
-        "copper_text_thickness": 0.3,
+        "copper_text_size_h": 1.0,
+        "copper_text_size_v": 1.0,
+        "copper_text_thickness": 0.15,
         "copper_text_upright": false,
         "courtyard_line_width": 0.05,
         "dimension_precision": 4,
-        "dimension_units": 3,
+        "dimension_units": 2,
         "dimensions": {
           "arrow_length": 1270000,
           "extension_offset": 500000,
           "keep_text_aligned": true,
-          "suppress_zeroes": true,
+          "suppress_zeroes": false,
           "text_position": 0,
-          "units_format": 0
+          "units_format": 1
         },
         "fab_line_width": 0.1,
         "fab_text_italic": false,
@@ -45,12 +45,12 @@
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
-        "silk_text_size_h": 1.0,
-        "silk_text_size_v": 1.0,
+        "silk_text_size_h": 0.5,
+        "silk_text_size_v": 0.5,
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,16 +60,22 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
-          "pad_connection": 1,
+          "min_thickness": 0.2,
+          "pad_connection": 2,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.2,
+          "thermal_relief_spoke_width": 0.2
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -88,10 +94,10 @@
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
         "footprint": "error",
-        "footprint_filters_mismatch": "ignore",
+        "footprint_filters_mismatch": "warning",
         "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
-        "footprint_type_mismatch": "ignore",
+        "footprint_type_mismatch": "warning",
         "hole_clearance": "error",
         "hole_to_hole": "warning",
         "holes_co_located": "warning",
@@ -114,7 +120,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
@@ -140,20 +146,20 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
+        "min_clearance": 0.1,
+        "min_connection": 0.2,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.127,
+        "min_hole_clearance": 0.1,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_height": 0.5,
+        "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.15,
-        "min_track_width": 0.127,
+        "min_track_width": 0.15,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
@@ -164,7 +170,7 @@
           "td_onpthpad": true,
           "td_onroundshapesonly": false,
           "td_onsmdpad": true,
-          "td_ontrackend": false,
+          "td_ontrackend": true,
           "td_onvia": true
         }
       ],
@@ -206,7 +212,17 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.15,
+        0.25,
+        0.4,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -233,7 +249,24 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.75,
+          "drill": 0.4
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.5
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -499,10 +532,10 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.127,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.25,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -510,43 +543,52 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       },
       {
+        "clearance": 0.2,
+        "diff_pair_width": 0.5,
         "name": "Analog",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(0, 146, 255)",
         "priority": 2,
         "schematic_color": "rgb(0, 122, 255)",
+        "track_width": 0.5,
         "tuning_profile": ""
       },
       {
+        "clearance": 0.1,
         "name": "High Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 4, 42)",
         "priority": 0,
         "schematic_color": "rgb(255, 0, 0)",
-        "tuning_profile": ""
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.5
       },
       {
         "name": "Logic",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(41, 255, 0)",
         "priority": 4,
         "schematic_color": "rgb(36, 255, 0)",
         "tuning_profile": ""
       },
       {
+        "clearance": 0.15,
         "name": "Low Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(255, 168, 0)",
         "priority": 1,
         "schematic_color": "rgb(255, 101, 13)",
+        "track_width": 0.4,
         "tuning_profile": ""
       },
       {
         "name": "Signal",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "pcb_color": "rgb(24, 246, 255)",
         "priority": 3,
         "schematic_color": "rgb(0, 255, 222)",
         "tuning_profile": ""
@@ -650,6 +692,12 @@
       "/battery/SW.GND": [
         "High Power"
       ],
+      "/battery/SW.PUH": [
+        "Logic"
+      ],
+      "/battery/SW.PUL": [
+        "Logic"
+      ],
       "/battery/SW.PWR": [
         "High Power"
       ],
@@ -659,7 +707,10 @@
       "/conn/CONN.5V": [
         "High Power"
       ],
-      "/conn/CONN.GND": [
+      "/conn/CONN.GND-0": [
+        "High Power"
+      ],
+      "/conn/CONN.GND-1": [
         "High Power"
       ],
       "/conn/SPI-0.CS-0": [
@@ -703,6 +754,9 @@
       ],
       "/mcu/PWR.MCU": [
         "High Power"
+      ],
+      "/mcu/PWR.PULL": [
+        "Low Power"
       ],
       "/motor/CTRL.EN-0": [
         "Signal"
@@ -854,9 +908,6 @@
       "Net-(J-MOT-0-Pin_10)": [
         "Signal"
       ],
-      "Net-(J-MOT-0-Pin_2)": [
-        "High Power"
-      ],
       "Net-(J-MOT-0-Pin_3)": [
         "High Power"
       ],
@@ -864,6 +915,9 @@
         "High Power"
       ],
       "Net-(J-MOT-0-Pin_5)": [
+        "High Power"
+      ],
+      "Net-(J-MOT-0-Pin_6)": [
         "High Power"
       ],
       "Net-(J-MOT-0-Pin_7)": [
@@ -881,9 +935,6 @@
       "Net-(J-MOT-1-Pin_10)": [
         "Signal"
       ],
-      "Net-(J-MOT-1-Pin_2)": [
-        "High Power"
-      ],
       "Net-(J-MOT-1-Pin_3)": [
         "High Power"
       ],
@@ -891,6 +942,9 @@
         "High Power"
       ],
       "Net-(J-MOT-1-Pin_5)": [
+        "High Power"
+      ],
+      "Net-(J-MOT-1-Pin_6)": [
         "High Power"
       ],
       "Net-(J-MOT-1-Pin_7)": [
@@ -908,9 +962,6 @@
       "Net-(J-MOT-2-Pin_10)": [
         "Signal"
       ],
-      "Net-(J-MOT-2-Pin_2)": [
-        "High Power"
-      ],
       "Net-(J-MOT-2-Pin_3)": [
         "High Power"
       ],
@@ -918,6 +969,9 @@
         "High Power"
       ],
       "Net-(J-MOT-2-Pin_5)": [
+        "High Power"
+      ],
+      "Net-(J-MOT-2-Pin_6)": [
         "High Power"
       ],
       "Net-(J-MOT-2-Pin_7)": [
@@ -935,9 +989,6 @@
       "Net-(J-MOT-3-Pin_10)": [
         "Signal"
       ],
-      "Net-(J-MOT-3-Pin_2)": [
-        "High Power"
-      ],
       "Net-(J-MOT-3-Pin_3)": [
         "High Power"
       ],
@@ -945,6 +996,9 @@
         "High Power"
       ],
       "Net-(J-MOT-3-Pin_5)": [
+        "High Power"
+      ],
+      "Net-(J-MOT-3-Pin_6)": [
         "High Power"
       ],
       "Net-(J-MOT-3-Pin_7)": [
@@ -1389,7 +1443,7 @@
         "uuid": "7102dc33-48a8-487d-82d9-2fe0f5301dee"
       }
     ],
-    "used_designators": "#PWR2-100,A2-3,BT\\-1,C1-17,C\\-BAT\\-AC1-3,C\\-BAT\\-CS\\-4,C\\-BAT\\-REG1,C\\-BAT\\-SHNT\\-2,C\\-BAT\\-SR1-3,C\\-BAT\\-SW1-2,C\\-BAT\\-SYS1-4,C\\-BAT\\-USB1-3,C\\-BAT\\-VIN1-3,C\\-PD\\-CC1-2,C\\-PD\\-LDO1V1,C\\-PD\\-LDO1V5,C\\-PD\\-LDO3V1,C\\-PD\\-LDO3V3,C\\-PD\\-PWR1-4,C\\-PD\\-USB1-6,C\\-PWR\\-FF\\-2-4,C\\-PWR\\-INP\\-3-6,C\\-PWR\\-INP\\-2.3-4,C\\-PWR\\-OUT\\-2,C\\-PWR\\-OUT\\-1.4-12,C\\-PWR\\-OUT\\-2.5-8,C\\-REG\\-1-15,D2-21,D\\-BAT\\-STAT1,D\\-BAT\\-STAT\\-3-4,D\\-CON\\-ZEN\\-2-5,D\\-CON\\-ZEN\\-0.1,D\\-MOT\\-FB\\-1,D\\-PD\\-CAP1,D\\-PD\\-PLUG1,D\\-PD\\-SINK1,D\\-PD\\-USB1,D\\-PWR\\-STAT\\-2-4,D\\-PWR\\-TVS\\-2,D\\-RECT\\-1-3,D\\-TVS\\-1-4,F1-9,F\\-BAT\\-PTC\\-2,F\\-CON\\-PTC\\-2-11,F\\-CON\\-PTC\\-0.3-7,F\\-CON\\-PTC\\-1.3-4,F\\-CON\\-PWR\\-1-3,F\\-MTR\\-CH\\-0.1-10,F\\-MTR\\-CH\\-1.2-5,F\\-MTR\\-PTC\\-0.1-11,F\\-MTR\\-PWR\\-0.3-8,F\\-PTC\\-1,H1-8,H\\-MNT\\-1-5,H\\-MTR\\-0.1-13,J1-14,J\\-BAT\\-1,J\\-CON\\-PWR\\-2-5,J\\-MOT\\-1-3,J\\-SENS\\-2-14,J\\-USB\\-1,L2-5,L\\-BAT\\-1,L\\-PWR\\-OUT\\-2-4,L\\-REG\\-1-2,M2-3,M\\-MOT\\-1-3,NT1-4,Q1-8,Q\\-MTR\\-1,Q\\-MTR\\-SWN\\-N2,Q\\-MTR\\-SWP\\-2,Q\\-PD\\-CAP1,Q\\-PD\\-PLUG1,Q\\-PD\\-SINK1,Q\\-PD\\-USB1,Q\\-PWR\\-STAT\\-2-4,R1-39,R\\-BAT\\-2-3,R\\-BAT\\-AC1-3,R\\-BAT\\-CE1,R\\-BAT\\-CELL1,R\\-BAT\\-ICHG1,R\\-BAT\\-ILIM1,R\\-BAT\\-SHNT\\-3,R\\-BAT\\-SR1-3,R\\-BAT\\-STAT1,R\\-BAT\\-STAT\\-3-4,R\\-BAT\\-SW1-2,R\\-BAT\\-TS1-2,R\\-BAT\\-VCHG1,R\\-BS\\-CSP\\-3-4,R\\-BS\\-VSP\\-3,R\\-CTRL\\-EN\\-1-3,R\\-CTRL\\-FWD\\-1-4,R\\-CTRL\\-REV\\-1-4,R\\-MCU\\-PULL\\-1-9,R\\-MT\\-AP\\-1-3,R\\-MTR\\-EN\\-1,R\\-MTR\\-PROT\\-0.8-18,R\\-PD\\-ADCN1-4,R\\-PD\\-ADCP1-4,R\\-PD\\-CAP1,R\\-PD\\-PLUG1,R\\-PD\\-PULL1-6,R\\-PD\\-SINK1,R\\-PD\\-USB1,R\\-PWE\\-FBT\\-2-4,R\\-PWR\\-EN\\-1-13,R\\-PWR\\-FBB\\-3,R\\-PWR\\-PG\\-2-5,R\\-PWR\\-STAT\\-2-4,R\\-REG\\-1-7,R\\-SENS\\-PROT\\-1-5,R\\-SENS\\-PROT\\-0.2-26,S2-3,SW2-11,TH\\-BAT\\-TS1,TP2-3,TP\\-BAT\\-MON1-7,TP\\-BAT\\-PWR1-5,TP\\-PD\\-PIN1-7,TP\\-PD\\-PWR1-3,TP\\-PWR\\-OUT\\-2-4,TP\\-PWR\\-PG\\-2-6,TP\\-REG\\-PWR1-4,U1-12,U\\-BAT\\-1,U\\-MCU\\-1-2,U\\-MTR\\-DRV\\-2-3,U\\-MTR\\-NOT\\-1,U\\-PD\\-1,U\\-PWR\\-CNT\\-2-5,U\\-REG\\-1,U\\-SURGE\\-1-3",
+    "used_designators": "#PWR2-100,A2-3,BT\\-1,C1-17,C\\-BAT\\-AC1-3,C\\-BAT\\-CS\\-4,C\\-BAT\\-REG1,C\\-BAT\\-SHNT\\-2,C\\-BAT\\-SR1-3,C\\-BAT\\-SW1-2,C\\-BAT\\-SYS1-4,C\\-BAT\\-USB1-3,C\\-BAT\\-VIN1-3,C\\-PD\\-CC1-2,C\\-PD\\-LDO1V1,C\\-PD\\-LDO1V5,C\\-PD\\-LDO3V1,C\\-PD\\-LDO3V3,C\\-PD\\-PWR1-4,C\\-PD\\-USB1-6,C\\-PWR\\-FF\\-2-4,C\\-PWR\\-INP\\-3-6,C\\-PWR\\-INP\\-2.3-4,C\\-PWR\\-OUT\\-2,C\\-PWR\\-OUT\\-1.4-12,C\\-PWR\\-OUT\\-2.5-8,C\\-REG\\-1-15,D2-21,D\\-BAT\\-STAT1,D\\-BAT\\-STAT\\-3-4,D\\-CON\\-ZEN\\-2-5,D\\-CON\\-ZEN\\-0.1,D\\-IND\\-GRE\\-1-4,D\\-IND\\-RED\\-1-4,D\\-IND\\-WHI\\-1-4,D\\-IND\\-YEL\\-1-7,D\\-MOT\\-FB\\-1,D\\-PD\\-CAP1,D\\-PD\\-PLUG1,D\\-PD\\-SINK1,D\\-PD\\-USB1,D\\-PWR\\-STAT\\-2-4,D\\-PWR\\-TVS\\-2,D\\-RECT\\-1-3,D\\-TVS\\-1-4,F1-9,F\\-BAT\\-PTC\\-2,F\\-CON\\-PTC\\-2-11,F\\-CON\\-PTC\\-0.3-7,F\\-CON\\-PTC\\-1.3-4,F\\-CON\\-PWR\\-1-3,F\\-MTR\\-CH\\-0.1-10,F\\-MTR\\-CH\\-1.2-5,F\\-MTR\\-PTC\\-0.1-11,F\\-MTR\\-PWR\\-0.3-8,F\\-PTC\\-1,H1-8,H\\-MNT\\-1-5,H\\-MTR\\-0.1-13,J1-14,J\\-BAT\\-1,J\\-CON\\-PWR\\-2-5,J\\-MOT\\-1-4,J\\-SENS\\-2-14,J\\-USB\\-1,L2-5,L\\-BAT\\-1,L\\-PWR\\-OUT\\-2-4,L\\-REG\\-1-2,M2-3,M\\-MOT\\-1-4,NT1-4,Q1-8,Q\\-MTR\\-1,Q\\-MTR\\-SWN\\-N2,Q\\-MTR\\-SWP\\-2,Q\\-PD\\-CAP1,Q\\-PD\\-PLUG1,Q\\-PD\\-SINK1,Q\\-PD\\-USB1,Q\\-PWR\\-STAT\\-2-4,R1-39,R\\-BAT\\-2-3,R\\-BAT\\-AC1-3,R\\-BAT\\-CE1,R\\-BAT\\-CELL1,R\\-BAT\\-ICHG1,R\\-BAT\\-ILIM1,R\\-BAT\\-SHNT\\-3,R\\-BAT\\-SR1-3,R\\-BAT\\-STAT1,R\\-BAT\\-STAT\\-3-4,R\\-BAT\\-SW1-2,R\\-BAT\\-TS1-2,R\\-BAT\\-VCHG1,R\\-BS\\-CSP\\-3-4,R\\-BS\\-VSP\\-3,R\\-CTRL\\-EN\\-1-3,R\\-CTRL\\-FWD\\-1-4,R\\-CTRL\\-REV\\-1-4,R\\-MCU\\-PULL\\-1-9,R\\-MT\\-AP\\-1-3,R\\-MTR\\-EN\\-1,R\\-MTR\\-PROT\\-0.1-4,R\\-MTR\\-PROT\\-0.8-18,R\\-PD\\-ADCN1-4,R\\-PD\\-ADCP1-4,R\\-PD\\-CAP1,R\\-PD\\-PLUG1,R\\-PD\\-PULL1-6,R\\-PD\\-SINK1,R\\-PD\\-USB1,R\\-PWE\\-FBT\\-2-4,R\\-PWR\\-EN\\-1-13,R\\-PWR\\-FBB\\-3,R\\-PWR\\-PG\\-2-5,R\\-PWR\\-STAT\\-2-4,R\\-REG\\-1-7,R\\-SENS\\-PROT\\-1-5,R\\-SENS\\-PROT\\-0.2-26,S2-3,SW2-11,TH\\-BAT\\-TS1,TP2-3,TP\\-BAT\\-MON1-7,TP\\-BAT\\-PWR1-5,TP\\-PD\\-PIN1-7,TP\\-PD\\-PWR1-3,TP\\-PWR\\-OUT\\-2-4,TP\\-PWR\\-PG\\-2-6,TP\\-REG\\-PWR1-4,U1-12,U\\-BAT\\-1,U\\-MCU\\-1-2,U\\-MTR\\-DRV\\-2-4,U\\-MTR\\-NOT\\-1,U\\-PD\\-1,U\\-PWR\\-CNT\\-2-5,U\\-REG\\-1,U\\-SURGE\\-1-3",
     "variants": []
   },
   "sheets": [
@@ -1472,6 +1526,10 @@
     [
       "14f6c035-ce1a-4590-a4ad-3e8ea1d711cb",
       "usb-pd"
+    ],
+    [
+      "d4effcc9-9b93-4bda-819b-8022ea1c5a3f",
+      "indicators"
     ]
   ],
   "text_variables": {},

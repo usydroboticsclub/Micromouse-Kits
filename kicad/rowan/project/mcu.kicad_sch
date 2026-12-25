@@ -11,6 +11,157 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
+		(symbol "PCM_4ms_Net-tie:NetTie"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+				(at -0.635 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Specifications" "DNP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DNP"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Part Number" "Do Not Place"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0"
 			(pin_names
 				(offset 1.016)
@@ -1395,10 +1546,70 @@
 		(uuid "c8d2730c-e71b-4fe9-a5c0-5930870e96e0")
 	)
 	(junction
+		(at 172.72 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "067dc307-cefd-4ed0-82c7-c69ff33b67a8")
+	)
+	(junction
+		(at 172.72 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4afb907f-be09-48be-b15b-b665d6cac20c")
+	)
+	(junction
+		(at 172.72 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6c478cdc-d673-4d45-9de3-4716cd89519f")
+	)
+	(junction
 		(at 86.36 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78b62df2-385a-4931-a7fa-c03b46242700")
+	)
+	(junction
+		(at 172.72 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e580362-fe09-48eb-a677-161afba3161b")
+	)
+	(junction
+		(at 172.72 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8186e4cd-5c81-435b-8651-70b2745a8589")
+	)
+	(junction
+		(at 172.72 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ec8aa38-7f20-48d2-bd4f-cc3f7db8d892")
+	)
+	(junction
+		(at 172.72 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1e35f16-51f4-4213-9e7c-947d788399b2")
+	)
+	(junction
+		(at 172.72 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db77f226-2afa-45a7-a878-a9da682b7ccf")
+	)
+	(junction
+		(at 172.72 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e0fecd84-056b-4d27-8880-4b458c4ef447")
+	)
+	(junction
+		(at 172.72 25.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee1748a6-326c-42f1-8b8e-84cb5555e5bc")
 	)
 	(no_connect
 		(at 53.34 48.26)
@@ -1747,6 +1958,16 @@
 		)
 		(uuid "2249c10a-fdf3-41c0-acc8-58087c051cc4")
 	)
+	(wire
+		(pts
+			(xy 172.72 25.4) (xy 172.72 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "226985f8-081d-4152-8586-6fa582e730cf")
+	)
 	(bus
 		(pts
 			(xy 87.63 182.88) (xy 83.82 182.88)
@@ -1849,6 +2070,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 27.94) (xy 186.69 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bba62c3-0419-4b6a-ba77-8e6c58e29d4b")
+	)
+	(wire
+		(pts
 			(xy 125.73 165.1) (xy 124.46 165.1)
 		)
 		(stroke
@@ -1886,6 +2117,16 @@
 			(type default)
 		)
 		(uuid "41043445-9d13-4e85-967a-a5f6b8c010be")
+	)
+	(wire
+		(pts
+			(xy 172.72 33.02) (xy 172.72 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4114b10e-c9fe-4b8c-9608-559f7a9b2461")
 	)
 	(wire
 		(pts
@@ -2019,6 +2260,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 25.4) (xy 172.72 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "632ef13f-aae5-428a-9517-521c7c6b34c9")
+	)
+	(wire
+		(pts
 			(xy 172.72 30.48) (xy 186.69 30.48)
 		)
 		(stroke
@@ -2059,6 +2310,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 43.18) (xy 172.72 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fd47588-159b-46f9-b94e-cdad3d4b12b4")
+	)
+	(wire
+		(pts
 			(xy 90.17 186.69) (xy 91.44 186.69)
 		)
 		(stroke
@@ -2066,6 +2327,16 @@
 			(type default)
 		)
 		(uuid "71ccfb4e-515a-48f1-9915-4538f0909bba")
+	)
+	(wire
+		(pts
+			(xy 172.72 30.48) (xy 172.72 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "724580a1-0e7f-4194-8603-f1358ef2ff77")
 	)
 	(wire
 		(pts
@@ -2079,6 +2350,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 27.94) (xy 172.72 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "780ef026-f2b8-46ce-a65f-326927b26577")
+	)
+	(wire
+		(pts
 			(xy 172.72 48.26) (xy 186.69 48.26)
 		)
 		(stroke
@@ -2086,6 +2367,16 @@
 			(type default)
 		)
 		(uuid "78190723-7fcf-41f9-b2ce-74c6939ba4d1")
+	)
+	(wire
+		(pts
+			(xy 170.18 20.32) (xy 172.72 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "798523de-2937-400b-9d75-ee4aa559dbf8")
 	)
 	(wire
 		(pts
@@ -2199,6 +2490,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 48.26) (xy 172.72 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91834ad6-2e09-4db8-bb61-9ebb8f5bd78b")
+	)
+	(wire
+		(pts
 			(xy 120.65 58.42) (xy 119.38 58.42)
 		)
 		(stroke
@@ -2297,6 +2598,16 @@
 		)
 		(uuid "a474e279-aec3-4587-afe4-0eb2249ffd71")
 	)
+	(wire
+		(pts
+			(xy 172.72 45.72) (xy 172.72 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48eea16-e414-435c-ac5d-885be2d669bd")
+	)
 	(bus
 		(pts
 			(xy 128.27 170.18) (xy 128.27 173.99)
@@ -2326,16 +2637,6 @@
 			(type default)
 		)
 		(uuid "a6f3e222-c2fe-4890-9256-5a0741af9393")
-	)
-	(wire
-		(pts
-			(xy 172.72 27.94) (xy 186.69 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a83feb42-7f03-428d-bd84-9aafec808634")
 	)
 	(wire
 		(pts
@@ -2489,6 +2790,26 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 35.56) (xy 172.72 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdb7ea45-f94b-4bbd-9d20-c1273814209f")
+	)
+	(wire
+		(pts
+			(xy 172.72 40.64) (xy 172.72 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce1a1d50-2b1f-4462-b8ac-ea5e34e25663")
+	)
+	(wire
+		(pts
 			(xy 120.65 36.83) (xy 119.38 36.83)
 		)
 		(stroke
@@ -2589,6 +2910,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 38.1) (xy 172.72 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f923953d-e0ea-43ab-ab42-5b693ce7f8d4")
+	)
+	(wire
+		(pts
 			(xy 86.36 29.21) (xy 86.36 31.75)
 		)
 		(stroke
@@ -2598,12 +2929,12 @@
 		(uuid "fda8394f-3280-4623-ae87-145497061333")
 	)
 	(label "ADC-4"
-		(at 120.65 48.26 0)
+		(at 52.07 36.83 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "0074ba96-3432-4c3f-95c8-1e0213994ccb")
 	)
@@ -2618,7 +2949,7 @@
 		(uuid "01f9bfc3-8850-4347-9c79-02e954067d13")
 	)
 	(label "SPI-0.CS-0"
-		(at 120.65 52.07 0)
+		(at 120.65 58.42 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2700,7 +3031,7 @@
 		(uuid "1a3a2d7a-0fb1-4eda-a6f5-7202f94267cc")
 	)
 	(label "SPI-0.CS-2"
-		(at 120.65 58.42 0)
+		(at 120.65 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2709,28 +3040,8 @@
 		)
 		(uuid "1b29b182-858b-4d98-9256-2c5f7e45acec")
 	)
-	(label "PWR.MCU"
-		(at 172.72 30.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "205bb5d5-a271-4f34-92cd-3cebdc8d7862")
-	)
-	(label "PWR.MCU"
-		(at 172.72 35.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "22445e2c-770d-4133-880f-f44305a9130c")
-	)
 	(label "ENC.B-2"
-		(at 52.07 76.2 180)
+		(at 52.07 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2738,16 +3049,6 @@
 			(justify right bottom)
 		)
 		(uuid "231f916a-dcd1-415b-b715-99e05333f471")
-	)
-	(label "PWR.MCU"
-		(at 172.72 38.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2adc43aa-1190-4d54-8374-0842cb9a729c")
 	)
 	(label "I2C-0.SDA"
 		(at 124.46 173.99 180)
@@ -2788,16 +3089,6 @@
 			(justify right bottom)
 		)
 		(uuid "3dffae35-b2ee-4133-a16a-6b91b2e62a06")
-	)
-	(label "PWR.MCU"
-		(at 172.72 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "401a3622-1bf3-453f-a2e0-c98fd74dfbb5")
 	)
 	(label "SPI-0.MOSI"
 		(at 120.65 63.5 0)
@@ -2920,7 +3211,7 @@
 		(uuid "5b6c1bff-3276-44c1-b17d-d337cded3cb0")
 	)
 	(label "ENC.B-1"
-		(at 52.07 73.66 180)
+		(at 52.07 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2979,16 +3270,6 @@
 		)
 		(uuid "72123b9a-a2ae-4825-8fb9-c673bc4831a8")
 	)
-	(label "PWR.MCU"
-		(at 172.72 43.18 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "721c6db0-f039-4275-9a30-5b3e9fb40b5f")
-	)
 	(label "UART-0.TX"
 		(at 120.65 39.37 0)
 		(effects
@@ -3010,7 +3291,7 @@
 		(uuid "73b886f3-8156-4292-ba8e-f5387674e66e")
 	)
 	(label "PWR.MCU"
-		(at 172.72 27.94 180)
+		(at 170.18 20.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3018,16 +3299,6 @@
 			(justify right bottom)
 		)
 		(uuid "74e2f3fc-4b1e-4d7e-8454-c0937d1e1015")
-	)
-	(label "PWR.MCU"
-		(at 172.72 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "77a22522-fc7f-4735-97d9-e3ef17b3916e")
 	)
 	(label "SPI-0.MISO"
 		(at 124.46 165.1 180)
@@ -3048,16 +3319,6 @@
 			(justify left bottom)
 		)
 		(uuid "8215bb88-c186-48ec-a78e-ca6392bbed93")
-	)
-	(label "PWR.MCU"
-		(at 172.72 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8aa12f26-7f06-4d9b-b754-67c4d052938b")
 	)
 	(label "ADC-3"
 		(at 146.05 190.5 180)
@@ -3120,7 +3381,7 @@
 		(uuid "aac59e27-b958-4255-a236-15aa653ae1e4")
 	)
 	(label "ENC.A-0"
-		(at 52.07 52.07 180)
+		(at 52.07 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3170,12 +3431,12 @@
 		(uuid "b49eb59c-e1b7-4d9d-b6c0-f5590960fd77")
 	)
 	(label "ADC-3"
-		(at 120.65 45.72 0)
+		(at 52.07 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "b5390c13-be73-47cb-a685-28c755fae7b7")
 	)
@@ -3250,7 +3511,7 @@
 		(uuid "c51d43c4-96f5-404b-bd0c-748b4c54cd80")
 	)
 	(label "ENC.B-0"
-		(at 52.07 71.12 180)
+		(at 52.07 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3268,16 +3529,6 @@
 			(justify right bottom)
 		)
 		(uuid "cfc7ace2-9189-47a4-a36e-106f367314ca")
-	)
-	(label "PWR.MCU"
-		(at 172.72 33.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d0a07a54-c17f-47a4-b6e0-7e4af4969b13")
 	)
 	(label "PWR.5V"
 		(at 86.36 20.32 180)
@@ -3330,12 +3581,12 @@
 		(uuid "db47d651-dcb6-49ef-9da1-7ff8a733960f")
 	)
 	(label "ADC-1"
-		(at 52.07 39.37 180)
+		(at 120.65 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "e690739d-8295-4b8d-842a-8fb34d5b09ff")
 	)
@@ -3359,13 +3610,36 @@
 		)
 		(uuid "ed52a4b2-d46a-4e0a-a310-0ad14941aea4")
 	)
-	(label "ADC-0"
-		(at 52.07 36.83 180)
+	(label "PWR.PULL"
+		(at 170.18 25.4 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
+		)
+		(uuid "ed9a6cb4-16cb-4cbc-903d-243c97e7e17f")
+		(property "Netclass" "Low Power"
+			(at 170.18 26.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
+	)
+	(label "ADC-0"
+		(at 120.65 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
 		)
 		(uuid "f6b49991-8b41-461b-8b63-2f0cc880d89a")
 	)
@@ -3378,16 +3652,6 @@
 			(justify right bottom)
 		)
 		(uuid "f8200ee5-63eb-4699-a845-ff8027dca609")
-	)
-	(label "PWR.MCU"
-		(at 172.72 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fbfb05ce-df9b-4c28-8115-d00602e15a82")
 	)
 	(label "ENC.B-1"
 		(at 91.44 189.23 0)
@@ -5183,6 +5447,120 @@
 			(project "micromouse"
 				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
 					(reference "D-MCU-RECT-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_4ms_Net-tie:NetTie")
+		(at 172.72 22.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83a340c7-219b-43f3-b2d4-a1571e851072")
+		(property "Reference" "NT-MCU-PULL-0"
+			(at 174.625 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie"
+			(at 171.45 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+			(at 176.53 23.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 172.72 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Specifications" "DNP"
+			(at 168.91 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "DNP"
+			(at 168.91 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "Do Not Place"
+			(at 170.18 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75111409-23c7-453c-b3e9-960fbcfec206")
+		)
+		(pin "2"
+			(uuid "9f110acf-4d25-41e6-af14-92801643235c")
+		)
+		(instances
+			(project "micromouse"
+				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
+					(reference "NT-MCU-PULL-0")
 					(unit 1)
 				)
 			)

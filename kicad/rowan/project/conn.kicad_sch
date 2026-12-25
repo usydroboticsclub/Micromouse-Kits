@@ -4437,7 +4437,7 @@
 		)
 		(uuid "fab8ed96-07fa-474d-b2fc-b22ebbce78be")
 	)
-	(label "CONN.GND"
+	(label "CONN.GND-1"
 		(at 172.72 124.46 90)
 		(fields_autoplaced yes)
 		(effects
@@ -4560,7 +4560,7 @@
 		)
 		(uuid "2d1fd2a3-0989-4ac7-a528-8fa6b62090c6")
 	)
-	(label "CONN.GND"
+	(label "CONN.GND-0"
 		(at 162.56 124.46 90)
 		(fields_autoplaced yes)
 		(effects

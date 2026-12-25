@@ -1970,7 +1970,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 45.72) (xy 60.96 45.72)
+			(xy 59.69 45.72) (xy 60.96 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2438,6 +2438,16 @@
 		)
 		(uuid "fd9b5d61-eda8-462c-9340-b35c8e4bfabc")
 	)
+	(label "PWR.3V3"
+		(at 59.69 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "214e5130-a103-4040-ac61-b5f5055beda3")
+	)
 	(label "CTRL.FWD-1"
 		(at 87.63 48.26 0)
 		(effects
@@ -2458,16 +2468,6 @@
 		)
 		(uuid "2347f8fa-2c5b-4634-8331-f71a132953c5")
 	)
-	(label "PWR.GND"
-		(at 59.69 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "29b3ac2b-6c38-4f57-8c98-d7a64e59e4d8")
-	)
 	(label "CTRL.FWD-0"
 		(at 87.63 45.72 0)
 		(effects
@@ -2479,7 +2479,7 @@
 		(uuid "29bfc320-4234-4c98-aca3-e1d2a8281b72")
 	)
 	(label "PWR.3V3"
-		(at 55.88 45.72 180)
+		(at 59.69 45.72 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3364,7 +3364,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "187a27eb-313a-4c03-91c6-54b5c9e0281a")
-		(property "Reference" "U1"
+		(property "Reference" "U-MTR-IO-0"
 			(at 76.1063 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3576,7 +3576,7 @@
 		(instances
 			(project "micromouse"
 				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/7f33b9ff-800c-4674-b8a4-68e40a5820d4/8da0a0fe-e1aa-4648-a6d5-33974c36ad79"
-					(reference "U1")
+					(reference "U-MTR-IO-0")
 					(unit 1)
 				)
 			)
