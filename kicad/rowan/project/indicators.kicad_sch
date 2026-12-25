@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "PCM_4ms_IC:LP5024RSMR"
+		(symbol "micromouse:PCM_4ms_IC__LP5024RSMR_5ac69d7693"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_4ms_Package_QFP:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+			(property "Footprint" "micromouse:PCM_4ms_Package_QFP__QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_33059f3184"
 				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -147,7 +147,7 @@
 					)
 				)
 			)
-			(symbol "LP5024RSMR_0_1"
+			(symbol "PCM_4ms_IC__LP5024RSMR_5ac69d7693_0_1"
 				(rectangle
 					(start -10.16 30.48)
 					(end 10.16 -33.02)
@@ -160,7 +160,7 @@
 					)
 				)
 			)
-			(symbol "LP5024RSMR_1_1"
+			(symbol "PCM_4ms_IC__LP5024RSMR_5ac69d7693_1_1"
 				(pin power_out line
 					(at 12.7 27.94 180)
 					(length 2.54)
@@ -758,7 +758,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Capacitors:0402,1uF"
+		(symbol "micromouse:PCM_JLCPCB-Capacitors__0402,1uF_202b957caf"
 			(pin_numbers
 				(hide yes)
 			)
@@ -792,7 +792,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:C_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -990,7 +990,7 @@
 					)
 				)
 			)
-			(symbol "0402,1uF_0_1"
+			(symbol "PCM_JLCPCB-Capacitors__0402,1uF_202b957caf_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0.635) (xy 1.27 0.635)
@@ -1016,7 +1016,7 @@
 					)
 				)
 			)
-			(symbol "0402,1uF_1_1"
+			(symbol "PCM_JLCPCB-Capacitors__0402,1uF_202b957caf_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 3.175)
@@ -1056,7 +1056,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:LED,0805,Green"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1090,7 +1090,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_0805"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1255,7 +1255,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Green_0_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0) (xy -3.429 1.524) (xy -3.429 1.016) (xy -3.429 1.524) (xy -2.921 1.524)
@@ -1305,7 +1305,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Green_1_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -1345,7 +1345,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:LED,0805,Red"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1379,7 +1379,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_0805"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1643,7 +1643,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Red_0_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0) (xy -3.429 1.524) (xy -3.429 1.016) (xy -3.429 1.524) (xy -2.921 1.524)
@@ -1693,7 +1693,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Red_1_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -1733,7 +1733,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:LED,0805,White"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1767,7 +1767,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_0805"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1921,7 +1921,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,White_0_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0) (xy -3.429 1.524) (xy -3.429 1.016) (xy -3.429 1.524) (xy -2.921 1.524)
@@ -1971,7 +1971,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,White_1_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -2011,7 +2011,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:LED,0805,Yellow"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2045,7 +2045,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_0805"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2199,7 +2199,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Yellow_0_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0) (xy -3.429 1.524) (xy -3.429 1.016) (xy -3.429 1.524) (xy -2.921 1.524)
@@ -2249,7 +2249,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Yellow_1_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -2289,7 +2289,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0603,3kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0603,3kΩ_ff4b0d0cb0"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2322,7 +2322,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 					)
 				)
 			)
-			(symbol "0603,3kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,3kΩ_ff4b0d0cb0_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -2566,7 +2566,7 @@
 					)
 				)
 			)
-			(symbol "0603,3kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,3kΩ_ff4b0d0cb0_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -3617,7 +3617,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e")
 		(at 86.36 74.93 270)
 		(unit 1)
 		(body_style 1)
@@ -3649,7 +3649,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 73.152 90)
 			(hide yes)
 			(show_name no)
@@ -3830,7 +3830,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 86.36 87.63 270)
 		(unit 1)
 		(body_style 1)
@@ -3862,7 +3862,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 85.852 90)
 			(hide yes)
 			(show_name no)
@@ -4032,7 +4032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0402,1uF")
+		(lib_id "micromouse:PCM_JLCPCB-Capacitors__0402,1uF_202b957caf")
 		(at 38.1 116.84 0)
 		(mirror y)
 		(unit 1)
@@ -4065,7 +4065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 			(at 39.878 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -4268,7 +4268,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Red")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7")
 		(at 86.36 107.95 270)
 		(unit 1)
 		(body_style 1)
@@ -4300,7 +4300,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 106.172 90)
 			(hide yes)
 			(show_name no)
@@ -4580,7 +4580,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Red")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7")
 		(at 86.36 105.41 270)
 		(unit 1)
 		(body_style 1)
@@ -4612,7 +4612,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 103.632 90)
 			(hide yes)
 			(show_name no)
@@ -4892,7 +4892,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,White")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c")
 		(at 86.36 64.77 270)
 		(unit 1)
 		(body_style 1)
@@ -4924,7 +4924,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 62.992 90)
 			(hide yes)
 			(show_name no)
@@ -5094,7 +5094,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_4ms_IC:LP5024RSMR")
+		(lib_id "micromouse:PCM_4ms_IC__LP5024RSMR_5ac69d7693")
 		(at 66.04 85.09 0)
 		(unit 1)
 		(body_style 1)
@@ -5127,7 +5127,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Package_QFP:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+		(property "Footprint" "micromouse:PCM_4ms_Package_QFP__QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_33059f3184"
 			(at 66.04 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5335,7 +5335,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Red")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7")
 		(at 86.36 102.87 270)
 		(unit 1)
 		(body_style 1)
@@ -5367,7 +5367,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 101.092 90)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 86.36 92.71 270)
 		(unit 1)
 		(body_style 1)
@@ -5679,7 +5679,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 90.932 90)
 			(hide yes)
 			(show_name no)
@@ -5849,7 +5849,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Red")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Red_a39ac7b4c7")
 		(at 86.36 110.49 270)
 		(unit 1)
 		(body_style 1)
@@ -5881,7 +5881,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 108.712 90)
 			(hide yes)
 			(show_name no)
@@ -6161,7 +6161,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 86.36 90.17 270)
 		(unit 1)
 		(body_style 1)
@@ -6193,7 +6193,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 88.392 90)
 			(hide yes)
 			(show_name no)
@@ -6363,7 +6363,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e")
 		(at 86.36 80.01 270)
 		(unit 1)
 		(body_style 1)
@@ -6395,7 +6395,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 78.232 90)
 			(hide yes)
 			(show_name no)
@@ -6576,7 +6576,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,White")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c")
 		(at 86.36 59.69 270)
 		(unit 1)
 		(body_style 1)
@@ -6608,7 +6608,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 57.912 90)
 			(hide yes)
 			(show_name no)
@@ -6778,7 +6778,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e")
 		(at 86.36 77.47 270)
 		(unit 1)
 		(body_style 1)
@@ -6810,7 +6810,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 75.692 90)
 			(hide yes)
 			(show_name no)
@@ -6991,7 +6991,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,White")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c")
 		(at 86.36 62.23 270)
 		(unit 1)
 		(body_style 1)
@@ -7023,7 +7023,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 60.452 90)
 			(hide yes)
 			(show_name no)
@@ -7193,7 +7193,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,White")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,White_d5e42df49c")
 		(at 86.36 57.15 270)
 		(unit 1)
 		(body_style 1)
@@ -7225,7 +7225,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 55.372 90)
 			(hide yes)
 			(show_name no)
@@ -7395,7 +7395,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Green")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Green_ec30597b7e")
 		(at 86.36 72.39 270)
 		(unit 1)
 		(body_style 1)
@@ -7427,7 +7427,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 70.612 90)
 			(hide yes)
 			(show_name no)
@@ -7608,7 +7608,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 86.36 95.25 270)
 		(unit 1)
 		(body_style 1)
@@ -7640,7 +7640,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 86.36 93.472 90)
 			(hide yes)
 			(show_name no)
@@ -7810,7 +7810,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,3kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0603,3kΩ_ff4b0d0cb0")
 		(at 53.34 119.38 0)
 		(mirror y)
 		(unit 1)
@@ -7842,7 +7842,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 			(at 55.118 119.38 90)
 			(hide yes)
 			(show_name no)

@@ -142,7 +142,7 @@
 			(xyz -0 -0 -0)
 		)
 	)
-	(model "/data/uni/usrc/proj/micromouse/pcb/downloads/johnpolakowski.STEP-Files/PTC_2920.step"
+	(model "${KIPRJMOD}/bakery/models/PTC_2920_cb968700f7.step"
 		(offset
 			(xyz 0 0 0)
 		)

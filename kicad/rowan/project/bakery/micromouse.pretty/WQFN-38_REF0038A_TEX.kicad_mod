@@ -444,7 +444,7 @@
 		(uuid "cf7e7444-ca27-4d9c-9ace-40e85bd31dd8")
 	)
 	(embedded_fonts no)
-	(model "/data/uni/usrc/proj/cloak/pcb/footprints/TPS25730ADREFR/REF0038A.stp"
+	(model "${KIPRJMOD}/bakery/models/REF0038A_b163a5cb3f.stp"
 		(offset
 			(xyz 0 0 0)
 		)

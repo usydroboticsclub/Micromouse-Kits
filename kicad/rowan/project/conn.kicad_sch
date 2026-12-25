@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "PCM_SL_Pin_Headers:PINHD_1x20_Female"
+		(symbol "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+			(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 				(at 2.54 33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -92,7 +92,7 @@
 					)
 				)
 			)
-			(symbol "PINHD_1x20_Female_0_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb_0_1"
 				(rectangle
 					(start -1.27 25.4)
 					(end 1.905 -25.4)
@@ -1305,7 +1305,7 @@
 					)
 				)
 			)
-			(symbol "PINHD_1x20_Female_1_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb_1_1"
 				(pin passive line
 					(at -3.81 24.13 0)
 					(length 2.54)
@@ -1669,7 +1669,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_SL_Pin_Headers:PINHD_1x2_Female"
+		(symbol "micromouse:PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1695,7 +1695,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+			(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x02_P2.54mm_Vertical_eb8f3bb385"
 				(at 2.54 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1750,7 +1750,7 @@
 					)
 				)
 			)
-			(symbol "PINHD_1x2_Female_0_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc_0_1"
 				(rectangle
 					(start -1.27 2.54)
 					(end 1.905 -2.54)
@@ -1883,7 +1883,7 @@
 					)
 				)
 			)
-			(symbol "PINHD_1x2_Female_1_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc_1_1"
 				(pin passive line
 					(at -3.81 1.27 0)
 					(length 2.54)
@@ -1955,7 +1955,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5096,7 +5096,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 165.1 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5156,7 +5156,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SL_Pin_Headers:PINHD_1x20_Female")
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb")
 		(at 189.23 87.63 0)
 		(mirror y)
 		(unit 1)
@@ -5189,7 +5189,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 			(at 186.69 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5303,7 +5303,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SL_Pin_Headers:PINHD_1x2_Female")
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc")
 		(at 125.73 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -5336,7 +5336,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x02_P2.54mm_Vertical_eb8f3bb385"
 			(at 128.27 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5396,7 +5396,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SL_Pin_Headers:PINHD_1x20_Female")
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb")
 		(at 158.75 87.63 0)
 		(mirror y)
 		(unit 1)
@@ -5429,7 +5429,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 			(at 156.21 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5573,7 +5573,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 185.42 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5633,7 +5633,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SL_Pin_Headers:PINHD_1x20_Female")
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb")
 		(at 168.91 87.63 0)
 		(mirror y)
 		(unit 1)
@@ -5666,7 +5666,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 			(at 166.37 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5810,7 +5810,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 175.26 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5900,7 +5900,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 154.94 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5960,7 +5960,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_SL_Pin_Headers:PINHD_1x20_Female")
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb")
 		(at 179.07 87.63 0)
 		(mirror y)
 		(unit 1)
@@ -5993,7 +5993,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 			(at 176.53 54.61 0)
 			(hide yes)
 			(show_name no)

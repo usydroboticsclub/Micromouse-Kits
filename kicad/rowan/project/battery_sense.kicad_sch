@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "PCM_JLCPCB-Analog:Op-Amp, LM358DR2G"
+		(symbol "micromouse:PCM_JLCPCB-Analog__Op-Amp, LM358DR2G_77047f105e"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -37,7 +37,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL"
+			(property "Footprint" "micromouse:PCM_JLCPCB__SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL_fe4e9df8c0"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -259,7 +259,7 @@
 					)
 				)
 			)
-			(symbol "Op-Amp, LM358DR2G_0_1"
+			(symbol "PCM_JLCPCB-Analog__Op-Amp, LM358DR2G_77047f105e_0_1"
 				(rectangle
 					(start -10.16 8.128)
 					(end 10.16 -5.588)
@@ -440,7 +440,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,1kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5"
 			(pin_numbers
 				(hide yes)
 			)
@@ -473,7 +473,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -704,7 +704,7 @@
 					)
 				)
 			)
-			(symbol "0402,1kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -717,7 +717,7 @@
 					)
 				)
 			)
-			(symbol "0402,1kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -757,7 +757,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,200kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,200kΩ_1394b4d0b9"
 			(pin_numbers
 				(hide yes)
 			)
@@ -790,7 +790,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1021,7 +1021,7 @@
 					)
 				)
 			)
-			(symbol "0402,200kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,200kΩ_1394b4d0b9_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -1034,7 +1034,7 @@
 					)
 				)
 			)
-			(symbol "0402,200kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,200kΩ_1394b4d0b9_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1894,7 +1894,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 77.47 97.79 90)
 		(unit 1)
 		(body_style 1)
@@ -1924,7 +1924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 77.47 99.568 90)
 			(hide yes)
 			(show_name no)
@@ -2160,7 +2160,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 77.47 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -2190,7 +2190,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 77.47 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -2426,7 +2426,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 100.33 115.57 90)
 		(unit 1)
 		(body_style 1)
@@ -2456,7 +2456,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 100.33 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -2692,7 +2692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,200kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,200kΩ_1394b4d0b9")
 		(at 100.33 97.79 270)
 		(mirror x)
 		(unit 1)
@@ -2723,7 +2723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 100.33 99.568 90)
 			(hide yes)
 			(show_name no)
@@ -2959,7 +2959,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 77.47 124.46 90)
 		(unit 1)
 		(body_style 1)
@@ -2989,7 +2989,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 77.47 126.238 90)
 			(hide yes)
 			(show_name no)
@@ -3225,7 +3225,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 124.46 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -3255,7 +3255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 124.46 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -3491,7 +3491,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Analog:Op-Amp, LM358DR2G")
+		(lib_id "micromouse:PCM_JLCPCB-Analog__Op-Amp, LM358DR2G_77047f105e")
 		(at 83.82 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -3522,7 +3522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL"
+		(property "Footprint" "micromouse:PCM_JLCPCB__SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL_fe4e9df8c0"
 			(at 83.82 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3767,7 +3767,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 124.46 124.46 90)
 		(unit 1)
 		(body_style 1)
@@ -3797,7 +3797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 124.46 126.238 90)
 			(hide yes)
 			(show_name no)
@@ -4033,7 +4033,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 100.33 124.46 90)
 		(unit 1)
 		(body_style 1)
@@ -4063,7 +4063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 100.33 126.238 90)
 			(hide yes)
 			(show_name no)
@@ -4299,7 +4299,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,1kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,1kΩ_3b7d423bb5")
 		(at 77.47 115.57 90)
 		(unit 1)
 		(body_style 1)
@@ -4329,7 +4329,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 77.47 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4565,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,200kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,200kΩ_1394b4d0b9")
 		(at 100.33 106.68 90)
 		(unit 1)
 		(body_style 1)
@@ -4595,7 +4595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 100.33 108.458 90)
 			(hide yes)
 			(show_name no)

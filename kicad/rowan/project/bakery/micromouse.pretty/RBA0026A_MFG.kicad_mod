@@ -506,7 +506,7 @@
 		(uuid "045d6d41-725d-4283-8f7e-de1e90ade057")
 	)
 	(embedded_fonts no)
-	(model "/data/uni/usrc/proj/cloak/pcb/footprints/PQ25692QWRBARQ1/RBA0026A.stp"
+	(model "${KIPRJMOD}/bakery/models/RBA0026A_5cf7c8d7ea.stp"
 		(offset
 			(xyz 0 0 0)
 		)

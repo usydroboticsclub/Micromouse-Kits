@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "Connector:TestPoint"
+		(symbol "micromouse:Connector__TestPoint_dec32a5d7d"
 			(pin_numbers
 				(hide yes)
 			)
@@ -99,7 +99,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_0_1"
+			(symbol "Connector__TestPoint_dec32a5d7d_0_1"
 				(circle
 					(center 0 3.302)
 					(radius 0.762)
@@ -112,7 +112,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_1_1"
+			(symbol "Connector__TestPoint_dec32a5d7d_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_4ms_Net-tie:NetTie"
+		(symbol "micromouse:PCM_4ms_Net-tie__NetTie_fad27cd728"
 			(pin_numbers
 				(hide yes)
 			)
@@ -168,7 +168,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+			(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 				(at -0.635 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -245,7 +245,7 @@
 					)
 				)
 			)
-			(symbol "NetTie_1_1"
+			(symbol "PCM_4ms_Net-tie__NetTie_fad27cd728_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 2.54)
@@ -316,7 +316,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_Espressif:ESP32-DevKitM-1"
+			(property "Footprint" "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0"
 				(at 0 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1035,7 +1035,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_SOD-123FL"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1343,7 +1343,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2049,16 +2049,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 78.74) (xy 194.31 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "147e210a-31ec-4cd5-b9c0-8d9d63852a52")
-	)
-	(wire
-		(pts
 			(xy 86.36 21.59) (xy 87.63 21.59)
 		)
 		(stroke
@@ -2179,16 +2169,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 71.12) (xy 194.31 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3163eba0-b85e-4513-9549-b9f9118ae8be")
-	)
-	(wire
-		(pts
 			(xy 146.05 182.88) (xy 147.32 182.88)
 		)
 		(stroke
@@ -2236,16 +2216,6 @@
 			(type default)
 		)
 		(uuid "395f0e21-f66f-4093-8aa3-43bd92f3beaa")
-	)
-	(wire
-		(pts
-			(xy 191.77 55.88) (xy 194.31 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ad34ba4-f741-483a-802c-8d7d11c2e7d8")
 	)
 	(wire
 		(pts
@@ -2727,16 +2697,6 @@
 		)
 		(uuid "9ea36751-c01b-46f9-8633-f7a7576cf84a")
 	)
-	(wire
-		(pts
-			(xy 191.77 73.66) (xy 194.31 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f7a9ec9-c683-41ae-a235-92de9cf9229f")
-	)
 	(bus
 		(pts
 			(xy 128.27 179.07) (xy 124.46 179.07)
@@ -2776,16 +2736,6 @@
 			(type default)
 		)
 		(uuid "a3b47c03-a491-4428-aa00-594d0bc48391")
-	)
-	(wire
-		(pts
-			(xy 191.77 60.96) (xy 194.31 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a43d2cc7-20a1-40e2-9332-b25ac0790e1e")
 	)
 	(bus
 		(pts
@@ -2889,16 +2839,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 66.04) (xy 194.31 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b416fe4b-b93e-4d22-b9c2-7d15e24a2b5b")
-	)
-	(wire
-		(pts
 			(xy 52.07 71.12) (xy 53.34 71.12)
 		)
 		(stroke
@@ -2946,16 +2886,6 @@
 			(type default)
 		)
 		(uuid "bc9b6d20-894d-4f97-95f0-1c2bf2226834")
-	)
-	(wire
-		(pts
-			(xy 191.77 58.42) (xy 194.31 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be6a5bc0-bc91-40ff-a7dc-8026d370e1cd")
 	)
 	(wire
 		(pts
@@ -3039,16 +2969,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 68.58) (xy 194.31 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0f927f1-bdda-4507-8a62-7db73114f989")
-	)
-	(wire
-		(pts
 			(xy 194.31 45.72) (xy 200.66 45.72)
 		)
 		(stroke
@@ -3066,16 +2986,6 @@
 			(type default)
 		)
 		(uuid "d7ab1169-2a9a-4b19-8c8c-fcfca7e1ef34")
-	)
-	(wire
-		(pts
-			(xy 191.77 76.2) (xy 194.31 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db2b6a5c-e27f-4d23-9542-1d318d529f42")
 	)
 	(bus
 		(pts
@@ -3139,16 +3049,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 63.5) (xy 194.31 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0fe4411-8de6-4beb-8137-a06122dd12c3")
-	)
-	(wire
-		(pts
 			(xy 52.07 59.69) (xy 53.34 59.69)
 		)
 		(stroke
@@ -3186,16 +3086,6 @@
 			(justify right bottom)
 		)
 		(uuid "0074ba96-3432-4c3f-95c8-1e0213994ccb")
-	)
-	(label "SPI-0.MISO"
-		(at 194.31 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0149e061-222f-4606-9d33-31e44fbd4a3d")
 	)
 	(label "UART-0.TX"
 		(at 124.46 156.21 180)
@@ -3309,16 +3199,6 @@
 		)
 		(uuid "231f916a-dcd1-415b-b715-99e05333f471")
 	)
-	(label "SPI-0.CS-0"
-		(at 194.31 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2530ad8f-7cd7-44ae-b897-1eae6b496308")
-	)
 	(label "I2C-0.SDA"
 		(at 124.46 173.99 180)
 		(effects
@@ -3328,16 +3208,6 @@
 			(justify right bottom)
 		)
 		(uuid "3413d904-c682-44cc-9c8e-bf48340de72f")
-	)
-	(label "SPI-0.CS-4"
-		(at 194.31 78.74 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "344381a2-cbf0-4d9a-b173-a19faba06efd")
 	)
 	(label "PWR.5V"
 		(at 154.94 171.45 0)
@@ -3459,16 +3329,6 @@
 		)
 		(uuid "5214cd63-5f77-45b3-abde-32ea8478e2b4")
 	)
-	(label "SPI-0.CS-1"
-		(at 194.31 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "551f0dcc-b073-4dd8-8ea1-d6718d4b7393")
-	)
 	(label "SPI-0.CS-0"
 		(at 124.46 182.88 180)
 		(effects
@@ -3549,16 +3409,6 @@
 		)
 		(uuid "670ab806-a871-4222-95c1-7a289d4987ee")
 	)
-	(label "SPI-0.SCLK"
-		(at 194.31 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6764e475-b6aa-479f-8dbf-4d207e654e58")
-	)
 	(label "BAT.VS"
 		(at 143.51 171.45 0)
 		(effects
@@ -3619,26 +3469,6 @@
 		)
 		(uuid "8215bb88-c186-48ec-a78e-ca6392bbed93")
 	)
-	(label "I2C-0.SCL"
-		(at 194.31 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "868f8a63-8237-4f81-9bc1-a577376d961f")
-	)
-	(label "SPI-0.CS-2"
-		(at 194.31 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "88f114b1-566d-4afc-8a08-e0a1cc78e58d")
-	)
 	(label "ADC-3"
 		(at 146.05 190.5 180)
 		(effects
@@ -3659,16 +3489,6 @@
 		)
 		(uuid "9a8a9beb-620a-443d-938f-5cbf319f212a")
 	)
-	(label "I2C-0.SDA"
-		(at 194.31 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9ada1fca-8d65-4229-9ed6-4c5fd8f597c1")
-	)
 	(label "SPI-0.CS-3"
 		(at 124.46 190.5 180)
 		(effects
@@ -3678,16 +3498,6 @@
 			(justify right bottom)
 		)
 		(uuid "9ae69ae3-ac40-48bf-b461-27551f80f971")
-	)
-	(label "SPI-0.CS-3"
-		(at 194.31 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a124801b-12dd-46d9-a5ad-9ef9796582c4")
 	)
 	(label "ADC-0"
 		(at 146.05 182.88 180)
@@ -3738,16 +3548,6 @@
 			(justify right bottom)
 		)
 		(uuid "ab545d3e-0626-4b5c-b3be-df51a45b99be")
-	)
-	(label "SPI-0.MOSI"
-		(at 194.31 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "acc48a30-ec52-4b3a-a774-7cbc846a1d6a")
 	)
 	(label "SPI-0.MOSI"
 		(at 200.66 38.1 0)
@@ -4338,7 +4138,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 32.258 90)
 			(hide yes)
 			(show_name no)
@@ -4574,7 +4374,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 87.63 21.59 270)
 		(mirror x)
 		(unit 1)
@@ -4607,7 +4407,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 			(at 87.63 16.51 0)
 			(hide yes)
 			(show_name no)
@@ -4664,95 +4464,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 71.12 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "140bce53-9afe-417e-95cb-77b1ec5c4f75")
-		(property "Reference" "TP-MCU-COM-6"
-			(at 186.69 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "CS-1"
-			(at 191.77 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "146b01cf-f9e1-4159-8a41-f4dd82387f32")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0")
 		(at 86.36 67.31 0)
 		(unit 1)
@@ -4785,7 +4496,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Espressif:ESP32-DevKitM-1"
+		(property "Footprint" "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0"
 			(at 86.36 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -4930,95 +4641,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "15302f9b-d4f8-40aa-b422-9be1ff92ea4d")
-		(property "Reference" "TP-MCU-COM-7"
-			(at 186.69 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 71.12 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "CS-2"
-			(at 191.77 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8259a270-63b0-4390-9913-455ee4f51981")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 48.26 90)
 		(unit 1)
@@ -5051,7 +4673,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 50.038 90)
 			(hide yes)
 			(show_name no)
@@ -5319,7 +4941,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 44.958 90)
 			(hide yes)
 			(show_name no)
@@ -5587,7 +5209,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 47.498 90)
 			(hide yes)
 			(show_name no)
@@ -5823,95 +5445,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 55.88 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "651e4836-0eb2-4a16-bf7b-cfdca2526a04")
-		(property "Reference" "TP-MCU-COM-0"
-			(at 186.69 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 53.34 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "SDA"
-			(at 191.77 55.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6eedebb5-c93f-4df4-8ccf-d6fffbc8a3b3")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-0")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Diodes__General,1N4001W_55a5d3b301")
 		(at 86.36 25.4 0)
 		(unit 1)
@@ -5945,7 +5478,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_SOD-123FL"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 			(at 84.582 25.4 90)
 			(hide yes)
 			(show_name no)
@@ -6159,7 +5692,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_4ms_Net-tie:NetTie")
+		(lib_id "micromouse:PCM_4ms_Net-tie__NetTie_fad27cd728")
 		(at 172.72 22.86 90)
 		(unit 1)
 		(body_style 1)
@@ -6191,7 +5724,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+		(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 			(at 176.53 23.495 0)
 			(hide yes)
 			(show_name no)
@@ -6273,95 +5806,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "926e67c5-d680-40cd-999e-b59a77099242")
-		(property "Reference" "TP-MCU-COM-9"
-			(at 186.69 78.74 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "CS-4"
-			(at 191.77 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b5bb3882-07db-499f-80e4-4b3a10a9ad28")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 40.64 90)
 		(unit 1)
@@ -6394,7 +5838,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 42.418 90)
 			(hide yes)
 			(show_name no)
@@ -6662,7 +6106,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 52.578 90)
 			(hide yes)
 			(show_name no)
@@ -6898,95 +6342,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ba5117ed-7575-4261-80db-63c3e3c316ee")
-		(property "Reference" "TP-MCU-COM-2"
-			(at 186.69 60.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "MISO"
-			(at 191.77 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9f227277-7a01-4ab4-8c81-930f76c33160")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 33.02 90)
 		(unit 1)
@@ -7019,7 +6374,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 34.798 90)
 			(hide yes)
 			(show_name no)
@@ -7255,96 +6610,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ccc9fa6c-ca30-4d71-93b4-07616760239b")
-		(property "Reference" "TP-MCU-COM-3"
-			(at 186.69 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "SCLK"
-			(at 191.77 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e2b30435-9447-4631-a2be-53c3e731fff9")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 87.63 29.21 270)
 		(mirror x)
 		(unit 1)
@@ -7377,7 +6643,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 			(at 87.63 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -7434,95 +6700,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 58.42 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d4eb769b-48f7-488c-b965-93d2735f078b")
-		(property "Reference" "TP-MCU-COM-1"
-			(at 186.69 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 55.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "SCL"
-			(at 191.77 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52b25c98-8c6c-4851-a6af-8c8ea5569b66")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 38.1 90)
 		(unit 1)
@@ -7555,7 +6732,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 39.878 90)
 			(hide yes)
 			(show_name no)
@@ -7791,95 +6968,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 76.2 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "db171006-9fde-46a3-8fae-64eb834c7c53")
-		(property "Reference" "TP-MCU-COM-8"
-			(at 186.69 76.2 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 73.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "CS-3"
-			(at 191.77 76.2 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cdf1b3aa-b60f-4177-b5b7-fff631d8bc79")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 35.56 90)
 		(unit 1)
@@ -7912,7 +7000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 37.338 90)
 			(hide yes)
 			(show_name no)
@@ -8148,184 +7236,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 66.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e1feb293-fedc-4b28-916a-eaf4dc5fd8f2")
-		(property "Reference" "TP-MCU-COM-4"
-			(at 186.69 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 63.5 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "MOSI"
-			(at 191.77 66.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d5edd60-884c-40dd-931d-d5c5e22ff14a")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 191.77 68.58 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f987f3a5-f155-4eec-b06c-f97c830b5874")
-		(property "Reference" "TP-MCU-COM-5"
-			(at 186.69 68.58 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 188.468 66.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
-			(at 191.77 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 191.77 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "CS-0"
-			(at 191.77 68.58 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b06eb2a9-ec20-4f1f-afb9-1110da3d0274")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7"
-					(reference "TP-MCU-COM-5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,100kΩ_41f48f464f")
 		(at 190.5 27.94 90)
 		(unit 1)
@@ -8358,7 +7268,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 190.5 29.718 90)
 			(hide yes)
 			(show_name no)

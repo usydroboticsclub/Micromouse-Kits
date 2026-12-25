@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "Motor:Motor_DC"
+		(symbol "micromouse:Motor__Motor_DC_b37c3acf34"
 			(pin_names
 				(offset 0)
 			)
@@ -97,7 +97,7 @@
 					)
 				)
 			)
-			(symbol "Motor_DC_0_0"
+			(symbol "Motor__Motor_DC_b37c3acf34_0_0"
 				(polyline
 					(pts
 						(xy -1.27 -3.302) (xy -1.27 0.508) (xy 0 -2.032) (xy 1.27 0.508) (xy 1.27 -3.302)
@@ -111,7 +111,7 @@
 					)
 				)
 			)
-			(symbol "Motor_DC_0_1"
+			(symbol "Motor__Motor_DC_b37c3acf34_0_1"
 				(polyline
 					(pts
 						(xy 0 2.032) (xy 0 2.54)
@@ -172,7 +172,7 @@
 					)
 				)
 			)
-			(symbol "Motor_DC_1_1"
+			(symbol "Motor__Motor_DC_b37c3acf34_1_1"
 				(pin passive line
 					(at 0 5.08 270)
 					(length 2.54)
@@ -212,7 +212,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,2kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26"
 			(pin_numbers
 				(hide yes)
 			)
@@ -245,7 +245,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -476,7 +476,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -489,7 +489,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -529,7 +529,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_fab:MountingHole_M3"
+		(symbol "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 			(pin_numbers
 				(hide yes)
 			)
@@ -561,7 +561,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_fab:MountingHole_M3"
+			(property "Footprint" "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -594,7 +594,7 @@
 					)
 				)
 			)
-			(symbol "MountingHole_M3_0_1"
+			(symbol "PCM_fab__MountingHole_M3_93a0acf768_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -1.905 0)
@@ -655,7 +655,7 @@
 					)
 				)
 			)
-			(symbol "MountingHole_M3_1_1"
+			(symbol "PCM_fab__MountingHole_M3_93a0acf768_1_1"
 				(text "M3"
 					(at 0.635 -1.905 0)
 					(effects
@@ -700,7 +700,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_SparkFun-Fuse:1812"
+			(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1527,7 +1527,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2743,7 +2743,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 45.72 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -2858,7 +2858,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 45.72 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -2930,7 +2930,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 91.44 34.29 270)
 		(mirror x)
 		(unit 1)
@@ -2963,7 +2963,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 91.44 36.068 90)
 			(hide yes)
 			(show_name no)
@@ -3359,7 +3359,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 45.72 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3431,7 +3431,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 91.44 36.83 270)
 		(mirror x)
 		(unit 1)
@@ -3464,7 +3464,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 91.44 38.608 90)
 			(hide yes)
 			(show_name no)
@@ -3712,7 +3712,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:MountingHole_M3")
+		(lib_id "micromouse:PCM_fab__MountingHole_M3_93a0acf768")
 		(at 129.54 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -3744,7 +3744,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:MountingHole_M3"
+		(property "Footprint" "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 			(at 129.54 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3799,7 +3799,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:MountingHole_M3")
+		(lib_id "micromouse:PCM_fab__MountingHole_M3_93a0acf768")
 		(at 113.03 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -3831,7 +3831,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:MountingHole_M3"
+		(property "Footprint" "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 			(at 113.03 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3886,7 +3886,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:MountingHole_M3")
+		(lib_id "micromouse:PCM_fab__MountingHole_M3_93a0acf768")
 		(at 113.03 63.5 0)
 		(unit 1)
 		(body_style 1)
@@ -3918,7 +3918,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:MountingHole_M3"
+		(property "Footprint" "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 			(at 113.03 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -4006,7 +4006,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 			(at 102.87 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4089,7 +4089,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Motor:Motor_DC")
+		(lib_id "micromouse:Motor__Motor_DC_b37c3acf34")
 		(at 86.36 72.39 0)
 		(mirror y)
 		(unit 1)
@@ -4184,7 +4184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:MountingHole_M3")
+		(lib_id "micromouse:PCM_fab__MountingHole_M3_93a0acf768")
 		(at 129.54 67.31 0)
 		(unit 1)
 		(body_style 1)
@@ -4216,7 +4216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:MountingHole_M3"
+		(property "Footprint" "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 			(at 129.54 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -4271,7 +4271,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 91.44 39.37 270)
 		(mirror x)
 		(unit 1)
@@ -4304,7 +4304,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 91.44 41.148 90)
 			(hide yes)
 			(show_name no)
@@ -4552,7 +4552,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 91.44 41.91 270)
 		(mirror x)
 		(unit 1)
@@ -4585,7 +4585,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 91.44 43.688 90)
 			(hide yes)
 			(show_name no)
@@ -4980,7 +4980,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 45.72 31.75 0)
 			(hide yes)
 			(show_name no)

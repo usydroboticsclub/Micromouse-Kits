@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "PCM_JLCPCB-Diodes:Zener,BZT52C2V7S"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__Zener,BZT52C2V7S_e3a144d6c5"
 			(pin_numbers
 				(hide yes)
 			)
@@ -45,7 +45,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_SOD-323"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -199,7 +199,7 @@
 					)
 				)
 			)
-			(symbol "Zener,BZT52C2V7S_0_1"
+			(symbol "PCM_JLCPCB-Diodes__Zener,BZT52C2V7S_e3a144d6c5_0_1"
 				(polyline
 					(pts
 						(xy -1.27 1.27) (xy 0 -1.27) (xy 1.27 1.27) (xy -1.27 1.27)
@@ -225,7 +225,7 @@
 					)
 				)
 			)
-			(symbol "Zener,BZT52C2V7S_1_1"
+			(symbol "PCM_JLCPCB-Diodes__Zener,BZT52C2V7S_e3a144d6c5_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -265,7 +265,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,2kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26"
 			(pin_numbers
 				(hide yes)
 			)
@@ -298,7 +298,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -529,7 +529,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -542,7 +542,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -614,7 +614,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_SparkFun-Fuse:1812"
+			(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1827,7 +1827,7 @@
 		(uuid "f3735407-8bd9-4211-9f02-4d8b76ebe6d9")
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 128.27 73.66 270)
 		(mirror x)
 		(unit 1)
@@ -1860,7 +1860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 128.27 75.438 90)
 			(hide yes)
 			(show_name no)
@@ -2112,7 +2112,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 86.36 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -2144,7 +2144,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 86.36 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -2396,7 +2396,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:Zener,BZT52C2V7S")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__Zener,BZT52C2V7S_e3a144d6c5")
 		(at 143.51 87.63 270)
 		(unit 1)
 		(body_style 1)
@@ -2426,7 +2426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_SOD-323"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 			(at 143.51 85.852 90)
 			(hide yes)
 			(show_name no)
@@ -2601,7 +2601,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 86.36 83.82 90)
 		(unit 1)
 		(body_style 1)
@@ -2633,7 +2633,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 86.36 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -2917,7 +2917,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 86.36 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2993,7 +2993,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 128.27 83.82 270)
 		(mirror x)
 		(unit 1)
@@ -3026,7 +3026,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 128.27 85.598 90)
 			(hide yes)
 			(show_name no)
@@ -3310,7 +3310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 86.36 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3386,7 +3386,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 128.27 76.2 270)
 		(mirror x)
 		(unit 1)
@@ -3419,7 +3419,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 128.27 77.978 90)
 			(hide yes)
 			(show_name no)
@@ -3671,7 +3671,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 128.27 78.74 270)
 		(mirror x)
 		(unit 1)
@@ -3704,7 +3704,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 128.27 80.518 90)
 			(hide yes)
 			(show_name no)
@@ -3988,7 +3988,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Fuse:1812"
+		(property "Footprint" "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 			(at 86.36 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4185,7 +4185,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 128.27 81.28 270)
 		(mirror x)
 		(unit 1)
@@ -4218,7 +4218,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 128.27 83.058 90)
 			(hide yes)
 			(show_name no)

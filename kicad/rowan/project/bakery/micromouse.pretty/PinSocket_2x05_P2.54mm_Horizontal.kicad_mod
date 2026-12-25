@@ -906,7 +906,7 @@
 		(uuid "ba6608ac-53e2-42d8-b9ec-8084c5685cb8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+	(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 		(offset
 			(xyz 0 0 0)
 		)

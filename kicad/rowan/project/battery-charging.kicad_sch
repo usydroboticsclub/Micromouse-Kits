@@ -11,7 +11,7 @@
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
-		(symbol "Connector:TestPoint"
+		(symbol "micromouse:Connector__TestPoint_dec32a5d7d"
 			(pin_numbers
 				(hide yes)
 			)
@@ -99,7 +99,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_0_1"
+			(symbol "Connector__TestPoint_dec32a5d7d_0_1"
 				(circle
 					(center 0 3.302)
 					(radius 0.762)
@@ -112,7 +112,7 @@
 					)
 				)
 			)
-			(symbol "TestPoint_1_1"
+			(symbol "Connector__TestPoint_dec32a5d7d_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
@@ -134,7 +134,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Battery"
+		(symbol "micromouse:Device__Battery_119b43a46d"
 			(pin_numbers
 				(hide yes)
 			)
@@ -246,7 +246,7 @@
 					)
 				)
 			)
-			(symbol "Battery_0_1"
+			(symbol "Device__Battery_119b43a46d_0_1"
 				(rectangle
 					(start -2.286 1.778)
 					(end 2.286 1.524)
@@ -364,7 +364,7 @@
 					)
 				)
 			)
-			(symbol "Battery_1_1"
+			(symbol "Device__Battery_119b43a46d_1_1"
 				(pin passive line
 					(at 0 5.08 270)
 					(length 2.54)
@@ -404,7 +404,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C"
+		(symbol "micromouse:Device__C_4a89d1c35b"
 			(pin_numbers
 				(hide yes)
 			)
@@ -493,7 +493,7 @@
 					)
 				)
 			)
-			(symbol "C_0_1"
+			(symbol "Device__C_4a89d1c35b_0_1"
 				(polyline
 					(pts
 						(xy -2.032 0.762) (xy 2.032 0.762)
@@ -519,7 +519,7 @@
 					)
 				)
 			)
-			(symbol "C_1_1"
+			(symbol "Device__C_4a89d1c35b_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -559,7 +559,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:L"
+		(symbol "micromouse:Device__L_5acd58f654"
 			(pin_numbers
 				(hide yes)
 			)
@@ -647,7 +647,7 @@
 					)
 				)
 			)
-			(symbol "L_0_1"
+			(symbol "Device__L_5acd58f654_0_1"
 				(arc
 					(start 0 2.54)
 					(mid 0.6323 1.905)
@@ -697,7 +697,7 @@
 					)
 				)
 			)
-			(symbol "L_1_1"
+			(symbol "Device__L_5acd58f654_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -737,7 +737,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
+		(symbol "micromouse:Device__LED_2376034a0a"
 			(pin_numbers
 				(hide yes)
 			)
@@ -836,7 +836,7 @@
 					)
 				)
 			)
-			(symbol "LED_0_1"
+			(symbol "Device__LED_2376034a0a_0_1"
 				(polyline
 					(pts
 						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
@@ -898,7 +898,7 @@
 					)
 				)
 			)
-			(symbol "LED_1_1"
+			(symbol "Device__LED_2376034a0a_1_1"
 				(pin passive line
 					(at -3.81 0 0)
 					(length 2.54)
@@ -938,7 +938,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R"
+		(symbol "micromouse:Device__R_b625414562"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1025,7 +1025,7 @@
 					)
 				)
 			)
-			(symbol "R_0_1"
+			(symbol "Device__R_b625414562_0_1"
 				(rectangle
 					(start -1.016 -2.54)
 					(end 1.016 2.54)
@@ -1038,7 +1038,7 @@
 					)
 				)
 			)
-			(symbol "R_1_1"
+			(symbol "Device__R_b625414562_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1078,7 +1078,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_Nuova-Elettronica-Capacitors:Polarized_Capacitor"
+		(symbol "micromouse:PCM_Nuova-Elettronica-Capacitors__Polarized_Capacitor_b9df6690e8"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1140,7 +1140,7 @@
 					)
 				)
 			)
-			(symbol "Polarized_Capacitor_0_1"
+			(symbol "PCM_Nuova-Elettronica-Capacitors__Polarized_Capacitor_b9df6690e8_0_1"
 				(polyline
 					(pts
 						(xy 1.375 0) (xy 0.875 0)
@@ -1154,7 +1154,7 @@
 					)
 				)
 			)
-			(symbol "Polarized_Capacitor_1_1"
+			(symbol "PCM_Nuova-Elettronica-Capacitors__Polarized_Capacitor_b9df6690e8_1_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy -1.016 0)
@@ -1236,7 +1236,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_fab:Thermistor_NTC"
+		(symbol "micromouse:PCM_fab__Thermistor_NTC_6716bc2649"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1268,7 +1268,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_fab:R_1206"
+			(property "Footprint" "micromouse:PCM_fab__R_1206_885f54e9eb"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1323,7 +1323,7 @@
 					)
 				)
 			)
-			(symbol "Thermistor_NTC_0_1"
+			(symbol "PCM_fab__Thermistor_NTC_6716bc2649_0_1"
 				(arc
 					(start -3.175 2.413)
 					(mid -3.0505 2.3165)
@@ -1469,7 +1469,7 @@
 					)
 				)
 			)
-			(symbol "Thermistor_NTC_1_1"
+			(symbol "PCM_fab__Thermistor_NTC_6716bc2649_1_1"
 				(pin passive line
 					(at 0 5.08 270)
 					(length 2.54)
@@ -1509,7 +1509,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:TVS0500DRV"
+		(symbol "micromouse:Power_Protection__TVS0500DRV_bfb2c0e360"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -1541,7 +1541,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(property "Footprint" "micromouse:Package_SON__WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_258609f327"
 				(at 5.08 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1596,7 +1596,7 @@
 					)
 				)
 			)
-			(symbol "TVS0500DRV_0_0"
+			(symbol "Power_Protection__TVS0500DRV_bfb2c0e360_0_0"
 				(rectangle
 					(start -11.43 2.54)
 					(end -5.08 -2.54)
@@ -1661,7 +1661,7 @@
 					)
 				)
 			)
-			(symbol "TVS0500DRV_0_1"
+			(symbol "Power_Protection__TVS0500DRV_bfb2c0e360_0_1"
 				(rectangle
 					(start -12.065 5.08)
 					(end 2.54 -5.08)
@@ -1781,7 +1781,7 @@
 					)
 				)
 			)
-			(symbol "TVS0500DRV_1_1"
+			(symbol "Power_Protection__TVS0500DRV_bfb2c0e360_1_1"
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -4793,7 +4793,7 @@
 		(uuid "ff4d6d33-182a-4bee-89c9-f0f5175a0a0c")
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 114.3 270)
 		(mirror x)
 		(unit 1)
@@ -4826,7 +4826,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0402"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_0402_0cf97e43c4"
 			(at 67.31 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -4886,7 +4886,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 137.16 270)
 		(unit 1)
 		(body_style 1)
@@ -4919,7 +4919,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4976,7 +4976,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 180.34 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -5008,7 +5008,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0201_0603Metric_5440c5212b"
 			(at 178.562 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -5068,7 +5068,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Battery")
+		(lib_id "micromouse:Device__Battery_119b43a46d")
 		(at 190.5 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -5101,7 +5101,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "micromouse:Connector_AMASS__AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_9808e09d06"
 			(at 190.5 87.376 90)
 			(hide yes)
 			(show_name no)
@@ -5183,7 +5183,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 109.22 57.15 180)
 		(unit 1)
 		(body_style 1)
@@ -5215,7 +5215,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 108.2548 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -5275,7 +5275,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 118.11 270)
 		(unit 1)
 		(body_style 1)
@@ -5308,7 +5308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5519,7 +5519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 259.08 55.88 0)
 		(mirror x)
 		(unit 1)
@@ -5552,7 +5552,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_1206_3216Metric_7b4c108323"
 			(at 260.0452 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5612,7 +5612,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 104.14 270)
 		(mirror x)
 		(unit 1)
@@ -5645,7 +5645,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0402"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_0402_0cf97e43c4"
 			(at 67.31 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -5783,7 +5783,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 151.13 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -5813,7 +5813,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0603_1608Metric_afa95254c3"
 			(at 151.13 83.058 90)
 			(hide yes)
 			(show_name no)
@@ -5950,7 +5950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 48.26 90)
 		(unit 1)
 		(body_style 1)
@@ -5982,7 +5982,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0805_2012Metric_aa5599db5b"
 			(at 73.66 47.2948 0)
 			(hide yes)
 			(show_name no)
@@ -6183,7 +6183,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 180.34 129.54 0)
 		(unit 1)
 		(body_style 1)
@@ -6215,7 +6215,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0201_0603Metric_5440c5212b"
 			(at 178.562 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -6275,7 +6275,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 43.18 90)
 		(unit 1)
 		(body_style 1)
@@ -6307,7 +6307,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 73.66 42.2148 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +6367,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 254 55.88 0)
 		(mirror x)
 		(unit 1)
@@ -6400,7 +6400,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0805_2012Metric_aa5599db5b"
 			(at 254.9652 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6449,7 +6449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 156.21 119.38 0)
 		(mirror x)
 		(unit 1)
@@ -6482,7 +6482,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 157.1752 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -6542,7 +6542,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 134.62 270)
 		(unit 1)
 		(body_style 1)
@@ -6575,7 +6575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6632,7 +6632,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 92.71 57.15 0)
 		(mirror x)
 		(unit 1)
@@ -6663,7 +6663,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 90.932 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -6723,7 +6723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 162.56 81.28 90)
 		(unit 1)
 		(body_style 1)
@@ -6753,7 +6753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:C_0603"
+		(property "Footprint" "micromouse:PCM_fab__C_0603_3fc212a460"
 			(at 166.37 80.3148 0)
 			(hide yes)
 			(show_name no)
@@ -6968,7 +6968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Nuova-Elettronica-Capacitors:Polarized_Capacitor")
+		(lib_id "micromouse:PCM_Nuova-Elettronica-Capacitors__Polarized_Capacitor_b9df6690e8")
 		(at 146.05 119.38 270)
 		(unit 1)
 		(body_style 1)
@@ -7000,7 +7000,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "micromouse:Capacitor_SMD__CP_Elec_6.3x5.4_162531e698"
 			(at 146.05 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7060,7 +7060,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 173.99 52.07 90)
 		(unit 1)
 		(body_style 1)
@@ -7090,7 +7090,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 173.99 53.848 90)
 			(hide yes)
 			(show_name no)
@@ -7150,7 +7150,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 123.19 60.96 90)
 		(unit 1)
 		(body_style 1)
@@ -7182,7 +7182,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0201_0603Metric_1b77f83788"
 			(at 127 59.9948 0)
 			(hide yes)
 			(show_name no)
@@ -7242,7 +7242,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 152.4 60.96 270)
 		(mirror x)
 		(unit 1)
@@ -7275,7 +7275,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0201_0603Metric_1b77f83788"
 			(at 148.59 59.9948 0)
 			(hide yes)
 			(show_name no)
@@ -7413,7 +7413,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 123.19 53.34 90)
 		(mirror x)
 		(unit 1)
@@ -7446,7 +7446,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0201_0603Metric_1b77f83788"
 			(at 127 54.3052 0)
 			(hide yes)
 			(show_name no)
@@ -7584,7 +7584,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 264.16 55.88 0)
 		(mirror x)
 		(unit 1)
@@ -7617,7 +7617,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_1206_3216Metric_7b4c108323"
 			(at 265.1252 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7677,7 +7677,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 123.19 270)
 		(unit 1)
 		(body_style 1)
@@ -7710,7 +7710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -7767,7 +7767,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 152.4 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -7799,7 +7799,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0201_0603Metric_1b77f83788"
 			(at 148.59 54.3052 0)
 			(hide yes)
 			(show_name no)
@@ -7859,7 +7859,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 101.6 62.23 270)
 		(mirror x)
 		(unit 1)
@@ -7890,7 +7890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 101.6 64.008 90)
 			(hide yes)
 			(show_name no)
@@ -7950,7 +7950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
+		(lib_id "micromouse:Device__L_5acd58f654")
 		(at 144.78 87.63 180)
 		(unit 1)
 		(body_style 1)
@@ -7980,7 +7980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Inductor_SMD_AKL:L_Vishay_IHLP-4040"
+		(property "Footprint" "micromouse:PCM_Inductor_SMD_AKL__L_Vishay_IHLP-4040_bdc893e64c"
 			(at 144.78 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8117,7 +8117,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 151.13 93.98 270)
 		(unit 1)
 		(body_style 1)
@@ -8147,7 +8147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0603_1608Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0603_1608Metric_afa95254c3"
 			(at 151.13 92.202 90)
 			(hide yes)
 			(show_name no)
@@ -8207,7 +8207,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 161.29 119.38 0)
 		(mirror x)
 		(unit 1)
@@ -8240,7 +8240,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 162.2552 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8300,7 +8300,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_fab:Thermistor_NTC")
+		(lib_id "micromouse:PCM_fab__Thermistor_NTC_6716bc2649")
 		(at 185.42 129.54 0)
 		(mirror x)
 		(unit 1)
@@ -8333,7 +8333,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_fab:R_1206"
+		(property "Footprint" "micromouse:PCM_fab__R_1206_885f54e9eb"
 			(at 185.42 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8459,7 +8459,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 124.46 90)
 		(mirror x)
 		(unit 1)
@@ -8492,7 +8492,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0201_0603Metric_5440c5212b"
 			(at 67.31 122.682 90)
 			(hide yes)
 			(show_name no)
@@ -8552,7 +8552,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 139.7 270)
 		(unit 1)
 		(body_style 1)
@@ -8585,7 +8585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8953,7 +8953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 162.56 93.98 90)
 		(mirror x)
 		(unit 1)
@@ -8984,7 +8984,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_fab:C_0603"
+		(property "Footprint" "micromouse:PCM_fab__C_0603_3fc212a460"
 			(at 166.37 94.9452 0)
 			(hide yes)
 			(show_name no)
@@ -9044,7 +9044,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 125.73 270)
 		(unit 1)
 		(body_style 1)
@@ -9077,7 +9077,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9288,7 +9288,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 109.22 270)
 		(mirror x)
 		(unit 1)
@@ -9321,7 +9321,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_0402"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_0402_0cf97e43c4"
 			(at 67.31 110.998 90)
 			(hide yes)
 			(show_name no)
@@ -9381,7 +9381,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
+		(lib_id "micromouse:Device__LED_2376034a0a")
 		(at 49.53 129.54 0)
 		(mirror y)
 		(unit 1)
@@ -9414,7 +9414,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "micromouse:LED_SMD__LED_0402_1005Metric_f99ca4634d"
 			(at 49.53 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9496,7 +9496,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 113.03 270)
 		(unit 1)
 		(body_style 1)
@@ -9529,7 +9529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -9663,7 +9663,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Nuova-Elettronica-Capacitors:Polarized_Capacitor")
+		(lib_id "micromouse:PCM_Nuova-Elettronica-Capacitors__Polarized_Capacitor_b9df6690e8")
 		(at 248.92 55.88 270)
 		(unit 1)
 		(body_style 1)
@@ -9695,7 +9695,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "micromouse:Capacitor_SMD__CP_Elec_6.3x5.4_162531e698"
 			(at 248.92 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -9755,7 +9755,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 182.88 57.15 180)
 		(unit 1)
 		(body_style 1)
@@ -9785,7 +9785,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 184.658 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -9845,7 +9845,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:TVS0500DRV")
+		(lib_id "micromouse:Power_Protection__TVS0500DRV_bfb2c0e360")
 		(at 256.54 96.52 0)
 		(unit 1)
 		(body_style 1)
@@ -9878,7 +9878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+		(property "Footprint" "micromouse:Package_SON__WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_258609f327"
 			(at 261.62 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -9942,7 +9942,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 132.08 270)
 		(unit 1)
 		(body_style 1)
@@ -9975,7 +9975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10109,7 +10109,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 173.99 62.23 90)
 		(unit 1)
 		(body_style 1)
@@ -10139,7 +10139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 173.99 64.008 90)
 			(hide yes)
 			(show_name no)
@@ -10199,7 +10199,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 129.54 270)
 		(mirror x)
 		(unit 1)
@@ -10232,7 +10232,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0201_0603Metric_5440c5212b"
 			(at 67.31 131.318 90)
 			(hide yes)
 			(show_name no)
@@ -10292,7 +10292,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 71.12 90)
 		(unit 1)
 		(body_style 1)
@@ -10324,7 +10324,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 73.66 70.1548 0)
 			(hide yes)
 			(show_name no)
@@ -10384,7 +10384,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 166.37 57.15 0)
 		(mirror x)
 		(unit 1)
@@ -10417,7 +10417,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 167.3352 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10477,7 +10477,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 142.24 270)
 		(unit 1)
 		(body_style 1)
@@ -10510,7 +10510,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -10567,7 +10567,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 151.13 119.38 0)
 		(mirror x)
 		(unit 1)
@@ -10600,7 +10600,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0805_2012Metric_aa5599db5b"
 			(at 152.0952 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10649,7 +10649,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 53.34 90)
 		(unit 1)
 		(body_style 1)
@@ -10681,7 +10681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0805_2012Metric_aa5599db5b"
 			(at 73.66 52.3748 0)
 			(hide yes)
 			(show_name no)
@@ -10730,7 +10730,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 129.54 270)
 		(unit 1)
 		(body_style 1)
@@ -10763,7 +10763,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10820,7 +10820,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 60.96 270)
 		(unit 1)
 		(body_style 1)
@@ -10852,7 +10852,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 66.04 61.9252 0)
 			(hide yes)
 			(show_name no)
@@ -10912,7 +10912,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 101.6 52.07 270)
 		(mirror x)
 		(unit 1)
@@ -10943,7 +10943,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_Resistor:R_1206_3216Metric"
+		(property "Footprint" "micromouse:PCM_4ms_Resistor__R_1206_3216Metric_29efcb25c7"
 			(at 101.6 53.848 90)
 			(hide yes)
 			(show_name no)
@@ -11236,7 +11236,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
+		(lib_id "micromouse:Device__R_b625414562")
 		(at 67.31 96.52 270)
 		(mirror x)
 		(unit 1)
@@ -11269,7 +11269,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_Resistor_SMD_AKL:R_0201_0603Metric"
+		(property "Footprint" "micromouse:PCM_Resistor_SMD_AKL__R_0201_0603Metric_5440c5212b"
 			(at 67.31 98.298 90)
 			(hide yes)
 			(show_name no)
@@ -11329,7 +11329,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 139.7 119.38 0)
 		(mirror x)
 		(unit 1)
@@ -11362,7 +11362,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0805_2012Metric_aa5599db5b"
 			(at 140.6652 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -11422,7 +11422,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 69.85 66.04 270)
 		(unit 1)
 		(body_style 1)
@@ -11454,7 +11454,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 66.04 67.0052 0)
 			(hide yes)
 			(show_name no)
@@ -11592,7 +11592,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "micromouse:Device__C_4a89d1c35b")
 		(at 269.24 55.88 0)
 		(mirror x)
 		(unit 1)
@@ -11625,7 +11625,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "micromouse:Capacitor_SMD__C_0402_1005Metric_c6f3790037"
 			(at 270.2052 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -11685,7 +11685,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 115.57 270)
 		(unit 1)
 		(body_style 1)
@@ -11718,7 +11718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -11775,7 +11775,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
+		(lib_id "micromouse:Connector__TestPoint_dec32a5d7d")
 		(at 218.44 120.65 270)
 		(unit 1)
 		(body_style 1)
@@ -11808,7 +11808,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+		(property "Footprint" "micromouse:TestPoint__TestPoint_Pad_D2.0mm_96f5879005"
 			(at 218.44 125.73 0)
 			(hide yes)
 			(show_name no)

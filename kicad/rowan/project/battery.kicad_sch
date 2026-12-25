@@ -12,7 +12,7 @@
 		(comment 1 "Author: Rowan Radosav-McRae")
 	)
 	(lib_symbols
-		(symbol "PCM_4ms_Net-tie:NetTie"
+		(symbol "micromouse:PCM_4ms_Net-tie__NetTie_fad27cd728"
 			(pin_numbers
 				(hide yes)
 			)
@@ -46,7 +46,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+			(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 				(at -0.635 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -123,7 +123,7 @@
 					)
 				)
 			)
-			(symbol "NetTie_1_1"
+			(symbol "PCM_4ms_Net-tie__NetTie_fad27cd728_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 2.54)
@@ -163,7 +163,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Capacitors:0603,100nF"
+		(symbol "micromouse:PCM_JLCPCB-Capacitors__0603,100nF_2cf3e26217"
 			(pin_numbers
 				(hide yes)
 			)
@@ -197,7 +197,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:C_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -395,7 +395,7 @@
 					)
 				)
 			)
-			(symbol "0603,100nF_0_1"
+			(symbol "PCM_JLCPCB-Capacitors__0603,100nF_2cf3e26217_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0.635) (xy 1.27 0.635)
@@ -421,7 +421,7 @@
 					)
 				)
 			)
-			(symbol "0603,100nF_1_1"
+			(symbol "PCM_JLCPCB-Capacitors__0603,100nF_2cf3e26217_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 3.175)
@@ -461,7 +461,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Capacitors:0603,33nF"
+		(symbol "micromouse:PCM_JLCPCB-Capacitors__0603,33nF_005f7a35d5"
 			(pin_numbers
 				(hide yes)
 			)
@@ -495,7 +495,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:C_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -693,7 +693,7 @@
 					)
 				)
 			)
-			(symbol "0603,33nF_0_1"
+			(symbol "PCM_JLCPCB-Capacitors__0603,33nF_005f7a35d5_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0.635) (xy 1.27 0.635)
@@ -719,7 +719,7 @@
 					)
 				)
 			)
-			(symbol "0603,33nF_1_1"
+			(symbol "PCM_JLCPCB-Capacitors__0603,33nF_005f7a35d5_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 3.175)
@@ -759,7 +759,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:LED,0805,Yellow"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500"
 			(pin_numbers
 				(hide yes)
 			)
@@ -793,7 +793,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_0805"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -947,7 +947,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Yellow_0_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500_0_1"
 				(polyline
 					(pts
 						(xy -1.905 0) (xy -3.429 1.524) (xy -3.429 1.016) (xy -3.429 1.524) (xy -2.921 1.524)
@@ -997,7 +997,7 @@
 					)
 				)
 			)
-			(symbol "LED,0805,Yellow_1_1"
+			(symbol "PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -1037,7 +1037,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Diodes:TVS-Uni,SMBJ20A"
+		(symbol "micromouse:PCM_JLCPCB-Diodes__TVS-Uni,SMBJ20A_5c0c4a8a97"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1071,7 +1071,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:D_SMB"
+			(property "Footprint" "micromouse:PCM_JLCPCB__D_SMB_548d387445"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1225,7 +1225,7 @@
 					)
 				)
 			)
-			(symbol "TVS-Uni,SMBJ20A_0_1"
+			(symbol "PCM_JLCPCB-Diodes__TVS-Uni,SMBJ20A_5c0c4a8a97_0_1"
 				(polyline
 					(pts
 						(xy -1.905 -1.905) (xy -1.27 -1.27) (xy 1.27 -1.27) (xy 1.905 -0.635)
@@ -1251,7 +1251,7 @@
 					)
 				)
 			)
-			(symbol "TVS-Uni,SMBJ20A_1_1"
+			(symbol "PCM_JLCPCB-Diodes__TVS-Uni,SMBJ20A_5c0c4a8a97_1_1"
 				(pin passive line
 					(at 0 -3.81 90)
 					(length 3.81)
@@ -1291,7 +1291,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,10kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,10kΩ_3972ac8b5c"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1324,7 +1324,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1555,7 +1555,7 @@
 					)
 				)
 			)
-			(symbol "0402,10kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,10kΩ_3972ac8b5c_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -1568,7 +1568,7 @@
 					)
 				)
 			)
-			(symbol "0402,10kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,10kΩ_3972ac8b5c_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1608,7 +1608,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0402,2kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1641,7 +1641,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1872,7 +1872,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -1885,7 +1885,7 @@
 					)
 				)
 			)
-			(symbol "0402,2kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -1925,7 +1925,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0603,10kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0603,10kΩ_b7d2b5ac25"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1958,7 +1958,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2189,7 +2189,7 @@
 					)
 				)
 			)
-			(symbol "0603,10kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,10kΩ_b7d2b5ac25_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -2202,7 +2202,7 @@
 					)
 				)
 			)
-			(symbol "0603,10kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,10kΩ_b7d2b5ac25_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2242,7 +2242,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:0603,110kΩ"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__0603,110kΩ_bc48465028"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2275,7 +2275,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2506,7 +2506,7 @@
 					)
 				)
 			)
-			(symbol "0603,110kΩ_0_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,110kΩ_bc48465028_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -2519,7 +2519,7 @@
 					)
 				)
 			)
-			(symbol "0603,110kΩ_1_1"
+			(symbol "PCM_JLCPCB-Resistors__0603,110kΩ_bc48465028_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2559,7 +2559,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_JLCPCB-Resistors:1206,10Ω"
+		(symbol "micromouse:PCM_JLCPCB-Resistors__1206,10Ω_117b5d5f66"
 			(pin_numbers
 				(hide yes)
 			)
@@ -2592,7 +2592,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_1206"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2823,7 +2823,7 @@
 					)
 				)
 			)
-			(symbol "1206,10Ω_0_1"
+			(symbol "PCM_JLCPCB-Resistors__1206,10Ω_117b5d5f66_0_1"
 				(rectangle
 					(start -1.016 2.54)
 					(end 1.016 -2.54)
@@ -2836,7 +2836,7 @@
 					)
 				)
 			)
-			(symbol "1206,10Ω_1_1"
+			(symbol "PCM_JLCPCB-Resistors__1206,10Ω_117b5d5f66_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 1.27)
@@ -2902,7 +2902,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_1206"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 				(at 0.889 -4.318 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3054,7 +3054,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:R_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3369,7 +3369,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+			(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3779,7 +3779,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+			(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4188,7 +4188,7 @@
 					)
 				)
 			)
-			(property "Footprint" "PCM_SparkFun-Switch:Slide_DPDT_SMD_9.0x3.6mm"
+			(property "Footprint" "micromouse:PCM_SparkFun-Switch__Slide_DPDT_SMD_9.0x3.6mm_1965b19376"
 				(at 0 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4745,7 +4745,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
+			(property "Footprint" "micromouse:Connector_AMASS__AMASS_XT60-F_1x02_P7.20mm_Vertical_9298c2cc8e"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6683,7 +6683,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 57.15 62.738 90)
 			(hide yes)
 			(show_name no)
@@ -6919,7 +6919,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 40.64 151.13 90)
 		(unit 1)
 		(body_style 1)
@@ -6949,7 +6949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 40.64 152.908 90)
 			(hide yes)
 			(show_name no)
@@ -7185,7 +7185,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,2kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26")
 		(at 40.64 161.29 90)
 		(unit 1)
 		(body_style 1)
@@ -7215,7 +7215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 40.64 163.068 90)
 			(hide yes)
 			(show_name no)
@@ -7481,7 +7481,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 57.15 38.608 90)
 			(hide yes)
 			(show_name no)
@@ -7717,7 +7717,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0603,33nF")
+		(lib_id "micromouse:PCM_JLCPCB-Capacitors__0603,33nF_005f7a35d5")
 		(at 41.91 128.27 0)
 		(mirror y)
 		(unit 1)
@@ -7750,7 +7750,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 			(at 43.688 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -7987,7 +7987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+		(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 			(at 99.822 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -8251,7 +8251,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,10kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,10kΩ_3972ac8b5c")
 		(at 57.15 44.45 270)
 		(mirror x)
 		(unit 1)
@@ -8282,7 +8282,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 57.15 46.228 90)
 			(hide yes)
 			(show_name no)
@@ -8518,7 +8518,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0603,100nF")
+		(lib_id "micromouse:PCM_JLCPCB-Capacitors__0603,100nF_2cf3e26217")
 		(at 78.74 123.19 0)
 		(mirror x)
 		(unit 1)
@@ -8549,7 +8549,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 			(at 76.962 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -8752,7 +8752,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0402,10kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0402,10kΩ_3972ac8b5c")
 		(at 57.15 53.34 270)
 		(unit 1)
 		(body_style 1)
@@ -8782,7 +8782,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0402"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 			(at 57.15 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -9018,7 +9018,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 54.61 151.13 90)
 		(unit 1)
 		(body_style 1)
@@ -9048,7 +9048,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 54.61 152.908 90)
 			(hide yes)
 			(show_name no)
@@ -9218,7 +9218,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:1206,10Ω")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__1206,10Ω_117b5d5f66")
 		(at 54.61 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -9249,7 +9249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_1206"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 			(at 52.832 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -9485,7 +9485,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:LED,0805,Yellow")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__LED,0805,Yellow_c931293500")
 		(at 54.61 161.29 90)
 		(unit 1)
 		(body_style 1)
@@ -9515,7 +9515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_0805"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 			(at 54.61 163.068 90)
 			(hide yes)
 			(show_name no)
@@ -9685,7 +9685,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Diodes:TVS-Uni,SMBJ20A")
+		(lib_id "micromouse:PCM_JLCPCB-Diodes__TVS-Uni,SMBJ20A_5c0c4a8a97")
 		(at 52.07 85.09 0)
 		(mirror x)
 		(unit 1)
@@ -9718,7 +9718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:D_SMB"
+		(property "Footprint" "micromouse:PCM_JLCPCB__D_SMB_548d387445"
 			(at 50.292 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -9909,7 +9909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_SparkFun-Switch:Slide_DPDT_SMD_9.0x3.6mm"
+		(property "Footprint" "micromouse:PCM_SparkFun-Switch__Slide_DPDT_SMD_9.0x3.6mm_1965b19376"
 			(at 44.45 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10023,7 +10023,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_1206"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 			(at 47.371 103.632 0)
 			(hide yes)
 			(show_name no)
@@ -10116,7 +10116,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+		(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 			(at 79.502 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -10309,7 +10309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
+		(property "Footprint" "micromouse:Connector_AMASS__AMASS_XT60-F_1x02_P7.20mm_Vertical_9298c2cc8e"
 			(at 49.53 12.7 0)
 			(hide yes)
 			(show_name no)
@@ -10358,7 +10358,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0603,100nF")
+		(lib_id "micromouse:PCM_JLCPCB-Capacitors__0603,100nF_2cf3e26217")
 		(at 48.26 118.11 90)
 		(unit 1)
 		(body_style 1)
@@ -10388,7 +10388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 			(at 48.26 119.888 90)
 			(hide yes)
 			(show_name no)
@@ -10591,7 +10591,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,110kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0603,110kΩ_bc48465028")
 		(at 82.55 113.03 0)
 		(unit 1)
 		(body_style 1)
@@ -10622,7 +10622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 			(at 80.772 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -10858,7 +10858,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:1206,10Ω")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__1206,10Ω_117b5d5f66")
 		(at 41.91 113.03 0)
 		(mirror y)
 		(unit 1)
@@ -10890,7 +10890,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_1206"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 			(at 43.688 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -11228,7 +11228,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Resistors:0603,10kΩ")
+		(lib_id "micromouse:PCM_JLCPCB-Resistors__0603,10kΩ_b7d2b5ac25")
 		(at 82.55 123.19 0)
 		(unit 1)
 		(body_style 1)
@@ -11259,7 +11259,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:R_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 			(at 80.772 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -11528,7 +11528,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+		(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 			(at 79.502 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -11690,7 +11690,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_4ms_Net-tie:NetTie")
+		(lib_id "micromouse:PCM_4ms_Net-tie__NetTie_fad27cd728")
 		(at 86.36 128.27 180)
 		(unit 1)
 		(body_style 1)
@@ -11723,7 +11723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+		(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 			(at 86.995 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11838,7 +11838,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:Q_SOT-23"
+		(property "Footprint" "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 			(at 99.822 59.69 90)
 			(hide yes)
 			(show_name no)
@@ -12000,7 +12000,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_JLCPCB-Capacitors:0603,33nF")
+		(lib_id "micromouse:PCM_JLCPCB-Capacitors__0603,33nF_005f7a35d5")
 		(at 54.61 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -12032,7 +12032,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCM_JLCPCB:C_0603"
+		(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 			(at 52.832 128.27 90)
 			(hide yes)
 			(show_name no)

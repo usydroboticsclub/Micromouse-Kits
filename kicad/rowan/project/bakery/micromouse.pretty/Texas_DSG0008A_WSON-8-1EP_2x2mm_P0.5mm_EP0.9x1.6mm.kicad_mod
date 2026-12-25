@@ -329,7 +329,7 @@
 			(xyz 0 0 0)
 		)
 	)
-	(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+	(model "${KIPRJMOD}/bakery/models/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_3d0050aa53.step"
 		(offset
 			(xyz 0 0 0)
 		)
