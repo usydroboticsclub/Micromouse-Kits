@@ -2791,7 +2791,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220920/0EF8F885FCCEA71F60E9E85152155021.pdf"
+			(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/0EF8F885FCCEA71F60E9E85152155021_7f184f7b07.pdf"
 				(at -2.286 0.127 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6059,7 +6059,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/tps25730a"
+			(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps25730a_bb196ea620.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -17674,7 +17674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps25730a"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps25730a_bb196ea620.pdf"
 			(at 95.25 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -17961,7 +17961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220920/0EF8F885FCCEA71F60E9E85152155021.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/0EF8F885FCCEA71F60E9E85152155021_7f184f7b07.pdf"
 			(at 34.544 119.253 0)
 			(hide yes)
 			(show_name no)

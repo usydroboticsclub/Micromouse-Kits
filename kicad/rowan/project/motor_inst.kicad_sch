@@ -1271,7 +1271,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+			(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4877,7 +4877,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 41.91 74.93 0)
 			(hide yes)
 			(show_name no)

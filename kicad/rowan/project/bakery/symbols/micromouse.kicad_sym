@@ -377,7 +377,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/bq25692-q1"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/bq25692-q1_2064d49264.pdf"
 			(at 17.78 12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1854,7 +1854,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837c.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837c_890550cf79.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12161,7 +12161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps25730a"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps25730a_bb196ea620.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12931,7 +12931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps564252"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps564252_6615b3e340.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13335,7 +13335,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13424,7 +13424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs0500.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tvs0500_fee2823496.pdf"
 			(at -2.54 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20629,7 +20629,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220920/0EF8F885FCCEA71F60E9E85152155021.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/0EF8F885FCCEA71F60E9E85152155021_7f184f7b07.pdf"
 			(at -2.286 0.127 0)
 			(effects
 				(font
@@ -26223,7 +26223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp5024.pdf?ts=1682980927258&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253DLP5024RSMR%2526nr%253D10"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/lp5024_4b5a5d080f.pdf"
 			(at 16.51 -46.99 0)
 			(show_name no)
 			(do_not_autoplace no)

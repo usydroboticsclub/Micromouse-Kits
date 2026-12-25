@@ -164,7 +164,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "00a96ab2-5e81-460f-b76e-3628fa812df1")
 		(at 142.25 113.589)
@@ -546,7 +546,7 @@
 			(uuid "33efc86c-3a4f-4f3e-bcbb-257fc7926a3a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -558,7 +558,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "02bab21c-422e-4b1a-89e8-cec15cece6fa")
@@ -661,7 +661,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "03cf6d22-80f8-44a7-bb98-abca8e9d077d")
 		(at 86.9 138.875 -90)
@@ -820,7 +820,7 @@
 			(uuid "62524bd6-6e64-43c6-80b7-8bc5115cbbd8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -832,7 +832,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "041f59d7-6e24-4dc3-aebf-097716a88439")
 		(at 142.25 77.38)
@@ -1214,7 +1214,7 @@
 			(uuid "1d896284-2031-406b-97cb-624c23f03c52")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1226,7 +1226,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0402"
+	(footprint "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 		(layer "F.Cu")
 		(uuid "0436148f-e45f-4b4a-b263-802108162974")
 		(at 103.983306 112.565286)
@@ -1605,7 +1605,7 @@
 			(uuid "5331bdcf-61b0-44cf-a832-85397ea6ac7a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0402.step"
+		(model "${KIPRJMOD}/bakery/models/C_0402_2e861aedcf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1617,7 +1617,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "04787fcc-d2d2-41d4-87b4-06d4d72b41ce")
 		(at 142.25 114.84)
@@ -1999,7 +1999,7 @@
 			(uuid "e83d64d4-067d-4488-9c70-a7210803f078")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2011,7 +2011,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "086a175a-20d0-45b5-b92a-cd66c6eabb96")
 		(at 109.267 84.439)
@@ -2393,7 +2393,7 @@
 			(uuid "770c48b0-ea94-46db-88c2-c863d7793df2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2405,7 +2405,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "0c5bdfa0-f5ef-45e2-8699-6d77337afc6a")
 		(at 62.5 110)
@@ -2506,7 +2506,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-123FL"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 		(layer "F.Cu")
 		(uuid "0c637a36-d9ab-485b-ae82-8479a7670544")
 		(at 113.802 90.919 -90)
@@ -2999,7 +2999,7 @@
 			(uuid "df4f4ad1-140e-4aaf-9a59-1b4c547302fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-123FL.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-123FL_1fc530f1c2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3011,7 +3011,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "0df2d992-86cb-4dcc-9d72-44f9b05a3161")
 		(at 77 124.5 -90)
@@ -3165,7 +3165,7 @@
 			(uuid "5d7e0bad-530f-4ebe-94e1-752d99e425ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3177,7 +3177,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "0e1eddfa-10cc-45b5-8e2c-8d1c19a0991c")
 		(at 83.068 108.494286)
@@ -3364,7 +3364,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "1164a01c-6366-4624-9be8-df1b17a68a9e")
 		(at 105.0688 63.400178)
@@ -3746,7 +3746,7 @@
 			(uuid "921cdad3-52b7-4d97-82fb-39c9779faebd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3758,7 +3758,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "11bd8816-2b69-451c-b7e9-7b4b4721479b")
 		(at 83 130 -90)
@@ -4219,7 +4219,7 @@
 			(uuid "e2865f47-cb3c-403d-a14f-5819db967e08")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4231,7 +4231,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "126d11c8-f00e-4fc2-9ec3-076f50facafa")
 		(at 147.5 110 180)
@@ -4332,7 +4332,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "14eb9cf6-d00b-4fe4-b939-c8c1990adf51")
 		(at 94.9 138.875 -90)
@@ -4491,7 +4491,7 @@
 			(uuid "615cecaf-ba0e-4dea-9c63-36ece06b410a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4503,7 +4503,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "15c6e60a-ce8f-4e1a-a5ba-2f49237ab874")
 		(at 103.983306 110.768286 180)
@@ -4885,7 +4885,7 @@
 			(uuid "a423131d-0d88-4a9a-b1c3-9e73f33f1928")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4897,7 +4897,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "1ce095ff-515b-4297-aa6a-e0e08b5b6577")
 		(at 137.5 70 180)
@@ -4998,7 +4998,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "1dc421df-e9d3-427a-affa-3598abef2be0")
 		(at 110.649 97.53 -90)
@@ -5380,7 +5380,7 @@
 			(uuid "e3fa8f28-8c01-4b0e-a3c6-f165692bcdc5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5392,7 +5392,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "1f0ecde6-f149-4f35-8591-29ee949044d2")
 		(at 102.1318 56.804178 90)
@@ -5774,7 +5774,7 @@
 			(uuid "da638628-6324-492a-8281-c07b73e3a1a9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5786,7 +5786,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "2357b011-80be-4e68-99d5-d3698509f36a")
 		(at 52.5 130)
@@ -5919,7 +5919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6248,7 +6248,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+		(model "${KIPRJMOD}/bakery/models/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_3d0050aa53.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6260,7 +6260,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "2430f305-d452-454c-b186-ac02adcc6dcc")
 		(at 83.46 119.831286)
@@ -6447,7 +6447,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "272394a3-972e-470a-8389-eab7bb5df00b")
 		(at 103.246 72.492 -90)
@@ -6868,7 +6868,7 @@
 			(uuid "f3586608-eea3-4e9d-9a13-f0ec08d463b4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6880,7 +6880,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "2976fa5f-6e57-4940-a9fa-22288b0e3c74")
 		(at 91.5 130 -90)
@@ -7211,7 +7211,7 @@
 			(uuid "0efe7071-5378-4aa9-b517-1f4a4b36aa16")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7223,7 +7223,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "299d2e96-d633-4a77-aa00-0c5069562595")
 		(at 147.5 90 180)
@@ -7324,7 +7324,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "2a4afafb-a68d-4626-914a-6121f698f74b")
 		(at 114.57 130 -90)
@@ -7655,7 +7655,7 @@
 			(uuid "07e33961-3bf0-4db1-a569-c41e87a245e6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7667,7 +7667,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "2ab52647-e65a-4025-8e82-c8765b0e4436")
 		(at 97.428 72.347 90)
@@ -8046,7 +8046,7 @@
 			(uuid "ea0bcf07-81eb-45ef-94bd-22ba37e9673b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8058,7 +8058,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "2e080ddc-1a46-4ec9-8f88-06d9de45157b")
 		(at 115.954 111.731786 180)
@@ -8440,7 +8440,7 @@
 			(uuid "e94b6931-ab85-4125-9869-83bd86f591e1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8452,7 +8452,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "31cf7a16-b25c-4b38-9e8e-59bd6bcafe81")
 		(at 115.954 109.931786)
@@ -8834,7 +8834,7 @@
 			(uuid "4741ec98-c461-4955-a73b-b355ce53621a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8846,7 +8846,7 @@
 			)
 		)
 	)
-	(footprint "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+	(footprint "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 		(layer "F.Cu")
 		(uuid "3345f9d7-4040-444f-8b8d-7276ae4d2a98")
 		(at 110.938 88.559 -90)
@@ -9019,7 +9019,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_1206"
+	(footprint "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 		(layer "F.Cu")
 		(uuid "35772ee3-d035-4229-99a7-2a2f991769be")
 		(at 94.913 75.005)
@@ -9440,7 +9440,7 @@
 			(uuid "d46f6dd0-cfda-4aa2-bef9-5ea16a839775")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_1206.step"
+		(model "${KIPRJMOD}/bakery/models/R_1206_860980182e.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9452,7 +9452,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "35a1ffc0-045a-4809-8399-58819b43798a")
 		(at 104.735 66.609 180)
@@ -9834,7 +9834,7 @@
 			(uuid "8ec0ae83-0aaa-4b5d-9a53-afce14e07c7a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9846,7 +9846,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "35ebfeb9-f237-4a8d-83e2-cdc144b373b8")
 		(at 123 124.5 -90)
@@ -10000,7 +10000,7 @@
 			(uuid "07bb3cd9-ed7d-4690-aba9-1658777680c2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10012,7 +10012,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "37da9a5d-90cc-48f9-9fdf-af14ee3b8910")
 		(at 92.3858 111.820686)
@@ -10394,7 +10394,7 @@
 			(uuid "7a83010f-60fd-4c17-990d-0128cc3ee62f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10406,7 +10406,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Cenker_CKCS6045"
+	(footprint "micromouse:Inductor_SMD__L_Cenker_CKCS6045_ac9cfb0e1b"
 		(layer "F.Cu")
 		(uuid "3817d5d9-2c7a-42d9-9e40-2fa4fcdcc5bc")
 		(at 85.581 114.277286 180)
@@ -10671,7 +10671,7 @@
 			(uuid "51cf3763-0689-474e-9f17-c2b97eabbf7c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Cenker_CKCS6045.step"
+		(model "${KIPRJMOD}/bakery/models/L_Cenker_CKCS6045_38716f76ed.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10683,7 +10683,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "3820481c-26ab-4215-8cba-4f8adccd6bdd")
 		(at 91.954 109.995286)
@@ -11065,7 +11065,7 @@
 			(uuid "79e3e5a7-0656-44cb-a6b3-2ac6715084c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11077,7 +11077,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL"
+	(footprint "micromouse:PCM_JLCPCB__SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL_fe4e9df8c0"
 		(layer "F.Cu")
 		(uuid "3a82fd4c-8524-4da2-98b2-5cda66c56d5f")
 		(at 100.02 67.503 90)
@@ -11576,7 +11576,7 @@
 			(uuid "f7c92d2b-40f9-404a-bcd3-99f6aacabd57")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL.step"
+		(model "${KIPRJMOD}/bakery/models/SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL_72994ba5c1.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11588,7 +11588,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "3cf57545-06a0-4c1f-a244-880ab44cc6e0")
 		(at 79.9 138.875 -90)
@@ -11747,7 +11747,7 @@
 			(uuid "3bb07d76-edca-4021-b33a-b49afb10e95d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12695,7 +12695,7 @@
 			(uuid "f93663ec-2e76-4b1a-a66e-b3a502fa6ff6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13642,7 +13642,7 @@
 			(uuid "d957979e-95b3-4a7b-b174-b411af9992cd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13654,7 +13654,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Switch:Slide_DPDT_SMD_9.0x3.6mm"
+	(footprint "micromouse:PCM_SparkFun-Switch__Slide_DPDT_SMD_9.0x3.6mm_1965b19376"
 		(layer "F.Cu")
 		(uuid "3e74240a-1fc7-43d6-ab42-385aeca2b628")
 		(at 106.8 98.126)
@@ -13876,7 +13876,7 @@
 			(uuid "2980a5db-7469-4f46-943d-d8f5455c0669")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Switch.3dshapes/Slide_DPDT_SMD_9.0x3.6mm.step"
+		(model "${KIPRJMOD}/bakery/models/Slide_DPDT_SMD_9.0x3.6mm_850bf7457f.step"
 			(offset
 				(xyz 0 0 3.5)
 			)
@@ -13888,7 +13888,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "3fcc1ef3-7c32-446d-971c-4695b13d4cce")
 		(at 110.675 95.323 -90)
@@ -14270,7 +14270,7 @@
 			(uuid "6893f420-5f98-47eb-9e1a-3790d8cc6e9a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14282,7 +14282,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "3fe98c8c-5e30-4e2d-bd90-5c5b2f3618ae")
 		(at 95.57 130 -90)
@@ -14613,7 +14613,7 @@
 			(uuid "7c5ece64-b069-4527-9438-ce0f45ca74a5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14658,7 +14658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps564252"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps564252_6615b3e340.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14894,7 +14894,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "409ef557-9466-4b6c-ae53-9ee67719877f")
 		(at 142.25 73.589)
@@ -15276,7 +15276,7 @@
 			(uuid "0161c70a-2ddd-4401-bead-f77da19afb99")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15288,7 +15288,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "41dce6a9-f7f2-49bf-9728-ef1ce5d870a3")
 		(at 95.337 69.54 180)
@@ -15670,7 +15670,7 @@
 			(uuid "c3f94015-9a8b-4168-946f-2a424f204db5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15682,7 +15682,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+	(footprint "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x02_P2.54mm_Vertical_eb8f3bb385"
 		(layer "F.Cu")
 		(uuid "43458d3d-75a8-492a-ba08-bbdf056b68d8")
 		(at 76.5 54.125)
@@ -15944,7 +15944,7 @@
 			(uuid "80da4669-e59f-4725-b93a-c700a2d2f076")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x02_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_1x02_P2.54mm_Vertical_a49f5e7d70.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15956,7 +15956,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "435d131e-af07-4381-acb6-49b829713f50")
 		(at 107.068 108.430786)
@@ -16142,7 +16142,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "4509d3e0-c4be-409c-b7d7-e9677eecced2")
 		(at 93.758 83.663 -90)
@@ -16487,7 +16487,7 @@
 			(uuid "263df348-7b67-40a5-83c1-91a849ea901c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16499,7 +16499,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "47149a7f-c497-41f4-bfe5-e6ef50c94344")
 		(at 106.07 130 -90)
@@ -16843,7 +16843,7 @@
 			(uuid "51785286-a22f-4c4c-ab89-eb1ae4d4546e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16855,7 +16855,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "47f2328d-0b8e-4920-b00c-885fd9ad2e7e")
 		(at 137.5 90 180)
@@ -16956,7 +16956,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "488cef40-0cf4-41cf-ae75-bf8d35ab4009")
 		(at 95.337 68.524)
@@ -17338,7 +17338,7 @@
 			(uuid "e59587bc-34a4-4f90-9369-0aaf387d2310")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17350,7 +17350,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "4b01daf4-7514-4786-a011-278e4d443d41")
 		(at 85.924 119.427286)
@@ -17729,7 +17729,7 @@
 			(uuid "0d43c0c9-6ee8-41a3-aaf1-80895e5b306f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17741,7 +17741,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "4b7bb7bc-dc83-40a1-acc5-dde2f7cab5ae")
 		(at 114.4186 107.682786)
@@ -18162,7 +18162,7 @@
 			(uuid "dec6476f-f8b9-4759-aac6-8ab8dfb902f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18174,7 +18174,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "4b90d33c-f7cf-4144-a297-67d9ac6e4041")
 		(at 57.75 86.411 180)
@@ -18556,7 +18556,7 @@
 			(uuid "2910f610-bd55-4732-8dbd-23354d3f51ad")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18568,7 +18568,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "4c2ec8c5-e9e7-4617-9ba2-8a2f4376bd5a")
 		(at 141.9608 81.64 90)
@@ -18736,7 +18736,7 @@
 			(uuid "9e2b00da-3f3c-481d-b043-d0246f867a1a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18748,7 +18748,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "4c3b0b94-05e4-4c39-8685-3da49a129855")
 		(at 87.2752 60.2356)
@@ -19130,7 +19130,7 @@
 			(uuid "747ad3c5-c62b-4cac-a607-b86d15bc95f7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19142,7 +19142,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "4ce38cbc-59c5-49a1-8059-d973b1da25ed")
 		(at 104.07 130 -90)
@@ -19486,7 +19486,7 @@
 			(uuid "ae96a9c4-8322-4be1-b7a9-871a503e24f9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19498,7 +19498,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "51a44a8b-4178-43b1-a167-8a582a247eb5")
@@ -19601,7 +19601,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "52568dfb-a6a4-49e7-9131-692211941725")
 		(at 147.5 70 180)
@@ -19702,7 +19702,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "5270ed7b-5df3-47bd-8933-78977aab65e2")
 		(at 91.954 110.895286)
@@ -20084,7 +20084,7 @@
 			(uuid "6c3e90b6-d562-457c-83a6-97aa5fa464ce")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20096,7 +20096,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "527d8c8a-35ab-4ff0-b302-48c8a61ad1c6")
 		(at 104.735 65.593 180)
@@ -20478,7 +20478,7 @@
 			(uuid "b4157687-3f9b-4769-b562-9e3d2d6ac9de")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20490,7 +20490,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "5287f63a-c498-459e-ae7a-307569be2989")
 		(at 102.147 72.881 -90)
@@ -20872,7 +20872,7 @@
 			(uuid "37be786e-a0c6-4751-8e45-001398aca635")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20916,7 +20916,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -21245,7 +21245,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+		(model "${KIPRJMOD}/bakery/models/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_3d0050aa53.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21257,7 +21257,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "5514ca8d-41de-4dde-8a6a-6ab3c7fcc68f")
 		(at 107.46 119.767786)
@@ -21444,7 +21444,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
+	(footprint "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
 		(layer "F.Cu")
 		(uuid "558ccd5d-94e1-4d21-9b15-a08eab78a185")
 		(at 105.752 67.1252 90)
@@ -21617,7 +21617,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "55c0be40-0e22-4705-9732-f220fedb5c5e")
 		(at 105.0688 61.622178)
@@ -21999,7 +21999,7 @@
 			(uuid "d6a508a7-7984-456f-872f-c7daaefc310d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22011,7 +22011,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "561ae27b-f0b6-4a8c-a91e-faa2e3bd863a")
 		(at 104.735 68.651 180)
@@ -22393,7 +22393,7 @@
 			(uuid "1e021ded-1d60-432d-ba7b-31358fbfa105")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22405,7 +22405,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "575edfe0-3045-4b20-839c-5a654251acc0")
 		(at 109.267 64.119)
@@ -22787,7 +22787,7 @@
 			(uuid "fe79b17a-20f0-4fcf-a128-c4f64f7e27bc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22799,7 +22799,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "576fa974-825a-47a0-a09b-0d74529edf82")
@@ -22902,7 +22902,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "57d48faf-65a8-47e3-9299-98c71bb5cb20")
 		(at 109.123 109.191786 90)
@@ -23249,7 +23249,7 @@
 			(uuid "22b7a19f-90be-4573-8ab5-8cdc3bacf39f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23261,7 +23261,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "5910f860-96c0-480f-8308-3ef40128f2cd")
 		(at 62.5 90)
@@ -23362,7 +23362,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "597c4849-8339-4ea1-9cfd-3c4b3ed97e88")
 		(at 73 124.5 -90)
@@ -23516,7 +23516,7 @@
 			(uuid "487daa57-6377-49f9-92b0-81afe4e55d9a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23528,7 +23528,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "5a8c5e97-1098-4741-a9cc-f747ea4ff691")
 		(at 60.3332 118.36 -90)
@@ -23696,7 +23696,7 @@
 			(uuid "715b75a9-7038-4402-a2f5-361a3d095967")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23708,7 +23708,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "5b2c60ae-28ba-481e-bdf1-42ea6e59ccf4")
 		(at 95.0358 60.733178 180)
@@ -24090,7 +24090,7 @@
 			(uuid "c90848cf-0a7b-4809-ba07-fed0dc82462e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24102,7 +24102,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0402"
+	(footprint "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 		(layer "F.Cu")
 		(uuid "5c7fe194-61b9-4c62-82c4-650ce0772c7a")
 		(at 115.954 112.628786)
@@ -24481,7 +24481,7 @@
 			(uuid "b823a5b4-2db6-4211-9593-a30bfd1305fb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0402.step"
+		(model "${KIPRJMOD}/bakery/models/C_0402_2e861aedcf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24493,7 +24493,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "5d513d98-0058-4060-8911-906de2cf9b6f")
 		(at 100.735306 108.950286 180)
@@ -24872,7 +24872,7 @@
 			(uuid "74e0f5c5-9e30-4f78-a56a-aecb68739d2c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24884,7 +24884,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "5f8af8df-111f-4283-b0fc-bc09986c334b")
 		(at 103.983306 109.868286)
@@ -25266,7 +25266,7 @@
 			(uuid "4c4b17ee-c5d9-4063-9ed5-39cb2f073692")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25278,7 +25278,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "60abd297-e60f-4372-826f-4d88fb731dd0")
 		(at 99.4648 56.796178 90)
@@ -25660,7 +25660,7 @@
 			(uuid "86eeb64b-be53-49df-ab49-e602a01bcf90")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25672,7 +25672,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "60dfb9eb-59f6-4f8e-94a5-5474dd9eb8ff")
 		(at 95.097306 108.367286)
@@ -25858,7 +25858,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "6113f763-11d2-4b8d-ac49-58af360b3c4d")
 		(at 137.5 110 180)
@@ -25959,7 +25959,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "64298997-75b1-4917-a374-e3de0ea4bb63")
 		(at 52.5 70)
@@ -26060,7 +26060,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "64b698dc-ce92-4fff-8023-bea90a7e9b72")
 		(at 105.0688 62.511178)
@@ -26442,7 +26442,7 @@
 			(uuid "827084a7-d224-4881-b76e-8540cf67b192")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26454,7 +26454,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "64fef0b5-f01e-4af2-a8bf-fb3adc309642")
 		(at 142.25 116.142449)
@@ -26836,7 +26836,7 @@
 			(uuid "f8a6527f-e49a-487b-813f-1ad42367502f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26880,7 +26880,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -27209,7 +27209,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+		(model "${KIPRJMOD}/bakery/models/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_3d0050aa53.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27221,7 +27221,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "684e45a7-bd8e-476d-8d5b-2e9d47e919cc")
 		(at 110.57 130 -90)
@@ -27552,7 +27552,7 @@
 			(uuid "23baa64c-5ed8-430b-805d-5c5ed014f7e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27564,7 +27564,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "6932c8cd-fa73-4783-9aa1-e4c51a154345")
 		(at 57.75 123.857551 180)
@@ -27946,7 +27946,7 @@
 			(uuid "8428c5b5-f062-48ae-bdd9-dea0fc769a5c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27958,7 +27958,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "6c0b25d0-a0a0-4485-9957-23b045dab980")
 		(at 85.07 130 -90)
@@ -28419,7 +28419,7 @@
 			(uuid "a363301d-c27d-4cec-9e97-a69b1bd18017")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28463,7 +28463,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/drv8837.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/drv8837_edf30fdc88.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -28792,7 +28792,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SON.3dshapes/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm.step"
+		(model "${KIPRJMOD}/bakery/models/WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_3d0050aa53.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28804,7 +28804,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "6d56b432-6221-4e6d-a604-b8ea30a4a214")
 		(at 108.5 130 -90)
@@ -29135,7 +29135,7 @@
 			(uuid "d71e1d7a-0502-4662-bc35-b0addef13d9b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29147,7 +29147,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "6e0b1c34-09df-4073-8580-fa372fd8b556")
 		(at 109.849 97.53 90)
@@ -29529,7 +29529,7 @@
 			(uuid "89a8b2f8-4985-43ec-88e0-cd4300a5be9b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29541,7 +29541,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "700c5e1f-6055-4b10-9d68-1c4a5ca86cd7")
 		(at 95.0278 61.622178 180)
@@ -29923,7 +29923,7 @@
 			(uuid "dfefb5f0-8074-408b-a429-42470213c2a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29935,7 +29935,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "7239a0f6-71bf-4206-90e5-1eb03d22f6af")
 		(at 102.07 130 -90)
@@ -30279,7 +30279,7 @@
 			(uuid "28cd11cd-e895-4581-aad0-d140867dfd10")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30291,7 +30291,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "72846531-d9e7-41e6-97c2-6b6ba5ef5f63")
 		(at 87.2752 65.3156)
@@ -30673,7 +30673,7 @@
 			(uuid "023a1935-6169-4ab4-8f47-e7d9e9453bc1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -30685,7 +30685,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "732bdb23-3700-4b26-8218-f0d0645f5aa5")
 		(at 112.706 109.013786 180)
@@ -31064,7 +31064,7 @@
 			(uuid "04394a87-eadb-4557-ad85-0f3cd1923c3e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31076,7 +31076,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "F.Cu")
 		(uuid "73c9b4f9-a04c-44c5-a4b6-7ffad4e9a718")
 		(at 106.545 91.525)
@@ -31472,7 +31472,7 @@
 			(uuid "1a0379a4-9cc7-43f8-8f4a-0a9cec01de16")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31484,7 +31484,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "73d3a0ca-6313-4e30-bb26-1951e491f355")
 		(at 88.706 109.077286 180)
@@ -31863,7 +31863,7 @@
 			(uuid "eb7ecfac-b7eb-4110-a382-e503dfa48d29")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31875,7 +31875,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "74cb2ac4-f48f-41f4-ab82-d63c986266d7")
 		(at 95.0358 58.955178 180)
@@ -32257,7 +32257,7 @@
 			(uuid "893117fb-f41d-4674-a1b6-59025bedd34b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32269,7 +32269,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "783c8504-645b-4f1e-a743-6a12986b533e")
 		(at 92.734 108.283686 -90)
@@ -32690,7 +32690,7 @@
 			(uuid "fdad90f6-7a3a-4060-ab55-672c5185733e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32702,7 +32702,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "787fdec6-7f61-4b04-8c72-e156825f11a4")
 		(at 89.07 130 -90)
@@ -33163,7 +33163,7 @@
 			(uuid "2b16d909-5a1e-4a27-bf7b-c1d5588f6401")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33175,7 +33175,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "7886e9cb-6d13-4bfa-b115-8bbd125190c6")
@@ -33278,7 +33278,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "7e1880c3-cec3-42db-b225-8069181e18c8")
 		(at 95.337 67.498)
@@ -33660,7 +33660,7 @@
 			(uuid "b8789f9f-3805-4e30-9c41-918d3d4ab68b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33672,7 +33672,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "7e894b32-9b18-46d5-ba12-2b8038f5a5e2")
 		(at 83.127 110.245286)
@@ -34054,7 +34054,7 @@
 			(uuid "54e31c42-36f2-4c64-afbe-11603a8b9eae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34066,7 +34066,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "7fa69738-951c-41ab-9343-9c4cdcb09179")
 		(at 141.9608 121.64 90)
@@ -34234,7 +34234,7 @@
 			(uuid "284118fa-c30f-4da3-8398-ff8c33df5a5f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34246,7 +34246,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "7fedab0d-a743-4d6c-ba6b-cf3321ad5ed2")
 		(at 104.735 69.667)
@@ -34628,7 +34628,7 @@
 			(uuid "9f8aaecb-93a3-4dba-9cf6-1a60fe158f55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34640,7 +34640,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0402"
+	(footprint "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 		(layer "F.Cu")
 		(uuid "80529d1f-3441-4cf2-bb23-232ae2727316")
 		(at 104.1586 64.773556)
@@ -35019,7 +35019,7 @@
 			(uuid "836fbd68-6420-4d49-b4ab-da96ef606373")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0402.step"
+		(model "${KIPRJMOD}/bakery/models/C_0402_2e861aedcf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35031,7 +35031,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "810a2535-c75d-44bb-a7bf-926ba4a395d5")
 		(at 95.0358 59.844178 180)
@@ -35413,7 +35413,7 @@
 			(uuid "47349e2e-a6f8-491c-99d2-9dcebf0fc240")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35425,7 +35425,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "8222ff00-50cc-4173-9e1d-08086bffa978")
 		(at 139.6668 81.64 90)
@@ -35593,7 +35593,7 @@
 			(uuid "afc77061-0ec6-48ab-a590-9f59b65b1726")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -35605,7 +35605,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "827881e3-c86d-4aae-b027-8fdc459c5962")
 		(at 116 90)
@@ -35788,7 +35788,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "F.Cu")
 		(uuid "83aff6e3-72e6-46d5-9b28-35eea7410f36")
 		(at 93.039 91.516)
@@ -36184,7 +36184,7 @@
 			(uuid "a8fc7f4a-befd-4452-89c1-19bd1bbd553d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36196,7 +36196,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "84b72f31-6c96-4a03-8360-960aae2b6ba0")
 		(at 95.156306 110.118286)
@@ -36578,7 +36578,7 @@
 			(uuid "ab6dcadd-ae17-4bd8-93ec-96581a04537f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -36590,7 +36590,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_1206"
+	(footprint "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 		(layer "F.Cu")
 		(uuid "8778cf91-54b5-4547-a7d9-6af69f8b9f70")
 		(at 98.431 76.125 90)
@@ -37011,7 +37011,7 @@
 			(uuid "4ad0becd-6d5b-4964-998a-54d7eccc0f1b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_1206.step"
+		(model "${KIPRJMOD}/bakery/models/R_1206_860980182e.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37023,7 +37023,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "877d964a-cb33-4bf1-8aa3-c70cf4b117b1")
 		(at 109.875 95.323 90)
@@ -37405,7 +37405,7 @@
 			(uuid "83bfa161-7e20-4552-b134-f1fcfbf8b41e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37417,7 +37417,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "87adcb1f-eb92-4b29-8eaf-c7006c63e7b6")
 		(at 97.152306 109.128286 90)
@@ -37764,7 +37764,7 @@
 			(uuid "077aa7f7-89d5-4399-96b6-7a53373414b1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37776,7 +37776,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "887f29cf-8f85-4e95-b19d-18f687130d02")
 		(at 113.4 138.875 -90)
@@ -37935,7 +37935,7 @@
 			(uuid "9be787d3-5b6c-4a84-9235-59c051c232fb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38882,7 +38882,7 @@
 			(uuid "b0218af7-5cf7-4875-8b47-dfe371d796ed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38894,7 +38894,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "88af676d-361e-4a8e-bf9a-5153aba10e5d")
 		(at 128.4 138.875 -90)
@@ -39053,7 +39053,7 @@
 			(uuid "50212a10-aaad-431a-b58e-798a7aa9330f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39065,7 +39065,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "89289a99-266d-4e4b-8d5a-c87b1bb3fb80")
 		(at 124.9 138.875 -90)
@@ -39224,7 +39224,7 @@
 			(uuid "aa6263c4-049d-4710-9b79-9245401418b4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39236,7 +39236,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "8d172533-0f95-438f-aab5-ff4233e3f6ad")
 		(at 104.763306 108.156686 -90)
@@ -39657,7 +39657,7 @@
 			(uuid "e32a08d4-0e2e-490e-8d3c-4a6548c142d6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -39669,7 +39669,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "8dfa2bc5-fe92-4b0a-8c02-5423ddbc9f11")
 		(at 102.447906 107.619286)
@@ -40090,7 +40090,7 @@
 			(uuid "50102bca-ea04-456f-a481-78aaa0570875")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40102,7 +40102,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "91e5fdf7-e3e6-4a0b-8c1a-4e134f21d7a6")
 		(at 68.4 138.875 -90)
@@ -40261,7 +40261,7 @@
 			(uuid "02153d7f-fe45-4c01-8ae3-141c8ffa84c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40273,7 +40273,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "927f6667-f6c1-4d94-940f-e51ba5232ada")
 		(at 87.2752 62.7756)
@@ -40655,7 +40655,7 @@
 			(uuid "349e0f9c-7eb8-4ab2-a9ae-7c78a186d7eb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40667,7 +40667,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_1206"
+	(footprint "micromouse:PCM_JLCPCB__R_1206_598ec782fc"
 		(layer "F.Cu")
 		(uuid "92842033-5269-474a-a1b8-ecf42258dbbc")
 		(at 94.913 77.244)
@@ -40864,7 +40864,7 @@
 			(uuid "713d800d-2055-4fb9-80bf-43bcdeb9ffc8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_1206.step"
+		(model "${KIPRJMOD}/bakery/models/R_1206_860980182e.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40876,7 +40876,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "93947e58-d7e2-4d7a-b9a2-17c9d04936b2")
 		(at 116.9 138.875 -90)
@@ -41035,7 +41035,7 @@
 			(uuid "277b7a4e-3fca-4ea4-b2ca-55b6ccf5293f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41047,7 +41047,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "948c2a46-9c5c-4097-b95c-e9b9e4a5bb59")
 		(at 116.734 108.220186 -90)
@@ -41468,7 +41468,7 @@
 			(uuid "dcf765a2-d596-45d6-994f-3f141b4790cb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41480,7 +41480,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "F.Cu")
 		(uuid "94ac42f0-629c-4d3f-a4ed-a580ac2e2587")
 		(at 102.545 91.525)
@@ -41876,7 +41876,7 @@
 			(uuid "fece4f88-22ec-45a1-9465-7604301eee6f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -41888,7 +41888,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "955108b3-d3d7-4fd8-8fff-92d87e23b1c0")
 		(at 60.3332 78.36 -90)
@@ -42056,7 +42056,7 @@
 			(uuid "cc445751-4899-46f9-80a7-eacf67d9cff8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42068,7 +42068,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "978237bb-33e3-4ea8-9b08-9bbf00b6105d")
 		(at 142.25 74.84)
@@ -42450,7 +42450,7 @@
 			(uuid "9e40080b-1b96-4fa9-9c70-601a289c016e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42462,7 +42462,7 @@
 			)
 		)
 	)
-	(footprint "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
+	(footprint "micromouse:Connector_AMASS__AMASS_XT60-F_1x02_P7.20mm_Vertical_9298c2cc8e"
 		(layer "F.Cu")
 		(uuid "98055368-8eee-415d-b002-cb8533789c59")
 		(at 92.577 98.439)
@@ -42747,7 +42747,7 @@
 			(uuid "cf92abcb-0e3d-42f7-8785-9d511be8a6f6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60-F_1x02_P7.2mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/AMASS_XT60-F_1x02_P7.2mm_Vertical_330026f7c8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -42759,7 +42759,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "988e2ccb-558a-42f1-9b7f-f57f593736ea")
 		(at 115.954 110.831786 180)
@@ -43141,7 +43141,7 @@
 			(uuid "2e8266f5-5b27-49d6-b4d4-4f9b78d3b2bb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43153,7 +43153,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "990e5638-d2a8-478d-8290-7b4bd67bd875")
 		(at 90.4186 107.746286)
@@ -43574,7 +43574,7 @@
 			(uuid "1d41f3dc-f851-4aa2-aeb0-f3a65a773bed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -43619,7 +43619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps564252"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps564252_6615b3e340.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43855,7 +43855,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "9bf9ced9-1075-44bd-91a4-26a489182998")
 		(at 100 130 -90)
@@ -44199,7 +44199,7 @@
 			(uuid "aa9cfd21-dc36-4925-8e0b-24c88657ccdb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44211,7 +44211,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "9cce9364-d762-463d-b193-9ad7a6ffa5d3")
 		(at 104.735 67.625 180)
@@ -44593,7 +44593,7 @@
 			(uuid "2106a83f-6e2f-4dfb-9c6f-98431f3cb64b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45540,7 +45540,7 @@
 			(uuid "53156401-63a7-49ee-98ff-563bb5472296")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45552,7 +45552,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "9ec5c4bf-24ce-4280-9200-81dc24af64f8")
 		(at 85.924 118.193286)
@@ -45931,7 +45931,7 @@
 			(uuid "2b0f7bd2-05ff-4ab1-96bc-a86b5800b9a3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -45943,7 +45943,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "F.Cu")
 		(uuid "9f5a2aef-160b-4148-8e6e-d04478c7c56e")
 		(at 106.249 72.492 -90)
@@ -46364,7 +46364,7 @@
 			(uuid "81003bd2-ae46-4c6f-b8af-57dc6df80ec8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46376,7 +46376,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "9f7e67bc-5d5a-4dff-96bd-484398897bc7")
 		(at 112.57 130 -90)
@@ -46707,7 +46707,7 @@
 			(uuid "9d28c6dd-7452-4793-bc47-1104ea099156")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -46719,7 +46719,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "a1c450a2-fc2c-4416-a5d7-cfd27aba05a6")
@@ -46822,7 +46822,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "a5d49570-ea09-4653-a419-a498b758ae98")
 		(at 87.2752 75.4756)
@@ -47204,7 +47204,7 @@
 			(uuid "1a15c90a-1818-414a-90b2-dedf7e565207")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47216,7 +47216,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "a5e8a3ce-5a36-49d0-ad71-e7f31c8e8892")
 		(at 105.0688 60.733178)
@@ -47598,7 +47598,7 @@
 			(uuid "4f1ba64c-cd24-44f8-8fbd-3dba2eac964f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47788,7 +47788,7 @@
 				(xyz -0 -0 -0)
 			)
 		)
-		(model "/data/uni/usrc/proj/micromouse/pcb/downloads/johnpolakowski.STEP-Files/PTC_2920.step"
+		(model "${KIPRJMOD}/bakery/models/PTC_2920_cb968700f7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47978,7 +47978,7 @@
 				(xyz -0 -0 -0)
 			)
 		)
-		(model "/data/uni/usrc/proj/micromouse/pcb/downloads/johnpolakowski.STEP-Files/PTC_2920.step"
+		(model "${KIPRJMOD}/bakery/models/PTC_2920_cb968700f7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -47990,7 +47990,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SMB"
+	(footprint "micromouse:PCM_JLCPCB__D_SMB_548d387445"
 		(layer "F.Cu")
 		(uuid "ab93c1a7-6e12-448f-b1e6-93c6db842b64")
 		(at 103.251 76.206)
@@ -48403,7 +48403,7 @@
 			(uuid "34a955a5-2786-49cc-82e8-2cc485674772")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SMB.step"
+		(model "${KIPRJMOD}/bakery/models/D_SMB_295507045f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48415,7 +48415,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "ac21c734-83bb-4abc-9c8a-4b0db011e456")
 		(at 101.9 138.875 -90)
@@ -48574,7 +48574,7 @@
 			(uuid "35a31ba6-0f07-46c2-943f-1a27b05056b7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48586,7 +48586,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "ae715801-4529-4360-a2f6-a049dad51388")
 		(at 97.953306 118.066286)
@@ -48965,7 +48965,7 @@
 			(uuid "7b26772f-8e70-4a21-870b-c05850877735")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49010,7 +49010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/tps564252"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tps564252_6615b3e340.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -49246,7 +49246,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "b148d00a-aac5-42c1-a8ac-57ebffd877e1")
 		(at 98.4 138.875 -90)
@@ -49405,7 +49405,7 @@
 			(uuid "79f08915-9599-4a42-88f1-49b440d3cc70")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49417,7 +49417,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "F.Cu")
 		(uuid "b1ee557e-5efc-45e5-9828-4baa24a931b0")
 		(at 97.074 91.516)
@@ -49813,7 +49813,7 @@
 			(uuid "e36aff0f-23c0-4998-bbbb-10243b0afeca")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -49825,7 +49825,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "b27e6787-e314-4d4e-9209-39190ce2f124")
 		(at 104.775 72.492 90)
@@ -50204,7 +50204,7 @@
 			(uuid "03e97ec1-1cce-45eb-8c95-f6481f0885fb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50216,7 +50216,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "b2ad9efc-d331-451e-99b4-ab5c7acd371d")
 		(at 93.273 72.347 90)
@@ -50595,7 +50595,7 @@
 			(uuid "732b384a-200f-4473-82ad-9512896f3184")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50607,7 +50607,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "b66f80aa-7c69-43f2-bc54-41ac760cff41")
 		(at 58.0392 78.36 -90)
@@ -50775,7 +50775,7 @@
 			(uuid "bc1b6604-e2c0-445d-a435-4a43490c22e6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50787,7 +50787,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "b7836269-ccf2-4507-954b-7df6527473a5")
 		(at 87.2752 72.9356)
@@ -51169,7 +51169,7 @@
 			(uuid "cf3f9499-b65c-4b7b-8434-8c320e4c3d9d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51181,7 +51181,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "ba4a0a3b-a21c-487f-8875-1d050d0e48ee")
 		(at 87.2752 78.0156)
@@ -51563,7 +51563,7 @@
 			(uuid "e2bb3117-67c7-4ba1-98bf-016fd371cac2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51575,7 +51575,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "bac236de-9d39-495d-81e9-3b7dd0bcae80")
 		(at 87.2752 70.3956)
@@ -51957,7 +51957,7 @@
 			(uuid "04277df6-fa9f-419f-95a0-bb57eadab66c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51969,7 +51969,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "bbfeb178-9dac-4a92-a613-603db8d4ddc7")
 		(at 100.3538 56.796178 90)
@@ -52351,7 +52351,7 @@
 			(uuid "b37852be-3dea-4ac2-b63d-2358eed6b987")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52363,7 +52363,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "bc1fe90a-06a1-4102-8bc3-ed7b4a642c77")
 		(at 85.123 109.255286 90)
@@ -52710,7 +52710,7 @@
 			(uuid "b0646183-01c1-4514-9ff1-94ade6ea71c3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52722,7 +52722,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "bf317bae-226d-401f-aade-f9aae72dcac2")
 		(at 97.57 130 -90)
@@ -53053,7 +53053,7 @@
 			(uuid "8362117a-2b22-4067-ad14-54b1de163d9e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53065,7 +53065,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "bf53f589-d815-4f55-913a-e16ac6369f17")
 		(at 58.0392 118.36 -90)
@@ -53233,7 +53233,7 @@
 			(uuid "0f778093-c72d-4471-b51d-afdd610bc41f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53245,7 +53245,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0402"
+	(footprint "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 		(layer "F.Cu")
 		(uuid "c00bbbd2-713d-46f2-953e-191da898b164")
 		(at 91.954 112.692286)
@@ -53624,7 +53624,7 @@
 			(uuid "95c2343e-30b4-41be-833e-06a82394c4a3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0402.step"
+		(model "${KIPRJMOD}/bakery/models/C_0402_2e861aedcf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -53636,7 +53636,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "c2583d11-e262-4632-ac98-109bafa8318a")
 		(at 95.337 65.425 180)
@@ -54018,7 +54018,7 @@
 			(uuid "d07c39c6-1b70-4fd6-b934-9301dd917493")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54030,7 +54030,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "c5e0b088-6f85-438f-99f1-808b49efc7ca")
 		(at 57.75 126.411 180)
@@ -54412,7 +54412,7 @@
 			(uuid "02a8a457-972e-40a4-b481-0cff36f6a95e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54424,7 +54424,7 @@
 			)
 		)
 	)
-	(footprint "Inductor_SMD:L_Cenker_CKCS6045"
+	(footprint "micromouse:Inductor_SMD__L_Cenker_CKCS6045_ac9cfb0e1b"
 		(layer "F.Cu")
 		(uuid "c66cc29e-43e3-4fac-bfe6-cd62e8d3784d")
 		(at 109.581 114.213786 180)
@@ -54689,7 +54689,7 @@
 			(uuid "36c3280f-2f69-4c4f-ad76-19724c3e9a41")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Cenker_CKCS6045.step"
+		(model "${KIPRJMOD}/bakery/models/L_Cenker_CKCS6045_38716f76ed.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54701,7 +54701,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "c691a61d-b577-44a2-82f4-b1474cd8945c")
 		(at 71.9 138.875 -90)
@@ -54860,7 +54860,7 @@
 			(uuid "e62d0a63-d312-4d11-895e-a48f2fef8e43")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -54872,7 +54872,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "c6c02a5f-a5ee-406a-9b5a-7d3164871796")
 		(at 142.25 117.38)
@@ -55254,7 +55254,7 @@
 			(uuid "eb57cbb5-7f21-49f0-a4e1-7d6cccacc269")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -55266,7 +55266,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "c997f38b-bbe8-4fff-b38a-ef53e321d108")
 		(at 109.9 138.875 -90)
@@ -55425,7 +55425,7 @@
 			(uuid "6a11e723-e2bb-4f01-a4e5-68223353625c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -56372,7 +56372,7 @@
 			(uuid "07c41f84-e4b0-4652-9cfe-10a546af00ee")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57320,7 +57320,7 @@
 			(uuid "b41f9f98-f5c0-48de-8ca2-0fccff7c7ab0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57332,7 +57332,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "cd8d4c1a-af96-4b18-8975-a30432ca0245")
 		(at 64.9 138.875 -90)
@@ -57491,7 +57491,7 @@
 			(uuid "5fba0d2d-9ba6-439a-a6a6-3f291460a2f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57503,7 +57503,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "ceb8667a-1fc7-4788-9607-d5650a0008e5")
 		(at 142.253406 76.142449)
@@ -57885,7 +57885,7 @@
 			(uuid "d3422d19-d599-4fac-846e-d3db804b0f53")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -57897,7 +57897,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "d32c5f12-6d3a-4f9c-9cf9-6d118f7b79c9")
 		(at 103.983306 111.668286 180)
@@ -58279,7 +58279,7 @@
 			(uuid "3eebe1db-4898-49ab-a986-63fd16417f36")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58291,7 +58291,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "d40807b8-6ccf-4d0a-bd8a-0226d2017461")
 		(at 62.5 130)
@@ -58392,7 +58392,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "d4e2a081-0f69-4278-9b7a-6a24ae1e5c36")
 		(at 99.854 72.719)
@@ -58737,7 +58737,7 @@
 			(uuid "f9c43200-880c-4e48-bf44-3ed2be0b38b4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -58749,7 +58749,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "d62de822-6f28-4b75-8ae9-f54b32c69a57")
 		(at 147.5 130 180)
@@ -58850,7 +58850,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d63144ad-e573-4d3b-a615-20fcfae77903")
@@ -58953,7 +58953,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "d68552b8-7de9-43be-9bba-d0ee5cf78375")
 		(at 107.127 110.181786)
@@ -59335,7 +59335,7 @@
 			(uuid "cba29c80-093d-407d-a0cd-75fc48dda9a8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -59347,7 +59347,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "d6b01bc4-4a01-4fc0-a216-54049eaac08a")
 		(at 57.746594 83.857551 180)
@@ -59729,7 +59729,7 @@
 			(uuid "ab0eed80-778e-4028-8a07-1a163b539b3b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -59741,7 +59741,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "d8637fa0-c4ed-4f97-bb16-e646bb1c3a94")
 		(at 116 92)
@@ -59924,7 +59924,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "da3e8704-881b-4a87-8ed6-0c0a53f01ff8")
 		(at 57.75 82.62 180)
@@ -60306,7 +60306,7 @@
 			(uuid "efe0d9e9-bb05-45ab-be96-80c653c542db")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60318,7 +60318,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "dac92a7d-a12b-4570-8c49-7a9dd3ed61d3")
 		(at 94.273 87.304 90)
@@ -60700,7 +60700,7 @@
 			(uuid "5aed0939-c519-404b-9306-7250601387ff")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60712,7 +60712,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "db5f05fd-45df-4450-925f-ac80b572c2a0")
 		(at 131.9 138.875 -90)
@@ -60871,7 +60871,7 @@
 			(uuid "18daa7f4-ae5b-4556-b770-285ec0eda232")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60883,7 +60883,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+	(footprint "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 		(layer "F.Cu")
 		(uuid "db78e045-a4e6-4f5e-852e-21f2f03b02a8")
 		(at 127 120 180)
@@ -61329,7 +61329,7 @@
 			(uuid "0683dddc-19d5-46bc-b9ca-cbabd5ac05dd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_1x20_P2.54mm_Vertical_7af9dea767.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61341,7 +61341,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "db7f72f0-2e5f-401f-b9ca-0f56407505f7")
 		(at 52.5 90)
@@ -61442,7 +61442,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "dbe37be5-0ceb-4aab-b036-04092b7cb8ef")
 		(at 95.337 66.482)
@@ -61824,7 +61824,7 @@
 			(uuid "d6ed08fc-648c-4abc-97e8-d4399647c548")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61836,7 +61836,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+	(footprint "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 		(layer "F.Cu")
 		(uuid "dd0b40f9-8ec2-43e2-a12a-4fa3108f31cf")
 		(at 123 120 180)
@@ -62282,7 +62282,7 @@
 			(uuid "9450469a-3ad9-4872-80b6-1c03b419615c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_1x20_P2.54mm_Vertical_7af9dea767.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63230,7 +63230,7 @@
 			(uuid "a267cde7-c5ef-44f8-ada2-453df805be0e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63242,7 +63242,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_1.0x1.0mm"
+	(footprint "micromouse:TestPoint__TestPoint_Pad_1.0x1.0mm_b2a5eed140"
 		(layer "F.Cu")
 		(uuid "e0e01b32-4ce3-45b2-b661-52f9512b9902")
 		(at 95.489306 119.704286)
@@ -63429,7 +63429,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+	(footprint "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 		(layer "F.Cu")
 		(uuid "e2a80bde-85a5-40e9-b147-09595d0c0f05")
 		(at 77 120 180)
@@ -63875,7 +63875,7 @@
 			(uuid "45cf6f03-3f3e-4dca-b1ac-4b69f0fc1058")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_1x20_P2.54mm_Vertical_7af9dea767.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -63887,7 +63887,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "e3aad8ae-9752-480c-bc93-c16e1bb294fc")
 		(at 57.75 85.16 180)
@@ -64269,7 +64269,7 @@
 			(uuid "42e72d2f-17dd-46e3-a7d5-29d4c549d2e5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64281,7 +64281,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "e3d8ac99-e27a-4e15-845f-79a95b9b1a96")
 		(at 57.75 125.16 180)
@@ -64663,7 +64663,7 @@
 			(uuid "349ccde4-a907-40d8-bde3-333f12551ff7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -64675,7 +64675,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "e5f9a408-56cd-47a8-9081-87b47a46adc6")
 		(at 137.5 130 180)
@@ -64776,7 +64776,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "e70e5461-afd7-4aa7-bb98-07ed88f2d9f6")
 		(at 109.924 119.363786)
@@ -65155,7 +65155,7 @@
 			(uuid "68fcb05c-e78f-4ce9-ba24-0c7d033ab831")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65167,7 +65167,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "e87eb497-a8f4-4672-a5a0-84f183721608")
 		(at 97.953306 119.300286)
@@ -65546,7 +65546,7 @@
 			(uuid "88c75fd7-d62a-4c0c-9927-0ce38d0edb80")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -65858,7 +65858,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "e9d10ab4-797b-4b7e-9ea6-d97b3416c138")
 		(at 95.359 73.163 180)
@@ -66237,7 +66237,7 @@
 			(uuid "2a9827d8-faba-4aae-afc5-c242eca1ac45")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -66249,7 +66249,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "e9fff87c-9804-4998-a1b2-d278ca86d9c1")
 		(at 139.6668 121.64 90)
@@ -66417,7 +66417,7 @@
 			(uuid "7d683e3b-0255-4c6e-b25d-2d8760db190e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67365,7 +67365,7 @@
 			(uuid "01038c9d-deb7-496f-b528-9ace6ba56091")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67377,7 +67377,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
 		(layer "F.Cu")
 		(uuid "eaf6d890-9c6c-45d7-8516-5d0ded0c03c8")
 		(at 127 124.5 -90)
@@ -67531,7 +67531,7 @@
 			(uuid "c293016e-842e-4653-81b6-206bd4f5cbd7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1206_3216Metric_72d9767138.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -67543,7 +67543,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
+	(footprint "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
 		(layer "F.Cu")
 		(uuid "eb1524b0-88f9-40a5-a4a8-485194c067dc")
 		(at 73 120 180)
@@ -67989,7 +67989,7 @@
 			(uuid "4f7ac0cd-1807-45d0-a008-054d8a6da7f9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x20_P2.54mm_Vertical.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_1x20_P2.54mm_Vertical_7af9dea767.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -68001,7 +68001,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "eb52d76c-0772-411d-af92-8c142001472c")
 		(at 87.07 130 -90)
@@ -68462,7 +68462,7 @@
 			(uuid "d5f96a6a-fb55-46d4-8445-6fb5c2bf5540")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69410,7 +69410,7 @@
 			(uuid "066315c7-7237-48bd-a78d-485f609f0bb7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
+		(model "${KIPRJMOD}/bakery/models/PinSocket_2x05_P2.54mm_Horizontal_b201a830c4.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -69422,7 +69422,7 @@
 			)
 		)
 	)
-	(footprint "PCM_4ms_Package_QFP:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+	(footprint "micromouse:PCM_4ms_Package_QFP__QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_33059f3184"
 		(layer "F.Cu")
 		(uuid "ed53dc37-9dd7-425f-a036-d2ce0e8d927a")
 		(at 100.1954 61.470178 180)
@@ -69454,7 +69454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp5024.pdf?ts=1682980927258&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253DLP5024RSMR%2526nr%253D10"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/lp5024_4b5a5d080f.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -70188,7 +70188,7 @@
 			(uuid "da5d0910-2322-4d2a-bf60-8990e5d661e4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm.step"
+		(model "${KIPRJMOD}/bakery/models/QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_d3159bf5f9.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70200,7 +70200,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_0805"
+	(footprint "micromouse:PCM_JLCPCB__D_0805_7bec530060"
 		(layer "F.Cu")
 		(uuid "f289db49-460d-42c5-9dfe-e6bbf474ae7d")
 		(at 93.57 130 -90)
@@ -70531,7 +70531,7 @@
 			(uuid "dd1994fe-b97a-4a81-965a-1e1844c005a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_0805.step"
+		(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70543,7 +70543,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "F.Cu")
 		(uuid "f3129723-1813-412d-811a-44b3e41efb1a")
 		(at 83.4 138.875 -90)
@@ -70702,7 +70702,7 @@
 			(uuid "76675936-195f-4ceb-a4b8-61e813029132")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -70714,7 +70714,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "f4fd8379-adfe-4058-8644-e66ef86599a2")
 		(at 52.5 110)
@@ -70815,7 +70815,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Inductor_SMD:L_Cenker_CKCS6045"
+	(footprint "micromouse:Inductor_SMD__L_Cenker_CKCS6045_ac9cfb0e1b"
 		(layer "F.Cu")
 		(uuid "f5c87004-a641-47db-a28f-5c21987c9438")
 		(at 97.610306 114.150286 180)
@@ -71080,7 +71080,7 @@
 			(uuid "0d1fbb47-b92a-4b4c-bce4-441e54444689")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Cenker_CKCS6045.step"
+		(model "${KIPRJMOD}/bakery/models/L_Cenker_CKCS6045_38716f76ed.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -71092,7 +71092,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "f5f829a7-6782-41f6-a7b1-8af28b317856")
 		(at 87.2752 67.8556)
@@ -71474,7 +71474,7 @@
 			(uuid "9c617f6e-7000-40d5-be26-f31b69cfdd80")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -71486,7 +71486,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "f69de233-db17-45bf-b224-62db0cc9f429")
 		(at 101.2428 56.796178 90)
@@ -71868,7 +71868,7 @@
 			(uuid "091a8f21-204a-40d2-a97f-8ae832183795")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -71880,7 +71880,7 @@
 			)
 		)
 	)
-	(footprint "PCM_fab:MountingHole_M3"
+	(footprint "micromouse:PCM_fab__MountingHole_M3_93a0acf768"
 		(layer "F.Cu")
 		(uuid "f7339abe-7013-4a99-bee3-d87c8b1df35e")
 		(at 62.5 70)
@@ -71981,7 +71981,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "F.Cu")
 		(uuid "f7dd7f37-bd6d-4e59-978a-d71832cfe70b")
 		(at 57.75 122.62 180)
@@ -72363,7 +72363,7 @@
 			(uuid "d98178c4-7a8a-4b4a-b001-e27ebdb29bf9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72375,7 +72375,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0603"
+	(footprint "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 		(layer "F.Cu")
 		(uuid "fe384000-c2af-4ab3-9042-6b8b7e43a803")
 		(at 109.924 118.129786)
@@ -72754,7 +72754,7 @@
 			(uuid "4e0100d2-d970-40d8-b2ad-ce17cbd28686")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0603.step"
+		(model "${KIPRJMOD}/bakery/models/C_0603_938da7de25.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -72766,7 +72766,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "010421bd-7987-4e6e-a3e1-00a174fefc41")
 		(at 111.44 146.325 -90)
@@ -73168,7 +73168,7 @@
 			(uuid "04450bb5-2f4b-455a-b7fa-429d128048cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -73180,7 +73180,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "07ab617b-6b94-4b4e-8a6e-9b1fbda5f634")
 		(at 83.98 146.325 -90)
@@ -73582,7 +73582,7 @@
 			(uuid "baa00fe9-7b2e-41eb-8618-b866cdfca00b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -73594,7 +73594,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "088dd9e1-7d47-441b-81fc-cad49e9ec7c8")
 		(at 140.500301 119.4766)
@@ -73756,7 +73756,7 @@
 			(uuid "b9223c2a-10f2-4bd7-a085-ba980032b43a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -73768,7 +73768,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "13554f46-38a4-434e-96df-a97328c10dcf")
 		(at 71.52 146.325 -90)
@@ -74170,7 +74170,7 @@
 			(uuid "63e0be8c-6be9-4fc9-9874-2cf220094517")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -74182,7 +74182,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-123FL"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 		(layer "B.Cu")
 		(uuid "1958ed4e-0e14-4b4d-b0ed-91456c395143")
 		(at 110.032 111.9 180)
@@ -74620,7 +74620,7 @@
 			(uuid "3984c272-637a-410e-aa5b-a3332ddd190d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-123FL.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-123FL_1fc530f1c2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -74632,7 +74632,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "19a296c9-3271-48c2-be69-316227301d56")
 		(at 126.44 146.325 -90)
@@ -75034,7 +75034,7 @@
 			(uuid "b8aea378-e81f-4bfd-91cf-ec210ef26879")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75046,7 +75046,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "B.Cu")
 		(uuid "1aead1f2-6fce-4d82-93a5-9bd44fd8a121")
 		(at 84.256 119.191286 -90)
@@ -75457,7 +75457,7 @@
 			(uuid "d60b095a-324c-489a-b7f3-20dbd7cd14cb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75469,7 +75469,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "B.Cu")
 		(uuid "1bf65275-f909-4075-a158-86e0993d9c52")
 		(at 105 121)
@@ -75890,7 +75890,7 @@
 			(uuid "40f78f21-bf81-42ab-afa7-d6a77050b4f7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75902,7 +75902,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "21f1eee3-e163-4b5f-92ec-8c0d1abad6fc")
 		(at 86.52 146.325 -90)
@@ -76304,7 +76304,7 @@
 			(uuid "38085ec7-0d7d-4e98-8db3-0170ca7fa861")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -76316,7 +76316,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "24dff5a0-d3c3-4d86-b059-e628731c1ac1")
 		(at 131.52 146.325 -90)
@@ -76718,7 +76718,7 @@
 			(uuid "f5c271dc-d811-47f8-9a23-4fed395a58f6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -76730,7 +76730,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "2adfa72b-c70f-442f-b695-2259f97933d2")
 		(at 68.98 146.325 -90)
@@ -77132,7 +77132,7 @@
 			(uuid "afa2d570-e77e-4892-97d8-f7cc8ce3d719")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77144,7 +77144,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "2b022f5b-6270-44b5-8d8e-b1610a03af6e")
 		(at 109.532 114.091)
@@ -77582,7 +77582,7 @@
 			(uuid "5042e95a-7bf6-4553-9534-c9940cb972a0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -77594,7 +77594,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "39905b4e-f63c-47f6-9395-32392c7cd122")
 		(at 128.98 146.325 -90)
@@ -77996,7 +77996,7 @@
 			(uuid "3c12d459-af1a-4ead-88f0-9f6cfc7bbfc6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78008,7 +78008,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "3a166281-c2dd-4fbc-b250-3007e6888a4c")
 		(at 135.06 142.375 -90)
@@ -78410,7 +78410,7 @@
 			(uuid "bb5ca802-e301-4ce1-96eb-08cc8071f191")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78422,7 +78422,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "423f110b-b233-4f1e-bf3a-eddc283602a3")
 		(at 109.532 116.123)
@@ -78860,7 +78860,7 @@
 			(uuid "003cdc1c-7d9c-4032-b0ad-2895dd8e24ed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -78872,7 +78872,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "B.Cu")
 		(uuid "43d63d3c-87b0-4874-8d72-a765627ec400")
 		(at 86.794 119.630486 -90)
@@ -79315,7 +79315,7 @@
 			(uuid "e9ed7737-edac-47bc-8cf1-e5db2565f4b5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -79327,7 +79327,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "453dd8ab-dda1-46ed-86eb-b5ede8dce5d3")
 		(at 140.551101 86.3246)
@@ -79489,7 +79489,7 @@
 			(uuid "d7d95ed0-8ec8-4740-8b89-6a5dabc77aed")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -79501,7 +79501,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "50077b58-cfc3-4a0c-b7e0-87069da0ab28")
 		(at 81.44 146.325 -90)
@@ -79903,7 +79903,7 @@
 			(uuid "712c4348-04b7-4e51-b20c-7c7b8a464d32")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -79915,7 +79915,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "57307a99-5836-4e73-b429-efa64b2a8b0b")
 		(at 59.448899 113.6754 180)
@@ -80077,7 +80077,7 @@
 			(uuid "5e334076-561b-4714-bdc3-52c7bcc89612")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80089,7 +80089,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "5918b42f-094d-4cbd-847b-76363456c761")
 		(at 59.499699 77.0894 180)
@@ -80251,7 +80251,7 @@
 			(uuid "b0ead1a7-5e7d-4693-b737-db29822039ba")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80263,7 +80263,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "5c863e70-50aa-49ea-9e06-1d790886a0a3")
 		(at 78.9 146.325 -90)
@@ -80665,7 +80665,7 @@
 			(uuid "a91e239c-dcbc-4a15-8982-e1bf84d91ed2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80806,7 +80806,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "5fd3a926-d423-42e2-911b-3b233e69adc5")
 		(at 140.500301 79.4766)
@@ -80968,7 +80968,7 @@
 			(uuid "e668769e-54e7-4376-902d-1c230b7f7b30")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -80980,7 +80980,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "B.Cu")
 		(uuid "618b2575-ea15-4461-be58-8f0af9b1d359")
 		(at 96.285306 119.064286 -90)
@@ -81391,7 +81391,7 @@
 			(uuid "421b7e96-f172-41b9-9043-66f54ee98c55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -81403,7 +81403,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "6302764d-6281-4802-832e-2003cee62a49")
 		(at 140.500301 122.9106)
@@ -81565,7 +81565,7 @@
 			(uuid "98f79d58-684e-470a-9548-73db5c78f0a8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -81577,7 +81577,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-323"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 		(layer "B.Cu")
 		(uuid "67d0988b-785e-4713-a6bd-002ba6f9b644")
 		(at 91.9 145.325 90)
@@ -82005,7 +82005,7 @@
 			(uuid "5d530801-996e-4ad7-a3c5-4c53c54fbfd5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-323_a3d9e35659.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -82017,7 +82017,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-323"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 		(layer "B.Cu")
 		(uuid "69bdb304-c5d8-46e8-bfa8-c4d1da0e428e")
 		(at 136.9 145.325 90)
@@ -82445,7 +82445,7 @@
 			(uuid "a144884b-1079-4fd0-b25d-39e5a38d5764")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-323_a3d9e35659.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -82457,7 +82457,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-323"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 		(layer "B.Cu")
 		(uuid "6ef5203b-0222-4e42-92d8-85f63d27baea")
 		(at 121.9 145.325 90)
@@ -82885,7 +82885,7 @@
 			(uuid "2f069c1a-62cc-46b7-81f7-fd22cfb833ac")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-323_a3d9e35659.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -82897,7 +82897,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "6f0275b4-432c-4e6d-818d-a41f98d7b2a0")
 		(at 98.98 146.325 -90)
@@ -83299,7 +83299,7 @@
 			(uuid "42bbe69e-f54f-4384-ba87-34de2996a5ec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -83311,7 +83311,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "755fd10e-03b8-40b0-8280-3861d1b7d01e")
 		(at 134.06 146.325 -90)
@@ -83713,7 +83713,7 @@
 			(uuid "0d631c0b-1a32-4d9d-87ae-79a8a2818911")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -83725,7 +83725,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "7c429dd6-fa12-467a-9050-2cfcfd31a1a0")
 		(at 72.52 142.375 -90)
@@ -84127,7 +84127,7 @@
 			(uuid "0116b309-bc76-476b-8fac-06959f6a1db9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84139,7 +84139,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-323"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 		(layer "B.Cu")
 		(uuid "7f12296a-4d37-4170-ba4c-57e2032bbbc7")
 		(at 106.9 145.325 90)
@@ -84567,7 +84567,7 @@
 			(uuid "a21303b6-8dd7-40cd-bf89-2d8eb265f4fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-323_a3d9e35659.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84579,7 +84579,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "82f14b92-5612-44ad-8f18-dbc5b6bb531f")
 		(at 140.500301 82.9106)
@@ -84741,7 +84741,7 @@
 			(uuid "d63462d8-0e6d-4835-8ee7-cb310d33d4bd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -84753,7 +84753,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "8489eeda-2d63-404b-9491-445276a9ac33")
 		(at 123.9 146.325 -90)
@@ -85155,7 +85155,7 @@
 			(uuid "3bca9c50-bec0-41f3-9c59-c024fd23af89")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85167,7 +85167,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "87b5b8bb-f51e-42a1-8a8f-4a7306680f34")
 		(at 108.9 146.325 -90)
@@ -85569,7 +85569,7 @@
 			(uuid "5af43da5-a27d-4766-ab63-08c4eeb9ef20")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85581,7 +85581,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "94005c38-8602-422e-b0bc-9edaf25be037")
 		(at 117.52 142.375 -90)
@@ -85983,7 +85983,7 @@
 			(uuid "72e6d45c-fdf6-40ce-91da-b10a275e2eaf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -85995,7 +85995,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "9592bb1f-0f9d-4680-b963-af537ae4138e")
 		(at 116.52 146.325 -90)
@@ -86397,7 +86397,7 @@
 			(uuid "9f666679-98d8-49ca-a45e-e6e4ddf5a827")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86409,7 +86409,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "96f75d86-681e-4e30-a4e0-29f36b546f96")
 		(at 59.499699 120.5234 180)
@@ -86571,7 +86571,7 @@
 			(uuid "4c500522-a6b1-4bab-8b70-e0c54f2d3736")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86583,7 +86583,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "9ab9d6a9-1578-426a-a098-8f058e00c3c7")
 		(at 132.52 142.375 -90)
@@ -86985,7 +86985,7 @@
 			(uuid "5859a76f-4187-4f80-b0e7-08222cbc4b02")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -86997,7 +86997,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "9bce1f20-9335-4b5a-90a4-1488cefd1fb7")
 		(at 113.98 146.325 -90)
@@ -87399,7 +87399,7 @@
 			(uuid "d2e96a2d-2c8f-4801-affc-d6cada779583")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87411,7 +87411,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "9ce49a19-bfe7-46ba-9301-debdc4535ffc")
 		(at 96.44 146.325 -90)
@@ -87813,7 +87813,7 @@
 			(uuid "75ce6cd7-433f-4025-9b69-8043aecc4b32")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -87825,7 +87825,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-323"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-323_7d6314a5a0"
 		(layer "B.Cu")
 		(uuid "9ee3fe31-86d0-4f03-83be-b512a7f6113b")
 		(at 76.9 145.325 90)
@@ -88253,7 +88253,7 @@
 			(uuid "8bbd18cb-fe66-402e-8f92-c4d1c6ef6b69")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-323.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-323_a3d9e35659.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88265,7 +88265,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:Q_SOT-23"
+	(footprint "micromouse:PCM_JLCPCB__Q_SOT-23_0535f4caa0"
 		(layer "B.Cu")
 		(uuid "a03f68a9-7082-410b-be44-dd5a6a5d4f5f")
 		(at 108.256 119.127786 -90)
@@ -88676,7 +88676,7 @@
 			(uuid "87755b94-7cb8-47e1-861d-2580c15b20f2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/Q_SOT-23.step"
+		(model "${KIPRJMOD}/bakery/models/Q_SOT-23_38caef6eb7.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -88688,7 +88688,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "a5061d1c-6d78-4a30-87ee-38a267863beb")
 		(at 75.06 142.375 -90)
@@ -89090,7 +89090,7 @@
 			(uuid "9ba31921-18da-4880-b76e-9de747f927cc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -89102,7 +89102,7 @@
 			)
 		)
 	)
-	(footprint "PCM_4ms_Package_QFP:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
+	(footprint "micromouse:PCM_4ms_Package_QFP__QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_33059f3184"
 		(layer "B.Cu")
 		(uuid "af04fdf1-398e-47b4-a628-9cb70d26665b")
 		(at 100.5 124.5 180)
@@ -89133,7 +89133,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lp5024.pdf?ts=1682980927258&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253DLP5024RSMR%2526nr%253D10"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/lp5024_4b5a5d080f.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -89880,7 +89880,7 @@
 			(uuid "06b8eb9b-0c82-4410-97a9-b7c6375f8c72")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm.step"
+		(model "${KIPRJMOD}/bakery/models/QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm_d3159bf5f9.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -89892,7 +89892,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "af2f78c1-6c3d-4395-8cc0-fd002c1f114b")
 		(at 88.498 107.953286 180)
@@ -90330,7 +90330,7 @@
 			(uuid "84dc5e3a-dd76-4063-af05-2b994c8a7594")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90342,7 +90342,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "b299f525-c21a-45b8-a60b-70bafd034f62")
 		(at 85.532 114.212)
@@ -90780,7 +90780,7 @@
 			(uuid "c781d348-15ab-4eae-b19a-cee5033885e7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -90792,7 +90792,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "b3c95e60-326b-4f4d-ab9a-4a0b23d83b19")
 		(at 87.52 142.375 -90)
@@ -91194,7 +91194,7 @@
 			(uuid "d2cd264b-bfaf-4bc6-bbe8-b4c2485ab363")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -91206,7 +91206,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-123FL"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 		(layer "B.Cu")
 		(uuid "b6d714fe-8545-4207-9980-efbd48905fb4")
 		(at 86.032 112.021 180)
@@ -91644,7 +91644,7 @@
 			(uuid "0e404d68-c521-42ab-9a02-36ed26d5d21e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-123FL.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-123FL_1fc530f1c2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -91656,7 +91656,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "b784efe8-0338-4c24-8f56-ee0794974cd8")
 		(at 63.9 146.325 -90)
@@ -92058,7 +92058,7 @@
 			(uuid "e53817a4-799d-42bf-ac72-af1697c65355")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -92070,7 +92070,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "bef65b98-a603-460a-a053-f40e3766a6fe")
 		(at 101.52 146.325 -90)
@@ -92472,7 +92472,7 @@
 			(uuid "544615d9-1d22-4b12-a95a-10af98fae2ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -92484,7 +92484,7 @@
 			)
 		)
 	)
-	(footprint "PCM_Espressif:ESP32-DevKitM-1"
+	(footprint "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0"
 		(layer "B.Cu")
 		(uuid "c330bacd-fe79-4742-acb8-596e703f6f85")
 		(at 100 72.5 180)
@@ -93554,7 +93554,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "c772e686-89d8-4da8-b687-8c10469c4301")
 		(at 59.499699 117.0894 180)
@@ -93716,7 +93716,7 @@
 			(uuid "71bc68cc-ffe1-404e-8be9-42949867b6f5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -93728,7 +93728,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0402"
+	(footprint "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 		(layer "B.Cu")
 		(uuid "cc86bb9b-2d90-4d95-995d-f7cc221f1d9b")
 		(at 104 122)
@@ -94107,7 +94107,7 @@
 			(uuid "5dce32e2-d916-4e9b-8cd4-2a54b72a2ce1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0402.step"
+		(model "${KIPRJMOD}/bakery/models/C_0402_2e861aedcf.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94119,7 +94119,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "cd5b5d94-2c9a-423c-bbd4-361c13f66a98")
 		(at 59.499699 80.5234 180)
@@ -94281,7 +94281,7 @@
 			(uuid "7ef1de77-f8a6-45fd-bcbb-e315af4f585b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94293,7 +94293,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "d3475a9d-db1f-4fb0-bbb7-64970dff9646")
 		(at 90.06 142.375 -90)
@@ -94695,7 +94695,7 @@
 			(uuid "46780050-6955-452d-85a9-29e48c2a85a4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -94707,7 +94707,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:D_SOD-123FL"
+	(footprint "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
 		(layer "B.Cu")
 		(uuid "d3cebc3b-d5d4-48cc-b2d5-e58deff9a3d8")
 		(at 98.061 111.921 180)
@@ -95145,7 +95145,7 @@
 			(uuid "65ce933f-1249-40f9-96d6-cf060cfc0106")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/D_SOD-123FL.step"
+		(model "${KIPRJMOD}/bakery/models/D_SOD-123FL_1fc530f1c2.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -95157,7 +95157,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "dd810271-fade-40ee-af73-65ed11a789b4")
 		(at 100.527306 107.826286 180)
@@ -95595,7 +95595,7 @@
 			(uuid "0730ec0e-3a59-4cc4-bc98-6755d19224b8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -95607,7 +95607,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "df0bb0e8-9b48-49df-b28d-256ee2038387")
 		(at 89.06 146.325 -90)
@@ -96009,7 +96009,7 @@
 			(uuid "82cc0e47-e827-4339-9afa-b2b25f3f1ca5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96021,7 +96021,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "dfbbaf5a-facc-4752-bb5e-d70ca1872fa9")
 		(at 104.06 146.325 -90)
@@ -96423,7 +96423,7 @@
 			(uuid "882ea3e8-5e92-4467-ad99-0c863f69a29e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96435,7 +96435,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "dff35e9b-1ebb-473b-b526-3a70161af698")
 		(at 119.06 146.325 -90)
@@ -96837,7 +96837,7 @@
 			(uuid "95a1c754-b212-4d33-a25c-9bc58aa925c8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -96849,7 +96849,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "e3f33c30-9c2b-468a-96a3-3787b73dd998")
 		(at 97.561 114.112)
@@ -97287,7 +97287,7 @@
 			(uuid "a2dabf67-9a25-475f-bc13-2838ab21df33")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97299,7 +97299,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "e42dbf5f-f2c9-4860-8929-3661b4dabb2e")
 		(at 102.52 142.375 -90)
@@ -97701,7 +97701,7 @@
 			(uuid "561e04cc-c87f-4092-af06-bf70020e78bc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -97713,7 +97713,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "e4966af0-5437-4257-b3fe-b934040c0167")
 		(at 85.532 116.244)
@@ -98151,7 +98151,7 @@
 			(uuid "ca73cf91-ea01-4575-a0ad-bd414896c898")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98163,7 +98163,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "e587aa91-82dd-4ab2-aeae-af64d746929a")
 		(at 112.498 107.889786 180)
@@ -98601,7 +98601,7 @@
 			(uuid "99d197dd-3d90-4e6b-9f67-8a9a35123128")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -98613,7 +98613,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "e75b540c-f069-4623-bc3a-6beb5f2d893b")
 		(at 66.44 146.325 -90)
@@ -99015,7 +99015,7 @@
 			(uuid "e53ced05-7cbc-4095-b84f-52bb986697c5")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99027,7 +99027,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "eac68048-1939-448f-93f5-bf46d7cbec4f")
 		(at 120.06 142.375 -90)
@@ -99429,7 +99429,7 @@
 			(uuid "0859776d-4e6b-45a0-b102-d54416007fec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99441,7 +99441,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:C_0805"
+	(footprint "micromouse:PCM_JLCPCB__C_0805_83e8e32b7b"
 		(layer "B.Cu")
 		(uuid "ecf4db8d-0471-4725-a305-7efca3023acb")
 		(at 97.561 116.144)
@@ -99879,7 +99879,7 @@
 			(uuid "5f1e74ae-9e1f-4668-a4e4-f4ded5d30f0d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/C_0805.step"
+		(model "${KIPRJMOD}/bakery/models/C_0805_0ef1040299.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -99891,7 +99891,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "ed023240-12fe-4f8d-b5d4-eb91a1308998")
 		(at 105.06 142.375 -90)
@@ -100293,7 +100293,7 @@
 			(uuid "6e324d23-7710-4639-8b1e-b4b325f15c6f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -100305,7 +100305,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "B.Cu")
 		(uuid "f0bea6b5-966f-4e20-b964-da0c2b530adb")
 		(at 110.794 119.566986 -90)
@@ -100748,7 +100748,7 @@
 			(uuid "7383b160-fc45-4b9d-83e3-af026a23cbe2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -100760,7 +100760,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "f73a1bf0-b1f3-4fb3-8fb5-48e0396b6810")
 		(at 93.9 146.325 -90)
@@ -101162,7 +101162,7 @@
 			(uuid "4b63356a-b78e-4760-89e3-41e9038c2736")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101174,7 +101174,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0402"
+	(footprint "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
 		(layer "B.Cu")
 		(uuid "fa7a3f8f-9387-4b31-9fde-c289b20191e5")
 		(at 74.06 146.325 -90)
@@ -101576,7 +101576,7 @@
 			(uuid "f8da8d23-ea0f-4992-b195-e57da53de6ab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0402.step"
+		(model "${KIPRJMOD}/bakery/models/R_0402_5c1e3d53f5.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101588,7 +101588,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "fcddf2d0-7a5b-47a8-9525-862411964c08")
 		(at 140.551101 126.3246)
@@ -101750,7 +101750,7 @@
 			(uuid "e601250c-46bd-4e42-ac4d-6d1d6112ea1a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101762,7 +101762,7 @@
 			)
 		)
 	)
-	(footprint "PCM_SparkFun-Fuse:1812"
+	(footprint "micromouse:PCM_SparkFun-Fuse__1812_fe1763fc4a"
 		(layer "B.Cu")
 		(uuid "feeb620f-7163-44ec-a190-b0328d4917a5")
 		(at 59.448899 73.6754 180)
@@ -101924,7 +101924,7 @@
 			(uuid "61f01976-0ce2-4a27-91b1-21ecc8b60260")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3RD_PARTY}/3dmodels/com_github_sparkfun_SparkFun-KiCad-Libraries/Fuse.3dshapes/Fuse_1812_4532Metric.step"
+		(model "${KIPRJMOD}/bakery/models/Fuse_1812_4532Metric_b904aaf99c.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -101936,7 +101936,7 @@
 			)
 		)
 	)
-	(footprint "PCM_JLCPCB:R_0603"
+	(footprint "micromouse:PCM_JLCPCB__R_0603_737c711aa2"
 		(layer "B.Cu")
 		(uuid "ff4d6b61-23ae-4334-8560-5ed68a66bc50")
 		(at 98.823306 119.503486 -90)
@@ -102379,7 +102379,7 @@
 			(uuid "0c5475e2-7922-4450-a59e-d65dc7475297")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_CDFER_JLCPCB-Kicad-Library/JLCPCB.3dshapes/R_0603.step"
+		(model "${KIPRJMOD}/bakery/models/R_0603_a703623a6a.step"
 			(offset
 				(xyz 0 0 0)
 			)

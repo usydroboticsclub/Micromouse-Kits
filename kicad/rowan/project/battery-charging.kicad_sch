@@ -1552,7 +1552,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs0500.pdf"
+			(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tvs0500_fee2823496.pdf"
 				(at -2.54 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1957,7 +1957,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/gpn/bq25692-q1"
+			(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/bq25692-q1_2064d49264.pdf"
 				(at 17.78 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6073,7 +6073,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/gpn/bq25692-q1"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/bq25692-q1_2064d49264.pdf"
 			(at 77.47 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -9889,7 +9889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tvs0500.pdf"
+		(property "Datasheet" "${KIPRJMOD}/bakery/datasheets/tvs0500_fee2823496.pdf"
 			(at 254 96.52 0)
 			(hide yes)
 			(show_name no)
