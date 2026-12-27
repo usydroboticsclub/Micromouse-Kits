@@ -6,11 +6,186 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-01")
-		(rev "1.0")
+		(date "2026-12-26")
+		(rev "1.3")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
+		(symbol "micromouse:JK-nSMD150-12"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "12V 1.5A/3A 0.6W"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2830250.pdf"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "-40℃~+85℃ 1.5A 1.8mm 1.8mm 12V 130mΩ 1s 3.5mm 3A 40A 40mΩ 600mW 1206 Resettable Fuses ROHS"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C2830250"
+				(at 0 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*polyfuse* *PTC* *fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "JK-nSMD150-12_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -0.762)
+					(end 2.54 0.762)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.524) (xy -1.524 -1.524) (xy 1.524 1.524) (xy 2.54 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "JK-nSMD150-12_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -37,7 +212,7 @@
 					)
 				)
 			)
-			(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x20_P2.54mm_Vertical_fce131117a"
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x20_P2.54mm_Vertical"
 				(at 2.54 33.02 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +256,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "PinSocket_1x20_P2.54mm*"
+			(property "ki_fp_filters" "*PinSocket_1x20_P2.54mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1669,14 +1844,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "micromouse:PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc"
+		(symbol "micromouse:PCM_SL_Pin_Headers__PINHD_1x3_Female_729670fc3b"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 7.62 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1685,8 +1860,8 @@
 					)
 				)
 			)
-			(property "Value" "PINHD_1x2_Female"
-				(at 0 5.08 0)
+			(property "Value" "PINHD_1x3_Female"
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1695,8 +1870,8 @@
 					)
 				)
 			)
-			(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x02_P2.54mm_Vertical_eb8f3bb385"
-				(at 2.54 10.16 0)
+			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+				(at 2.54 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1707,7 +1882,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 7.62 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1717,7 +1892,7 @@
 					)
 				)
 			)
-			(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -2"
+			(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -3"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1739,7 +1914,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "PinSocket_1x02_P2.54mm*"
+			(property "ki_fp_filters" "*PinSocket_1x03_P2.54mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1750,10 +1925,10 @@
 					)
 				)
 			)
-			(symbol "PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc_0_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x3_Female_729670fc3b_0_1"
 				(rectangle
-					(start -1.27 2.54)
-					(end 1.905 -2.54)
+					(start -1.27 3.81)
+					(end 1.905 -3.81)
 					(stroke
 						(width 0)
 						(type default)
@@ -1764,7 +1939,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 1.27) (xy -0.508 1.27)
+						(xy -1.27 2.54) (xy -0.508 2.54)
 					)
 					(stroke
 						(width 0.25)
@@ -1776,7 +1951,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 -1.27) (xy -0.508 -1.27)
+						(xy -1.27 0) (xy -0.508 0)
 					)
 					(stroke
 						(width 0.25)
@@ -1788,7 +1963,19 @@
 				)
 				(polyline
 					(pts
-						(xy 0 1.778) (xy 1.016 1.778)
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 3.048) (xy 1.016 3.048)
 					)
 					(stroke
 						(width 0.25)
@@ -1799,9 +1986,9 @@
 					)
 				)
 				(arc
-					(start -0.508 1.27)
-					(mid -0.3592 1.6292)
-					(end 0 1.778)
+					(start -0.508 2.54)
+					(mid -0.3592 2.8992)
+					(end 0 3.048)
 					(stroke
 						(width 0.25)
 						(type default)
@@ -1811,9 +1998,9 @@
 					)
 				)
 				(arc
-					(start 0 0.762)
-					(mid -0.3592 0.9108)
-					(end -0.508 1.27)
+					(start 0 2.032)
+					(mid -0.3592 2.1808)
+					(end -0.508 2.54)
 					(stroke
 						(width 0.25)
 						(type default)
@@ -1824,7 +2011,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 0.762) (xy 1.016 0.762)
+						(xy 0 2.032) (xy 1.016 2.032)
 					)
 					(stroke
 						(width 0.25)
@@ -1836,7 +2023,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -0.762) (xy 1.016 -0.762)
+						(xy 0 0.508) (xy 1.016 0.508)
 					)
 					(stroke
 						(width 0.25)
@@ -1847,9 +2034,9 @@
 					)
 				)
 				(arc
-					(start -0.508 -1.27)
-					(mid -0.3592 -0.9108)
-					(end 0 -0.762)
+					(start -0.508 0)
+					(mid -0.3592 0.3592)
+					(end 0 0.508)
 					(stroke
 						(width 0.25)
 						(type default)
@@ -1859,9 +2046,9 @@
 					)
 				)
 				(arc
-					(start 0 -1.778)
-					(mid -0.3592 -1.6292)
-					(end -0.508 -1.27)
+					(start 0 -0.508)
+					(mid -0.3592 -0.3592)
+					(end -0.508 0)
 					(stroke
 						(width 0.25)
 						(type default)
@@ -1872,7 +2059,55 @@
 				)
 				(polyline
 					(pts
-						(xy 0 -1.778) (xy 1.016 -1.778)
+						(xy 0 -0.508) (xy 1.016 -0.508)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 1.016 -2.032)
+					)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -0.508 -2.54)
+					(mid -0.3592 -2.1808)
+					(end 0 -2.032)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.3592 -2.8992)
+					(end -0.508 -2.54)
+					(stroke
+						(width 0.25)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.048) (xy 1.016 -3.048)
 					)
 					(stroke
 						(width 0.25)
@@ -1883,9 +2118,9 @@
 					)
 				)
 			)
-			(symbol "PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc_1_1"
+			(symbol "PCM_SL_Pin_Headers__PINHD_1x3_Female_729670fc3b_1_1"
 				(pin passive line
-					(at -3.81 1.27 0)
+					(at -3.81 2.54 0)
 					(length 2.54)
 					(name ""
 						(effects
@@ -1902,184 +2137,9 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -3.81 -1.27 0)
-					(length 2.54)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "micromouse:JK-nSMD150-12"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "12V 1.5A/3A 0.6W"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "micromouse:Fuse__Fuse_1206_3216Metric_993f868b53"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/C2830250.pdf"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "-40℃~+85℃ 1.5A 1.8mm 1.8mm 12V 130mΩ 1s 3.5mm 3A 40A 40mΩ 600mW 1206 Resettable Fuses ROHS"
-				(at 0 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C2830250"
-				(at 0 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "resettable fuse PTC PPTC polyfuse polyswitch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*polyfuse* *PTC* *fuse*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "JK-nSMD150-12_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.54 -0.762)
-					(end 2.54 0.762)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -1.524) (xy -1.524 -1.524) (xy 1.524 1.524) (xy 2.54 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "JK-nSMD150-12_1_1"
 				(pin passive line
 					(at -3.81 0 0)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
+					(length 2.54)
 					(name ""
 						(effects
 							(font
@@ -2088,6 +2148,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -2.54 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4796,6 +4874,16 @@
 		)
 		(uuid "d18ccce4-9671-464a-9e6a-3b58a8fd37ff")
 	)
+	(label "PWR.GND"
+		(at 121.92 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e0881bfb-ebb2-44fa-84bc-7b86cac8d7c9")
+	)
 	(label "ADC-0"
 		(at 76.2 64.77 0)
 		(effects
@@ -5303,99 +5391,6 @@
 		)
 	)
 	(symbol
-		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x2_Female_15eab753bc")
-		(at 125.73 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "174fdfdd-0cdc-45e8-98f1-23b32a9483e6")
-		(property "Reference" "J-CON-UART-0"
-			(at 128.27 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PINHD_1x2_Female"
-			(at 128.27 62.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x02_P2.54mm_Vertical_eb8f3bb385"
-			(at 128.27 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 125.73 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -2"
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Label" "UART-0"
-			(at 125.73 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64bba8c2-bede-40c6-a746-1488f1527729")
-		)
-		(pin "2"
-			(uuid "d88aa769-6cb4-46cb-9218-189e6dee5c76")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/d07de62b-a8f7-4b10-8606-e31656e27096"
-					(reference "J-CON-UART-0")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x20_Female_7a067e6efb")
 		(at 158.75 87.63 0)
 		(mirror y)
@@ -5774,6 +5769,101 @@
 			(project "micromouse"
 				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/d07de62b-a8f7-4b10-8606-e31656e27096"
 					(reference "J-CON-PWR-1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "micromouse:PCM_SL_Pin_Headers__PINHD_1x3_Female_729670fc3b")
+		(at 125.73 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a4379a92-ac3d-4a38-9cca-fb0698b72237")
+		(property "Reference" "J-CON-UART-0"
+			(at 128.27 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PINHD_1x3_Female"
+			(at 128.27 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "micromouse:Connector_PinSocket_2.54mm__PinSocket_1x03_P2.54mm_Vertical_8306877c22"
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -3"
+			(at 125.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Label" "UART-0"
+			(at 125.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "192b23c1-ba9e-4d71-9e39-8e0c71a83e79")
+		)
+		(pin "2"
+			(uuid "919b4578-e343-4acd-a2b4-374eb45dfece")
+		)
+		(pin "1"
+			(uuid "182f77e5-914f-420a-b4d7-123fec1c2fdb")
+		)
+		(instances
+			(project "micromouse"
+				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/d07de62b-a8f7-4b10-8606-e31656e27096"
+					(reference "J-CON-UART-0")
 					(unit 1)
 				)
 			)

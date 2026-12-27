@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-01")
-		(rev "1.0")
+		(date "2026-12-26")
+		(rev "1.3")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -20,7 +20,7 @@
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
@@ -168,7 +168,7 @@
 					)
 				)
 			)
-			(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
+			(property "Footprint" "PCM_4ms_SolderJumper:NetTie-2_SMD_Pad0.16mm_6mil"
 				(at -0.635 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -316,7 +316,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "micromouse:PCM_Espressif__ESP32-DevKitM-1_b815cb33c0"
+			(property "Footprint" "PCM_Espressif:ESP32-DevKitM-1"
 				(at 0 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1035,7 +1035,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "micromouse:PCM_JLCPCB__D_SOD-123FL_ff4f355119"
+			(property "Footprint" "PCM_JLCPCB:D_SOD-123FL"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1233,7 +1233,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "D_*"
+			(property "ki_fp_filters" "*D_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1343,7 +1343,7 @@
 					)
 				)
 			)
-			(property "Footprint" "micromouse:PCM_JLCPCB__R_0402_50b788cd01"
+			(property "Footprint" "PCM_JLCPCB:R_0402"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1563,7 +1563,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "R_*"
+			(property "ki_fp_filters" "R_* *R*_0402*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4382,7 +4382,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0b754455-c851-45f3-a6ce-cb1c467137e3")
 		(property "Reference" "TP-MCU-PWR-0"
@@ -4469,9 +4469,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "14443e9f-4185-4ede-8908-76f6d03ae4dc")
 		(property "Reference" "U-MCU-1"
@@ -5699,7 +5699,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "83a340c7-219b-43f3-b2d4-a1571e851072")
 		(property "Reference" "NT-MCU-PULL-0"
@@ -6618,7 +6618,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d23f1011-ce8d-48a1-b4af-1ac67a5bbe89")
 		(property "Reference" "TP-MCU-PWR-1"
