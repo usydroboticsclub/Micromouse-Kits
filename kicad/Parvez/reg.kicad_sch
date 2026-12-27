@@ -1786,6 +1786,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 80.01) (xy 93.98 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab67109-2700-47e6-a1ec-48bf51b33ec2")
+	)
+	(wire
+		(pts
 			(xy 172.72 86.36) (xy 176.53 86.36)
 		)
 		(stroke
@@ -1846,16 +1856,6 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 86.36) (xy 93.98 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a127a72-8b3f-4256-9c3f-97e511c43e19")
-	)
-	(wire
-		(pts
 			(xy 134.62 96.52) (xy 134.62 93.98)
 		)
 		(stroke
@@ -1893,16 +1893,6 @@
 			(type default)
 		)
 		(uuid "a0a1e046-f410-4b7d-8e67-df51fa9bb1fa")
-	)
-	(wire
-		(pts
-			(xy 91.44 80.01) (xy 93.98 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a578c224-59d0-4cd4-978b-8b69e3382d28")
 	)
 	(wire
 		(pts
@@ -1963,6 +1953,16 @@
 			(type default)
 		)
 		(uuid "e78a6927-567c-482a-bd41-a48b7784a2cf")
+	)
+	(wire
+		(pts
+			(xy 91.44 86.36) (xy 93.98 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca15711-9609-4a3f-b620-16f1f8f1169c")
 	)
 	(wire
 		(pts
@@ -2081,8 +2081,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 86.36 80.01 0)
-		(mirror y)
+		(at 86.36 82.55 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2090,10 +2089,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0bc63781-3bb7-4251-8bf0-ed642f181cad")
 		(property "Reference" "J1"
-			(at 85.09 80.0099 0)
+			(at 85.09 82.5501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2104,7 +2102,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 85.09 82.5499 0)
+			(at 85.09 80.0101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2115,7 +2113,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
-			(at 86.36 80.01 0)
+			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2126,7 +2124,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 80.01 0)
+			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2137,7 +2135,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 86.36 80.01 0)
+			(at 86.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3025,8 +3023,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Socket")
-		(at 86.36 86.36 0)
-		(mirror y)
+		(at 86.36 88.9 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3034,10 +3031,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9fe561a4-3343-460a-84ed-58a187f5d0ab")
 		(property "Reference" "J2"
-			(at 85.09 86.3599 0)
+			(at 85.09 88.9001 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3048,7 +3044,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Socket"
-			(at 85.09 88.8999 0)
+			(at 85.09 86.3601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3059,7 +3055,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
-			(at 86.36 86.36 0)
+			(at 86.36 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3070,7 +3066,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 86.36 0)
+			(at 86.36 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3081,7 +3077,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 86.36 86.36 0)
+			(at 86.36 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

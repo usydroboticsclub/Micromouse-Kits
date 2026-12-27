@@ -427,7 +427,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 86.36) (xy 227.33 86.36)
+			(xy 229.87 86.36) (xy 224.79 86.36)
 		)
 		(stroke
 			(width 0)
@@ -447,7 +447,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 93.98) (xy 229.87 93.98)
+			(xy 224.79 93.98) (xy 227.33 93.98)
 		)
 		(stroke
 			(width 0)
@@ -467,7 +467,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 93.98) (xy 229.87 95.25)
+			(xy 227.33 93.98) (xy 227.33 95.25)
 		)
 		(stroke
 			(width 0)
@@ -497,7 +497,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 83.82) (xy 227.33 83.82)
+			(xy 229.87 83.82) (xy 224.79 83.82)
 		)
 		(stroke
 			(width 0)
@@ -527,7 +527,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 88.9) (xy 227.33 88.9)
+			(xy 229.87 88.9) (xy 224.79 88.9)
 		)
 		(stroke
 			(width 0)
@@ -587,7 +587,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 78.74) (xy 227.33 78.74)
+			(xy 229.87 78.74) (xy 224.79 78.74)
 		)
 		(stroke
 			(width 0)
@@ -617,7 +617,7 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 81.28) (xy 232.41 81.28)
+			(xy 224.79 81.28) (xy 229.87 81.28)
 		)
 		(stroke
 			(width 0)
@@ -627,7 +627,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 91.44) (xy 227.33 91.44)
+			(xy 229.87 91.44) (xy 224.79 91.44)
 		)
 		(stroke
 			(width 0)
@@ -756,7 +756,7 @@
 		(uuid "f75bbcec-5dfc-4b5e-b433-cf8e76d8ab68")
 	)
 	(label "2S_B"
-		(at 232.41 78.74 0)
+		(at 229.87 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -766,7 +766,7 @@
 		(uuid "1905097c-c368-4620-a672-1c7cd1d56cfe")
 	)
 	(label "SCL_TP"
-		(at 232.41 88.9 0)
+		(at 229.87 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -816,7 +816,7 @@
 		(uuid "554cf75d-c834-40ee-a235-e751b0af82b8")
 	)
 	(label "SDA_TP"
-		(at 232.41 91.44 0)
+		(at 229.87 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -836,7 +836,7 @@
 		(uuid "6c991dc7-f8d6-492d-8bec-693859f7fece")
 	)
 	(label "5V"
-		(at 232.41 86.36 0)
+		(at 229.87 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -856,7 +856,7 @@
 		(uuid "7704bce5-2709-4606-8e1f-0d8211b02d47")
 	)
 	(label "VMOT"
-		(at 232.41 83.82 0)
+		(at 229.87 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -866,7 +866,7 @@
 		(uuid "7805948a-b69d-40a1-aa82-066c07f958f1")
 	)
 	(label "1S_B"
-		(at 232.41 81.28 0)
+		(at 229.87 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -887,7 +887,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 93.98 90)
+		(at 224.79 93.98 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -896,8 +896,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "12afa22f-0118-4b14-af13-462290cbdc5e")
-		(property "Reference" "TP7"
-			(at 210.566 93.98 90)
+		(property "Reference" "GND"
+			(at 217.424 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -907,7 +907,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 93.98 90)
+			(at 214.63 93.98 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -917,7 +918,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 88.9 0)
+			(at 224.79 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -928,7 +929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 88.9 0)
+			(at 224.79 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -939,7 +940,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 93.98 0)
+			(at 224.79 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -955,7 +956,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP7")
+					(reference "GND")
 					(unit 1)
 				)
 			)
@@ -963,7 +964,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 88.9 90)
+		(at 224.79 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -972,8 +973,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "277643d0-e719-4f2c-89ec-ff8163b587d7")
-		(property "Reference" "TP5"
-			(at 210.566 88.9 90)
+		(property "Reference" "SCL"
+			(at 217.424 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -983,7 +984,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 88.9 90)
+			(at 214.63 88.9 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -993,7 +995,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 83.82 0)
+			(at 224.79 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1004,7 +1006,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 83.82 0)
+			(at 224.79 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1015,7 +1017,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 88.9 0)
+			(at 224.79 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1031,7 +1033,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP5")
+					(reference "SCL")
 					(unit 1)
 				)
 			)
@@ -1039,7 +1041,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 81.28 90)
+		(at 224.79 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1048,8 +1050,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "74eeee45-d62a-4eea-b862-e46a7b0c5caa")
-		(property "Reference" "TP2"
-			(at 210.566 81.28 90)
+		(property "Reference" "1S_B"
+			(at 217.424 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1059,7 +1061,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 81.28 90)
+			(at 214.63 81.28 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1069,7 +1072,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 76.2 0)
+			(at 224.79 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1080,7 +1083,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 76.2 0)
+			(at 224.79 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1091,7 +1094,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 81.28 0)
+			(at 224.79 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,7 +1110,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP2")
+					(reference "1S_B")
 					(unit 1)
 				)
 			)
@@ -1115,7 +1118,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 78.74 90)
+		(at 224.79 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1124,8 +1127,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8225c795-7334-4581-b4bd-f46af4ae622e")
-		(property "Reference" "TP1"
-			(at 210.566 78.74 90)
+		(property "Reference" "2S_B"
+			(at 217.424 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1135,7 +1138,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 78.74 90)
+			(at 214.63 78.74 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1145,7 +1149,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 73.66 0)
+			(at 224.79 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1156,7 +1160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 73.66 0)
+			(at 224.79 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1167,7 +1171,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 78.74 0)
+			(at 224.79 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1183,7 +1187,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP1")
+					(reference "2S_B")
 					(unit 1)
 				)
 			)
@@ -1191,7 +1195,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 83.82 90)
+		(at 224.79 83.82 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1200,8 +1204,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91fd6646-de58-4026-ba27-56b14364fbf2")
-		(property "Reference" "TP3"
-			(at 210.566 83.82 90)
+		(property "Reference" "VMOT"
+			(at 217.424 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1211,7 +1215,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 83.82 90)
+			(at 214.63 83.82 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1221,7 +1226,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 78.74 0)
+			(at 224.79 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1232,7 +1237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 78.74 0)
+			(at 224.79 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1243,7 +1248,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 83.82 0)
+			(at 224.79 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1259,7 +1264,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP3")
+					(reference "VMOT")
 					(unit 1)
 				)
 			)
@@ -1267,7 +1272,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 229.87 95.25 0)
+		(at 227.33 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1278,7 +1283,7 @@
 		(fields_autoplaced yes)
 		(uuid "94eef7ae-f7d1-4ced-880a-db256dee083a")
 		(property "Reference" "#PWR01"
-			(at 229.87 101.6 0)
+			(at 227.33 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1289,7 +1294,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 100.33 0)
+			(at 227.33 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1299,7 +1304,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 95.25 0)
+			(at 227.33 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1310,7 +1315,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 95.25 0)
+			(at 227.33 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1321,7 +1326,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 95.25 0)
+			(at 227.33 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1345,7 +1350,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 91.44 90)
+		(at 224.79 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1354,8 +1359,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a19bb657-9e44-4a6e-9287-867a1f943c72")
-		(property "Reference" "TP6"
-			(at 210.566 91.44 90)
+		(property "Reference" "SDA"
+			(at 217.424 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1365,7 +1370,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 91.44 90)
+			(at 214.63 91.44 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1375,7 +1381,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 86.36 0)
+			(at 224.79 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1386,7 +1392,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 86.36 0)
+			(at 224.79 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1397,7 +1403,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 91.44 0)
+			(at 224.79 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1413,7 +1419,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP6")
+					(reference "SDA")
 					(unit 1)
 				)
 			)
@@ -1421,7 +1427,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 227.33 86.36 90)
+		(at 224.79 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1430,8 +1436,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a90a466c-92c2-4a12-8d53-d8e2203ce789")
-		(property "Reference" "TP4"
-			(at 210.566 86.36 90)
+		(property "Reference" "5V"
+			(at 217.424 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1441,7 +1447,8 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 217.17 86.36 90)
+			(at 214.63 86.36 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1451,7 +1458,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 227.33 81.28 0)
+			(at 224.79 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1462,7 +1469,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 227.33 81.28 0)
+			(at 224.79 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1473,7 +1480,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 227.33 86.36 0)
+			(at 224.79 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1489,7 +1496,7 @@
 		(instances
 			(project "Starter_Kit"
 				(path "/a74b38fa-1807-4f98-9fe7-6577049223cc"
-					(reference "TP4")
+					(reference "5V")
 					(unit 1)
 				)
 			)
