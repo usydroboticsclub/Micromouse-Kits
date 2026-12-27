@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Carrier_Boards_Sym")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Carrier_Boards_Sym.kicad_sym")(options "")(descr "IMU and motor driver carriers"))
+	(lib (name "Dev_Boards")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/Dev_Boards.kicad_sym")(options "")(descr "ESP32 development board"))
+	(lib (name "LDO_External")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/LDO_External.kicad_sym")(options "")(descr "Adjustable voltage regulator"))
+	(lib (name "MoreSwitches")(type "KiCad")(uri "${KIPRJMOD}/../Libraries/MoreSwitches.kicad_sym")(options "")(descr "Starter kit slide switch"))
+)

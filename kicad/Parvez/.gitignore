@@ -4,9 +4,15 @@
 *.bak
 *.kicad_sch-bak
 *.kicad_pcb-bak
-/.history/
-/Starter_Kit-backups/
+*.kicad_sch_old
+fp-info-cache
+_autosave-*
+.history/
+*-backups/
 
 # Local JLCPCB plugin state
-/jlcpcb/project.db
-/jlcpcb/project.db-*
+project.db
+project.db-*
+
+# Project symbol table, allowed through the repository-wide whitelist
+!/Design/sym-lib-table
