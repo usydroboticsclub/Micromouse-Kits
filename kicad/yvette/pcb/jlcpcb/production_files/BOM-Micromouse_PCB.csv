@@ -1,0 +1,46 @@
+Comment,Designator,Footprint,LCSC,Quantity
+100uF,C5,CP_Radial_D8.0mm_P3.50mm,C2749,1
+1N5822,"D1,D2",D_DO-201AD_P15.24mm_Horizontal,C2476,2
+220uF1,C6,CP_Radial_D8.0mm_P3.50mm,C440836,1
+33uH inductor,L1,L_Radial_D10.0mm_P5.00mm_Fastron_07P,C72622,1
+3V3_RAIL,J10,PinSocket_1x08_P2.54mm_Vertical,C27438,1
+4.7k,"R1,R2",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C57204,2
+5V,J7,PinSocket_1x08_P2.54mm_Vertical,C27438,1
+680uF C_Polarized,C1,CP_Radial_D8.0mm_P3.50mm,C88805,1
+ADC_1,J23,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+ADC_2,J24,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+ADC_3,J25,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+ADC_4,J26,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+ADC_5,J27,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+AMS1117-3.3,U2,SOT-223-3_TabPin2,C6186,1
+Conn_01x02,J1,JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical,C160262,1
+Conn_01x03,J3,PinSocket_1x03_P2.54mm_Vertical,C146243,1
+Conn_01x04,"J5,J6",PinSocket_1x04_P2.54mm_Vertical,C2718488,2
+DRV8833PW,U3,TSSOP-16_4.4x5mm_P0.65mm,C50506,1
+GND_RAIL_1,J8,PinSocket_1x08_P2.54mm_Vertical,C27438,1
+GND_RAIL_2,J9,PinSocket_1x08_P2.54mm_Vertical,C27438,1
+I2C_1,J11,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+I2C_2,J12,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+I2C_3,J13,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+I2C_4,J14,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+I2C_5,J15,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+LM2596S-5,U1,TO-263-5_TabPin3,C194349,1
+MOTOR_LEFT,J2,PinSocket_1x02_P2.54mm_Vertical,C49661,1
+MOTOR_RIGHT,J4,PinSocket_1x02_P2.54mm_Vertical,C49661,1
+Polyfuse,"F1,F2",Fuse_Bourns_MF-RHT200,C21019,2
+SPI_1,J18,PinSocket_1x06_P2.54mm_Vertical,C40877,1
+SPI_2,J19,PinSocket_1x06_P2.54mm_Vertical,C40877,1
+SPI_3,J20,PinSocket_1x06_P2.54mm_Vertical,C40877,1
+SPI_4,J21,PinSocket_1x06_P2.54mm_Vertical,C40877,1
+SPI_5,J22,PinSocket_1x06_P2.54mm_Vertical,C40877,1
+UART_1,J16,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+UART_2,J17,PinSocket_1x04_P2.54mm_Vertical,C2718488,1
+2.2uF,C2,C_Disc_D5.0mm_W2.5mm_P2.50mm,,1
+10uF capacitor,C3,C_Disc_D5.0mm_W2.5mm_P2.50mm,,1
+0.01uF,C4,C_Disc_D5.0mm_W2.5mm_P2.50mm,,1
+SW_SPDT,SW1,SW_Slide-03_Wuerth-WS-SLTV_10x2.5x6.4_P2.54mm,,1
+TestPoint VBAT,TP1,TestPoint_Pad_D2.0mm,,1
+TestPoint 5V,TP2,TestPoint_Pad_D2.0mm,,1
+TestPoint 3V3,TP3,TestPoint_Pad_D2.0mm,,1
+TestPoint GND,TP4,TestPoint_Pad_D2.0mm,,1
+ESP32-DEVKITM-1,U4,MODULE_ESP32-DEVKITM-1,,1
