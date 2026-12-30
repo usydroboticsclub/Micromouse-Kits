@@ -7,7 +7,7 @@
 	(title_block
 		(title "Micro Mouse")
 		(date "2026-12-30")
-		(rev "1.6")
+		(rev "1.7")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols

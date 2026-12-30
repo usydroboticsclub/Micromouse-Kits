@@ -7,7 +7,7 @@
 	(title_block
 		(title "Micro Mouse")
 		(date "2026-12-30")
-		(rev "1.6")
+		(rev "1.7")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -6965,10 +6965,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25503124"
-		  (at 185.42 86.36 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x20_Female"
 			(at 185.42 90.17 90)
 			(show_name no)
@@ -7004,6 +7000,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count - 20"
 			(at 189.23 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25503124"
+			(at 185.42 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7116,10 +7123,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25503124"
-		  (at 154.94 86.36 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x20_Female"
 			(at 154.94 90.17 90)
 			(show_name no)
@@ -7155,6 +7158,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count - 20"
 			(at 158.75 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25503124"
+			(at 154.94 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7593,10 +7607,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25503124"
-		  (at 165.1 86.36 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x20_Female"
 			(at 165.1 90.17 90)
 			(show_name no)
@@ -7632,6 +7642,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count - 20"
 			(at 168.91 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25503124"
+			(at 165.1 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,10 +7765,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C22373889"
-		  (at 128.27 63.5 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x3_Female"
 			(at 128.27 60.96 0)
 			(show_name no)
@@ -7783,6 +7800,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -3"
 			(at 125.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22373889"
+			(at 128.27 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7843,10 +7871,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C161747"
-		  (at 121.92 128.524 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "ADS7830"
 			(at 133.858 128.524 0)
 			(show_name no)
@@ -7883,6 +7907,17 @@
 		)
 		(property "Description" "Single-supply, 8bit, 8 ch, SAR, 70kHz SR, 2.7 - 5 VDD, I2C, TSSOP-16"
 			(at 132.08 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C161747"
+			(at 121.92 128.524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8062,10 +8097,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C22373889"
-		  (at 128.27 85.09 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x3_Female"
 			(at 128.27 82.55 0)
 			(show_name no)
@@ -8101,6 +8132,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count -3"
 			(at 125.73 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22373889"
+			(at 128.27 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8252,10 +8294,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C25503124"
-		  (at 175.26 86.36 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "PINHD_1x20_Female"
 			(at 175.26 90.17 90)
 			(show_name no)
@@ -8291,6 +8329,17 @@
 		)
 		(property "Description" "Pin Header female with pin space 2.54mm. Pin Count - 20"
 			(at 179.07 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25503124"
+			(at 175.26 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

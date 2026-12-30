@@ -7,7 +7,7 @@
 	(title_block
 		(title "Micro Mouse")
 		(date "2026-12-30")
-		(rev "1.6")
+		(rev "1.7")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -2970,10 +2970,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C22373931"
-		  (at 74.93 30.48 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "Conn_02x05_Counter_Clockwise"
 			(at 74.93 30.48 0)
 			(hide yes)
@@ -3009,6 +3005,17 @@
 		)
 		(property "Description" "Generic connector, double row, 02x05, counter clockwise pin numbering scheme (similar to DIP package numbering), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 73.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22373931"
+			(at 74.93 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4503,10 +4510,6 @@
 				(justify left)
 			)
 		)
-		(property "LCSC" "C39159"
-		  (at 44.3563 87.63 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "DRV8837"
 			(at 44.3563 90.17 0)
 			(show_name no)
@@ -4542,6 +4545,17 @@
 		)
 		(property "Description" "H-Bridge driver, 1.8A, Low Voltage, PWM input, WSON-8"
 			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C39159"
+			(at 44.3563 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

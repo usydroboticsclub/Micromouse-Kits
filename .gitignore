@@ -30,6 +30,7 @@
 !*.step
 !*.stp
 !*.stl
+!*.glb
 
 # exclude local files
 *.kicad_prl

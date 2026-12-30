@@ -7,7 +7,7 @@
 	(title_block
 		(title "Micro Mouse")
 		(date "2026-12-30")
-		(rev "1.6")
+		(rev "1.7")
 		(company "University of Sydney Robotics Club")
 		(comment 1 "Author: Rowan Radosav-McRae")
 	)
@@ -9119,10 +9119,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C318999"
-		  (at 39.37 49.53 90)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "SW_Slide_DPDT"
 			(at 27.94 49.53 0)
 			(hide yes)
@@ -9158,6 +9154,17 @@
 		)
 		(property "Description" "Slide Switch, dual pole double throw"
 			(at 58.42 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318999"
+			(at 39.37 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

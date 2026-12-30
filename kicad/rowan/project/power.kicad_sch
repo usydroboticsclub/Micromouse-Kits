@@ -7,7 +7,7 @@
 	(title_block
 		(title "Micro Mouse")
 		(date "2026-12-30")
-		(rev "1.6")
+		(rev "1.7")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -9258,10 +9258,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C19191267"
-		  (at 72.39 85.09 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "TPS564252DRLR"
 			(at 72.39 88.9 0)
 			(show_name no)
@@ -9298,6 +9294,17 @@
 		)
 		(property "Description" ""
 			(at 52.07 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19191267"
+			(at 72.39 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10607,10 +10614,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C19191267"
-		  (at 71.12 52.07 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "TPS564252DRLR"
 			(at 71.12 55.88 0)
 			(show_name no)
@@ -10647,6 +10650,17 @@
 		)
 		(property "Description" ""
 			(at 50.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19191267"
+			(at 71.12 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13078,10 +13092,6 @@
 				)
 			)
 		)
-		(property "LCSC" "C19191267"
-		  (at 71.12 19.05 0)
-		  (effects (font (size 1.27 1.27)) (hide yes))
-		)
 		(property "Value" "TPS564252DRLR"
 			(at 71.12 22.86 0)
 			(show_name no)
@@ -13118,6 +13128,17 @@
 		)
 		(property "Description" ""
 			(at 50.8 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19191267"
+			(at 71.12 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
