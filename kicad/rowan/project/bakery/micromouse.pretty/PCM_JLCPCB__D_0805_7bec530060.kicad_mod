@@ -1,4 +1,4 @@
-(footprint "D_0805"
+(footprint "PCM_JLCPCB__D_0805_7bec530060"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -9,7 +9,7 @@
 		(at 0 -1.65 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "6c51c251-b6d4-4ab3-9ab3-988af4a34813")
+		(uuid "75b99731-b338-45aa-bcc9-afbbdf7f9f14")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 	(property "Value" "LED_0805_2012Metric"
 		(at 0 1.65 0)
 		(layer "F.Fab")
-		(uuid "79678db6-8683-4960-92f6-09a935875cf9")
+		(uuid "c45044b6-9643-4707-b0f4-089b9b8db117")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "49b6259c-4368-4a9f-8bba-700c093b9bf8")
+		(uuid "f3ab5641-6240-4c83-8a48-7f6a3eb4739d")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7ada260a-9819-417e-bfc6-3da1fd5198ca")
+		(uuid "bee43d4d-a3a3-409a-9250-f593c2ea3616")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -65,7 +65,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "b28a0564-d4a7-424a-97fd-1367be76c81b")
+		(uuid "38dbfa52-f877-4151-a792-ccc7d2aa789c")
 	)
 	(fp_line
 		(start -1.68 0.95)
@@ -75,7 +75,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "f0fa1430-c7d5-47e8-b152-dc1b8b6895ef")
+		(uuid "afa4c649-4293-4028-ac37-214b9528be39")
 	)
 	(fp_line
 		(start 1.68 -0.95)
@@ -85,7 +85,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "977678fb-8476-4133-a3c8-cb96e84e1511")
+		(uuid "777274b9-94ef-4931-9586-0662b446c81b")
 	)
 	(fp_line
 		(start 1.68 0.95)
@@ -95,7 +95,7 @@
 			(type solid)
 		)
 		(layer "F.CrtYd")
-		(uuid "7a6e9dbc-fa86-4cb3-a994-7b71ef1b3040")
+		(uuid "f1126bb9-4bc8-43d6-8e58-8cc620885cc9")
 	)
 	(fp_line
 		(start -1 -0.3)
@@ -105,7 +105,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "1aa82681-eb4b-4a77-940b-6de889b3d181")
+		(uuid "fd0ddfde-cd79-4cf0-ae05-dbaf3b87a70c")
 	)
 	(fp_line
 		(start -1 0.6)
@@ -115,7 +115,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "3914f644-e522-496e-82e1-db50901b8487")
+		(uuid "2c460b22-68da-4254-b8fc-129dbc6bf25b")
 	)
 	(fp_line
 		(start -0.7 -0.6)
@@ -125,7 +125,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "234a17e3-00da-40a5-9ef0-2019b1e10b24")
+		(uuid "2b862c7f-8119-4fcf-8726-9551c11d7ee3")
 	)
 	(fp_line
 		(start 1 -0.6)
@@ -135,7 +135,7 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "74ae75c1-8026-4a27-922b-84773415e25e")
+		(uuid "aa787ec8-1b66-44e1-961c-1307d5c7a548")
 	)
 	(fp_line
 		(start 1 0.6)
@@ -145,12 +145,12 @@
 			(type solid)
 		)
 		(layer "F.Fab")
-		(uuid "fff57979-bccf-4fd5-8433-6a3bc1bda7b3")
+		(uuid "97474498-97fb-45ee-81fa-13f57a35a24b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "e42318c0-8fb6-4971-becd-c40fcb782559")
+		(uuid "002d5b9c-6e42-4740-a06d-5a574ce8f9fa")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -163,17 +163,17 @@
 		(size 0.97 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "acf4db55-aab3-4bb7-958d-624060fb9f2f")
+		(uuid "9ebc0e3f-ae0f-446a-a81b-b704ffb34ebe")
 	)
 	(pad "2" smd roundrect
 		(at 0.94 0)
 		(size 0.97 1.4)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
-		(uuid "b0643160-25af-432b-8fd7-4920808174f6")
+		(uuid "486afd7e-d8c7-4124-8013-522bd854e696")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/bakery/models/D_0805_6488c0a26f.step"
+	(model "${KIPRJMOD}/bakery/models/D_0805_735088b598.step"
 		(offset
 			(xyz 0 0 0)
 		)

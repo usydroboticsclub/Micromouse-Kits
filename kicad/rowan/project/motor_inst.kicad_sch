@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-26")
-		(rev "1.3")
+		(date "2026-12-30")
+		(rev "1.6")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -1013,207 +1013,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "micromouse:Motor__Motor_DC_b37c3acf34"
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "M"
-				(at 2.54 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "Motor_DC"
-				(at 2.54 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "DC Motor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "DC Motor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "PinHeader*P2.54mm* TerminalBlock*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Motor__Motor_DC_b37c3acf34_0_0"
-				(polyline
-					(pts
-						(xy -1.27 -3.302) (xy -1.27 0.508) (xy 0 -2.032) (xy 1.27 0.508) (xy 1.27 -3.302)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Motor__Motor_DC_b37c3acf34_0_1"
-				(polyline
-					(pts
-						(xy 0 2.032) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.7272) (xy 0 2.0828)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -1.524)
-					(radius 3.2512)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -4.7752) (xy 0 -5.1816)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -7.62) (xy 0 -7.112)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Motor__Motor_DC_b37c3acf34_1_1"
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(name "-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "micromouse:PCM_JLCPCB-Resistors__0402,2kΩ_1f0a0a3a26"
 			(pin_numbers
 				(hide yes)
@@ -1837,16 +1636,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 66.04) (xy 86.36 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "50acdd34-39f0-449f-8120-0381919ae09f")
-	)
-	(wire
-		(pts
 			(xy 17.78 46.99) (xy 41.91 46.99)
 		)
 		(stroke
@@ -1907,16 +1696,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 81.28) (xy 86.36 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e205c6-11d5-4160-bcf1-4dd2c7bc4195")
-	)
-	(wire
-		(pts
 			(xy 95.25 41.91) (xy 113.03 41.91)
 		)
 		(stroke
@@ -1947,16 +1726,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 81.28) (xy 86.36 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c812641-6b04-4ce8-8b0a-ae8974bfab63")
-	)
-	(wire
-		(pts
 			(xy 81.28 39.37) (xy 87.63 39.37)
 		)
 		(stroke
@@ -1974,16 +1743,6 @@
 			(type default)
 		)
 		(uuid "91cb9686-fb24-48b9-af28-283ff2f2776c")
-	)
-	(wire
-		(pts
-			(xy 83.82 66.04) (xy 86.36 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94981341-f84d-481c-8a3e-261333de2e5f")
 	)
 	(wire
 		(pts
@@ -2145,16 +1904,6 @@
 		)
 		(uuid "24f3af26-886c-44f4-9efe-ec49d77d4fb9")
 	)
-	(label "MTR.CH-A"
-		(at 83.82 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "27adff3b-3795-48db-b871-18f731608d7d")
-	)
 	(label "PWR.3V3"
 		(at 114.3 179.07 0)
 		(effects
@@ -2214,16 +1963,6 @@
 			(justify left bottom)
 		)
 		(uuid "51db5342-4fce-4c11-a9ec-1b834798cbc5")
-	)
-	(label "MTR.CH-B"
-		(at 83.82 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "539471ea-abf3-462c-813b-5c6d3395e0e7")
 	)
 	(label "PWR.MTR"
 		(at 41.91 62.23 90)
@@ -3231,6 +2970,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C22373931"
+		  (at 74.93 30.48 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "Conn_02x05_Counter_Clockwise"
 			(at 74.93 30.48 0)
 			(hide yes)
@@ -4089,101 +3832,6 @@
 		)
 	)
 	(symbol
-		(lib_id "micromouse:Motor__Motor_DC_b37c3acf34")
-		(at 86.36 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b4bf030-beaa-4768-b03d-38ace87dc9bf")
-		(property "Reference" "M-MOT-0"
-			(at 91.44 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Motor_DC"
-			(at 91.44 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 74.676 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 74.676 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "DC Motor"
-			(at 86.36 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45169c23-f6ed-44cf-a020-18bffb091fa4")
-		)
-		(pin "2"
-			(uuid "2b35caf9-de34-49a5-b522-b4d841bba05d")
-		)
-		(instances
-			(project "micromouse"
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/7f33b9ff-800c-4674-b8a4-68e40a5820d4/415db2a6-1d8f-4842-a120-c2cfd473c1b4"
-					(reference "M-MOT-0")
-					(unit 1)
-				)
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/7f33b9ff-800c-4674-b8a4-68e40a5820d4/54667a39-0526-46bf-b199-04c04619a32d"
-					(reference "M-MOT-2")
-					(unit 1)
-				)
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/7f33b9ff-800c-4674-b8a4-68e40a5820d4/c4d416e5-98a7-4541-a10d-813044fd590b"
-					(reference "M-MOT-1")
-					(unit 1)
-				)
-				(path "/7102dc33-48a8-487d-82d9-2fe0f5301dee/7f33b9ff-800c-4674-b8a4-68e40a5820d4/e08c466d-bc7e-4750-9d5c-57df6605c047"
-					(reference "M-MOT-3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "micromouse:PCM_fab__MountingHole_M3_93a0acf768")
 		(at 129.54 67.31 0)
 		(unit 1)
@@ -4854,6 +4502,10 @@
 				)
 				(justify left)
 			)
+		)
+		(property "LCSC" "C39159"
+		  (at 44.3563 87.63 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "DRV8837"
 			(at 44.3563 90.17 0)

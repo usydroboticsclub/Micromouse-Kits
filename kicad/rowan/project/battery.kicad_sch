@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-26")
-		(rev "1.3")
+		(date "2026-12-30")
+		(rev "1.6")
 		(company "University of Sydney Robotics Club")
 		(comment 1 "Author: Rowan Radosav-McRae")
 	)
@@ -342,7 +342,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:C_0603"
+			(property "Footprint" "micromouse:PCM_JLCPCB__C_0603_631b1e4012"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4796,7 +4796,7 @@
 	)
 	(text_box "TODO:\n- check the FET ordering here, i forget which direction current flows in"
 		(exclude_from_sim no)
-		(at 83.82 10.16 0)
+		(at 77.47 15.24 0)
 		(size 85.09 13.97)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -9119,6 +9119,10 @@
 				)
 			)
 		)
+		(property "LCSC" "C318999"
+		  (at 39.37 49.53 90)
+		  (effects (font (size 1.27 1.27)) (hide yes))
+		)
 		(property "Value" "SW_Slide_DPDT"
 			(at 27.94 49.53 0)
 			(hide yes)
@@ -10167,7 +10171,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files no)
-		(dnp no)
+		(dnp yes)
 		(uuid "a2065a65-6aae-4aec-b726-497a6dadfad5")
 		(property "Reference" "J-BAT-1"
 			(at 43.18 20.32 0)
@@ -11614,7 +11618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "micromouse:PCM_4ms_SolderJumper__NetTie-2_SMD_Pad0.16mm_6mil_3f91a10646"
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 86.995 124.46 0)
 			(hide yes)
 			(show_name no)

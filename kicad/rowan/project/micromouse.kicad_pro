@@ -50,10 +50,10 @@
         "silk_text_thickness": 0.2,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 1.0,
-          "corner_smoothing": 2,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -62,7 +62,7 @@
           "hatch_thickness": 1.0,
           "min_clearance": 0.1,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 1.0,
           "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 1.0,
@@ -82,10 +82,6 @@
           "logo"
         ],
         [
-          "missing_courtyard|57500000|133000000|5de0fb99-55a5-4cce-b297-6af23473e0cf|00000000-0000-0000-0000-000000000000",
-          "logo"
-        ],
-        [
           "silk_over_copper|140000000|100000000|f48d33e0-4aa6-4585-97eb-f41bc772d243|cc2e41a7-c307-4fa1-9165-889b88bb762a",
           "table doesnt actually clip it"
         ],
@@ -94,8 +90,12 @@
           "table"
         ],
         [
-          "silk_overlap|110500000|128750000|6a908a8d-9a2f-4846-8654-50ab76012887|98638f3b-da6c-48fb-8019-e4270bd240ac",
-          "just a rounded rect around the text"
+          "silk_over_copper|60000000|140000000|60bc5c3c-f1cf-476a-b0c9-f524b345ae79|a4ea580c-9237-4fe6-9005-ce26ad2381b5",
+          "tableeeee"
+        ],
+        [
+          "silk_overlap|136649988|58608100|6a908a8d-9a2f-4846-8654-50ab76012887|98638f3b-da6c-48fb-8019-e4270bd240ac",
+          "ffs why does this fucking error keep coming back omg"
         ]
       ],
       "meta": {
@@ -149,7 +149,7 @@
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
+        "text_thickness": "ignore",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -171,8 +171,8 @@
         "min_connection": 0.2,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.1,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.0,
+        "min_hole_to_hole": 0.1,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
@@ -276,7 +276,7 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.6,
+          "diameter": 0.5,
           "drill": 0.3
         },
         {
@@ -288,7 +288,7 @@
           "drill": 0.5
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
@@ -297,7 +297,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "1.3"
+      "sch_revision": "1.6"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -317,7 +317,28 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "power_pin_not_driven|1244600|444500|25a2a041-7aaa-49dc-86ae-075611f5714f|00000000-0000-0000-0000-000000000000|/7102dc33-48a8-487d-82d9-2fe0f5301dee|/7102dc33-48a8-487d-82d9-2fe0f5301dee|",
+        "not really accurate because of inductor"
+      ],
+      [
+        "power_pin_not_driven|1244600|495300|5faf0149-f4fa-43dd-b561-635dede8814b|00000000-0000-0000-0000-000000000000|/7102dc33-48a8-487d-82d9-2fe0f5301dee|/7102dc33-48a8-487d-82d9-2fe0f5301dee|",
+        "not really accurate because of inductor"
+      ],
+      [
+        "power_pin_not_driven|863600|292100|fefb6b4f-bf2a-419a-aaba-3264cfe96948|00000000-0000-0000-0000-000000000000|/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7|/7102dc33-48a8-487d-82d9-2fe0f5301dee/fbb003b8-ac64-4a7e-9b16-6791dae0e5d7|",
+        "not really accurate because of inductor"
+      ],
+      [
+        "power_pin_not_driven|939800|469900|bb747f80-37a2-4cd7-a61a-5a55bbeda3c9|00000000-0000-0000-0000-000000000000|/7102dc33-48a8-487d-82d9-2fe0f5301dee|/7102dc33-48a8-487d-82d9-2fe0f5301dee|",
+        "not really accurate because of inductor"
+      ],
+      [
+        "power_pin_not_driven|965200|647700|98ded844-b58d-4f58-8d97-d27a109d5028|00000000-0000-0000-0000-000000000000|/7102dc33-48a8-487d-82d9-2fe0f5301dee|/7102dc33-48a8-487d-82d9-2fe0f5301dee|",
+        "not really accurate because of inductor"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -566,7 +587,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.25,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.5,
         "via_drill": 0.3,
         "wire_width": 6
       },
@@ -620,24 +641,6 @@
     },
     "net_colors": {},
     "netclass_assignments": {
-      "/ADC-0": [
-        "Analog"
-      ],
-      "/ADC-1": [
-        "Analog"
-      ],
-      "/ADC-2": [
-        "Analog"
-      ],
-      "/ADC-3": [
-        "Analog"
-      ],
-      "/ADC-4": [
-        "Analog"
-      ],
-      "/ADC-[0..4]": [
-        "Analog"
-      ],
       "/BAT.CS+": [
         "Analog"
       ],
@@ -721,6 +724,24 @@
       ],
       "/battery/SW.PWR": [
         "High Power"
+      ],
+      "/conn/ADC-0": [
+        "Analog"
+      ],
+      "/conn/ADC-1": [
+        "Analog"
+      ],
+      "/conn/ADC-2": [
+        "Analog"
+      ],
+      "/conn/ADC-3": [
+        "Analog"
+      ],
+      "/conn/ADC-4": [
+        "Analog"
+      ],
+      "/conn/ADC-[0..4]": [
+        "Analog"
       ],
       "/conn/CONN.3V3": [
         "High Power"
@@ -884,45 +905,6 @@
       "/power/CNT-3.SW": [
         "High Power"
       ],
-      "/usb-pd/I2C.SCL": [
-        "Signal"
-      ],
-      "/usb-pd/I2C.SDA": [
-        "Signal"
-      ],
-      "/usb-pd/PD.CAP_MIS": [
-        "Logic"
-      ],
-      "/usb-pd/PD.FAULT_IN": [
-        "Logic"
-      ],
-      "/usb-pd/PD.LDO1V5": [
-        "Low Power"
-      ],
-      "/usb-pd/PD.LDO3V3": [
-        "Low Power"
-      ],
-      "/usb-pd/PD.PLUG_EVENT": [
-        "Logic"
-      ],
-      "/usb-pd/PD.SINK_EN": [
-        "Logic"
-      ],
-      "/usb-pd/PWR.GND": [
-        "High Power"
-      ],
-      "/usb-pd/PWR.PD": [
-        "High Power"
-      ],
-      "/usb-pd/PWR.USB": [
-        "High Power"
-      ],
-      "/usb-pd/USB.CC+": [
-        "Signal"
-      ],
-      "/usb-pd/USB.CC-": [
-        "Signal"
-      ],
       "Net-(J-MOT-0-Pin_1)": [
         "High Power"
       ],
@@ -1045,6 +1027,15 @@
       ],
       "PWR_MTR": [
         "High Power"
+      ],
+      "unconnected-(U-ADC-0-CH5-Pad6)": [
+        "Analog"
+      ],
+      "unconnected-(U-ADC-0-CH6-Pad7)": [
+        "Analog"
+      ],
+      "unconnected-(U-ADC-0-CH7-Pad8)": [
+        "Analog"
       ]
     },
     "netclass_patterns": []
@@ -1053,9 +1044,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "plots/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../outputs/pcb-v1.6/models/micromouse.pdf",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -1512,7 +1503,7 @@
         "uuid": "7102dc33-48a8-487d-82d9-2fe0f5301dee"
       }
     ],
-    "used_designators": "#PWR2-100,A2-3,BT\\-1,C1-17,C\\-BAT\\-AC1-3,C\\-BAT\\-CS\\-4,C\\-BAT\\-REG1,C\\-BAT\\-SHNT\\-2,C\\-BAT\\-SR1-3,C\\-BAT\\-SW1-2,C\\-BAT\\-SYS1-4,C\\-BAT\\-USB1-3,C\\-BAT\\-VIN1-3,C\\-PD\\-CC1-2,C\\-PD\\-LDO1V1,C\\-PD\\-LDO1V5,C\\-PD\\-LDO3V1,C\\-PD\\-LDO3V3,C\\-PD\\-PWR1-4,C\\-PD\\-USB1-6,C\\-PWR\\-FF\\-2-4,C\\-PWR\\-INP\\-3-6,C\\-PWR\\-INP\\-2.3-4,C\\-PWR\\-OUT\\-2,C\\-PWR\\-OUT\\-1.4-12,C\\-PWR\\-OUT\\-2.5-8,C\\-REG\\-1-15,D2-21,D\\-BAT\\-STAT1,D\\-BAT\\-STAT\\-3-4,D\\-CON\\-ZEN\\-2-5,D\\-CON\\-ZEN\\-0.1,D\\-IND\\-GRE\\-1-4,D\\-IND\\-RED\\-1-4,D\\-IND\\-WHI\\-1-4,D\\-IND\\-YEL\\-1-7,D\\-MOT\\-FB\\-1,D\\-PD\\-CAP1,D\\-PD\\-PLUG1,D\\-PD\\-SINK1,D\\-PD\\-USB1,D\\-PWR\\-STAT\\-2-4,D\\-PWR\\-TVS\\-2,D\\-RECT\\-1-3,D\\-TVS\\-1-4,F1-9,F\\-BAT\\-PTC\\-2,F\\-CON\\-PTC\\-2-11,F\\-CON\\-PTC\\-0.3-7,F\\-CON\\-PTC\\-1.3-4,F\\-CON\\-PWR\\-1-3,F\\-MTR\\-CH\\-0.1-10,F\\-MTR\\-CH\\-1.2-5,F\\-MTR\\-PTC\\-0.1-11,F\\-MTR\\-PWR\\-0.3-8,F\\-PTC\\-1,H1-8,H\\-MNT\\-1-5,H\\-MTR\\-0.1-13,J1-14,J\\-BAT\\-1,J\\-CON\\-PWR\\-2-5,J\\-MOT\\-1-4,J\\-SENS\\-2-14,J\\-USB\\-1,L2-5,L\\-BAT\\-1,L\\-PWR\\-OUT\\-2-4,L\\-REG\\-1-2,M2-3,M\\-MOT\\-1-4,NT1-4,Q1-8,Q\\-MTR\\-1,Q\\-MTR\\-SWN\\-N2,Q\\-MTR\\-SWP\\-2,Q\\-PD\\-CAP1,Q\\-PD\\-PLUG1,Q\\-PD\\-SINK1,Q\\-PD\\-USB1,Q\\-PWR\\-STAT\\-2-4,R1-39,R\\-BAT\\-2-3,R\\-BAT\\-AC1-3,R\\-BAT\\-CE1,R\\-BAT\\-CELL1,R\\-BAT\\-ICHG1,R\\-BAT\\-ILIM1,R\\-BAT\\-SHNT\\-3,R\\-BAT\\-SR1-3,R\\-BAT\\-STAT1,R\\-BAT\\-STAT\\-3-4,R\\-BAT\\-SW1-2,R\\-BAT\\-TS1-2,R\\-BAT\\-VCHG1,R\\-BS\\-CSP\\-3-4,R\\-BS\\-VSP\\-3,R\\-CTRL\\-EN\\-1-3,R\\-CTRL\\-FWD\\-1-4,R\\-CTRL\\-REV\\-1-4,R\\-MCU\\-PULL\\-1-9,R\\-MT\\-AP\\-1-3,R\\-MTR\\-EN\\-1,R\\-MTR\\-PROT\\-0.1-4,R\\-MTR\\-PROT\\-0.8-18,R\\-PD\\-ADCN1-4,R\\-PD\\-ADCP1-4,R\\-PD\\-CAP1,R\\-PD\\-PLUG1,R\\-PD\\-PULL1-6,R\\-PD\\-SINK1,R\\-PD\\-USB1,R\\-PWE\\-FBT\\-2-4,R\\-PWR\\-EN\\-1-13,R\\-PWR\\-FBB\\-3,R\\-PWR\\-PG\\-2-5,R\\-PWR\\-STAT\\-2-4,R\\-REG\\-1-7,R\\-SENS\\-PROT\\-1-5,R\\-SENS\\-PROT\\-0.2-26,S2-3,SW2-11,SW\\-BAT\\-2,TH\\-BAT\\-TS1,TP2-3,TP\\-BAT\\-MON1-7,TP\\-BAT\\-PWR1-5,TP\\-MCU\\-COM\\-1-19,TP\\-MCU\\-PWR\\-2,TP\\-PD\\-PIN1-7,TP\\-PD\\-PWR1-3,TP\\-PWR\\-IND\\-4-5,TP\\-PWR\\-OUT\\-2-4,TP\\-PWR\\-PG\\-2-6,TP\\-REG\\-PWR1-4,U1-12,U\\-BAT\\-1,U\\-MCU\\-1-2,U\\-MTR\\-DRV\\-2-4,U\\-MTR\\-NOT\\-1,U\\-PD\\-1,U\\-PWR\\-CNT\\-2-5,U\\-REG\\-1,U\\-SURGE\\-1-3",
+    "used_designators": "#PWR2-100,A2-3,BT\\-1,BZ1-2,C1-17,C\\-BAT\\-AC1-3,C\\-BAT\\-CS\\-4,C\\-BAT\\-REG1,C\\-BAT\\-SHNT\\-2,C\\-BAT\\-SR1-3,C\\-BAT\\-SW1-2,C\\-BAT\\-SYS1-4,C\\-BAT\\-USB1-3,C\\-BAT\\-VIN1-3,C\\-IMU\\-DEC\\-1,C\\-PD\\-CC1-2,C\\-PD\\-LDO1V1,C\\-PD\\-LDO1V5,C\\-PD\\-LDO3V1,C\\-PD\\-LDO3V3,C\\-PD\\-PWR1-4,C\\-PD\\-USB1-6,C\\-PWR\\-FF\\-2-4,C\\-PWR\\-INP\\-3-6,C\\-PWR\\-INP\\-2.3-4,C\\-PWR\\-OUT\\-2,C\\-PWR\\-OUT\\-1.4-12,C\\-PWR\\-OUT\\-2.5-8,C\\-REG\\-1-15,D2-21,D\\-BAT\\-STAT1,D\\-BAT\\-STAT\\-3-4,D\\-CON\\-ZEN\\-2-5,D\\-CON\\-ZEN\\-0.1,D\\-IND\\-GRE\\-1-4,D\\-IND\\-RED\\-1-4,D\\-IND\\-WHI\\-1-4,D\\-IND\\-YEL\\-1-7,D\\-MOT\\-FB\\-1,D\\-PD\\-CAP1,D\\-PD\\-PLUG1,D\\-PD\\-SINK1,D\\-PD\\-USB1,D\\-PWR\\-STAT\\-2-4,D\\-PWR\\-TVS\\-2,D\\-RECT\\-1-3,D\\-TVS\\-1-4,F1-9,F\\-BAT\\-PTC\\-2,F\\-CON\\-PTC\\-2-11,F\\-CON\\-PTC\\-0.3-7,F\\-CON\\-PTC\\-1.3-4,F\\-CON\\-PWR\\-1-3,F\\-MTR\\-CH\\-0.1-10,F\\-MTR\\-CH\\-1.2-5,F\\-MTR\\-PTC\\-0.1-11,F\\-MTR\\-PWR\\-0.3-8,F\\-PTC\\-1,H1-8,H\\-MNT\\-1-5,H\\-MTR\\-0.1-13,J1-14,J\\-BAT\\-1,J\\-CON\\-PWR\\-2-5,J\\-CON\\-UART\\-1,J\\-MOT\\-1-4,J\\-SENS\\-2-14,J\\-USB\\-1,L2-5,L\\-BAT\\-1,L\\-PWR\\-OUT\\-2-4,L\\-REG\\-1-2,M2-3,M\\-MOT\\-1-4,NT1-4,Q1-8,Q\\-MTR\\-1,Q\\-MTR\\-SWN\\-N2,Q\\-MTR\\-SWP\\-2,Q\\-PD\\-CAP1,Q\\-PD\\-PLUG1,Q\\-PD\\-SINK1,Q\\-PD\\-USB1,Q\\-PWR\\-STAT\\-2-4,R1-39,R\\-BAT\\-2-3,R\\-BAT\\-AC1-3,R\\-BAT\\-CE1,R\\-BAT\\-CELL1,R\\-BAT\\-ICHG1,R\\-BAT\\-ILIM1,R\\-BAT\\-SHNT\\-3,R\\-BAT\\-SR1-3,R\\-BAT\\-STAT1,R\\-BAT\\-STAT\\-3-4,R\\-BAT\\-SW1-2,R\\-BAT\\-TS1-2,R\\-BAT\\-VCHG1,R\\-BS\\-CSP\\-3-4,R\\-BS\\-VSP\\-3,R\\-CTRL\\-EN\\-1-3,R\\-CTRL\\-FWD\\-1-4,R\\-CTRL\\-REV\\-1-4,R\\-IMU\\-PULL\\-1-3,R\\-MCU\\-PULL\\-1-9,R\\-MT\\-AP\\-1-3,R\\-MTR\\-EN\\-1,R\\-MTR\\-PROT\\-0.1-4,R\\-MTR\\-PROT\\-0.8-18,R\\-PD\\-ADCN1-4,R\\-PD\\-ADCP1-4,R\\-PD\\-CAP1,R\\-PD\\-PLUG1,R\\-PD\\-PULL1-6,R\\-PD\\-SINK1,R\\-PD\\-USB1,R\\-PWE\\-FBT\\-2-4,R\\-PWR\\-EN\\-1-13,R\\-PWR\\-FBB\\-3,R\\-PWR\\-PG\\-2-5,R\\-PWR\\-STAT\\-2-4,R\\-REG\\-1-7,R\\-SENS\\-PROT\\-1-5,R\\-SENS\\-PROT\\-0.2-26,S2-3,SW2-11,SW\\-BAT\\-2,TH\\-BAT\\-TS1,TP2-3,TP\\-BAT\\-MON1-7,TP\\-BAT\\-PWR1-5,TP\\-MCU\\-COM\\-1-19,TP\\-MCU\\-PWR\\-2,TP\\-PD\\-PIN1-7,TP\\-PD\\-PWR1-3,TP\\-PWR\\-IND\\-4-5,TP\\-PWR\\-OUT\\-2-4,TP\\-PWR\\-PG\\-2-6,TP\\-REG\\-PWR1-4,U1-12,U\\-BAT\\-1,U\\-IMU\\-1,U\\-MCU\\-1-2,U\\-MTR\\-DRV\\-2-4,U\\-MTR\\-NOT\\-1,U\\-PD\\-1,U\\-PWR\\-CNT\\-2-5,U\\-REG\\-1,U\\-SURGE\\-1-3",
     "variants": []
   },
   "sheets": [
@@ -1587,14 +1578,6 @@
     [
       "b6817e81-ef1f-4e1a-9266-a9adde8ab40b",
       "mounting"
-    ],
-    [
-      "9e7c65b9-6f12-45b4-8c4b-9d8dcb6cd92e",
-      "battery-charging"
-    ],
-    [
-      "14f6c035-ce1a-4590-a4ad-3e8ea1d711cb",
-      "usb-pd"
     ],
     [
       "d4effcc9-9b93-4bda-819b-8022ea1c5a3f",

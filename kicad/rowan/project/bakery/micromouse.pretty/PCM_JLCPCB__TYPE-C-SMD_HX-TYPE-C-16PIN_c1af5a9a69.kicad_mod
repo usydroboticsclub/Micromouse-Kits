@@ -288,7 +288,7 @@
 		(remove_unused_layers no)
 		(uuid "71e6ec33-7390-4e84-b5f4-2d1658acdc06")
 	)
-	(model "${KIPRJMOD}/bakery/models/TYPE-C-SMD_HX-TYPE-C-16PIN_dfcb8a8b66.step"
+	(model "${KIPRJMOD}/bakery/models/TYPE-C-SMD_HX-TYPE-C-16PIN_dd252704d5.step"
 		(offset
 			(xyz 0 -1.063 0)
 		)

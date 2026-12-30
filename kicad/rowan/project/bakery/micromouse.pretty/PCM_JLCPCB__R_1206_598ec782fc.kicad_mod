@@ -174,7 +174,7 @@
 		(roundrect_rratio 0.222222)
 		(uuid "0f7c8c85-86aa-4632-9ea9-d90a66b5867e")
 	)
-	(model "${KIPRJMOD}/bakery/models/R_1206_860980182e.step"
+	(model "${KIPRJMOD}/bakery/models/R_1206_72d67ee307.step"
 		(offset
 			(xyz 0 0 0)
 		)

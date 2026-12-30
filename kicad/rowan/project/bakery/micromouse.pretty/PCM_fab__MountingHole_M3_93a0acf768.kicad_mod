@@ -1,4 +1,4 @@
-(footprint "MountingHole_M3"
+(footprint "PCM_fab__MountingHole_M3_93a0acf768"
 	(version 20260206)
 	(generator "pcbnew")
 	(generator_version "10.0")
@@ -7,7 +7,7 @@
 		(at 0 3 0)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "ebc3f443-9fad-4475-89cb-2c1aa6d93f09")
+		(uuid "bcf0d37f-0dc3-45d5-a7c2-79c919e3873e")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0 -3 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "54eafa9d-2a83-4238-8b88-51a5978962ea")
+		(uuid "7906b286-d23e-495d-9748-997d685e2fb9")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6fd1d209-b547-4ee2-92f7-04f984fda523")
+		(uuid "de981aaa-c816-4971-9903-1962db5b2d0e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,39 +42,27 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "1be8efc5-4d23-4d7e-8589-6c7b12e3bbf6")
+		(uuid "efbb6646-b99e-4d7a-8e19-8987b7eaf1ab")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
-	(attr through_hole allow_missing_courtyard)
+	(attr through_hole board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard
+		dnp
+	)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_text user "M3"
 		(at 0 0 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "163523ce-2696-4a48-b980-61aab17292e3")
+		(uuid "1cae6c85-4e33-419f-b2cf-0684d5e5dc12")
 		(effects
 			(font
 				(size 0.5 0.5)
 				(thickness 0.1)
 			)
-		)
-	)
-	(fp_text user "M3"
-		(at 2 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(uuid "cd6d56c9-f0e7-4687-9355-b94e97bc03b5")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-				(bold yes)
-			)
-			(justify left)
 		)
 	)
 	(pad "" thru_hole circle
@@ -83,7 +71,7 @@
 		(drill 3.1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "48af41a9-f71d-4f8a-87c3-333751220166")
+		(uuid "10f068c3-3fc4-4373-803e-fc2c0650d5b5")
 	)
 	(embedded_fonts no)
 )

@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-26")
-		(rev "1.3")
+		(date "2026-12-28")
+		(rev "1.5")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -466,7 +466,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "PCM_JLCPCB:C_0402"
+			(property "Footprint" "micromouse:PCM_JLCPCB__C_0402_5b7475e20d"
 				(at -1.778 0 90)
 				(show_name no)
 				(do_not_autoplace no)

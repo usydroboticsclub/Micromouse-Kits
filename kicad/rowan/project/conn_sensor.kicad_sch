@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Micro Mouse")
-		(date "2026-12-26")
-		(rev "1.3")
+		(date "2026-12-30")
+		(rev "1.6")
 		(company "University of Sydney Robotics Club")
 	)
 	(lib_symbols
@@ -4084,6 +4084,10 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "LCSC" "C22373931"
+		  (at 113.03 69.85 0)
+		  (effects (font (size 1.27 1.27)) (hide yes))
 		)
 		(property "Value" "Conn_02x05_Odd_Even"
 			(at 113.03 69.85 0)
